@@ -331,3 +331,57 @@ Checks passed:
 
 Recognized IDs do not prove that cited passages support the claims.
 Answer-level validation and model answer generation are not implemented yet.
+
+## Cited answers: Week 3 MVP
+
+`POST /ask` accepts a question and returns `answer`, `citations`,
+and `found`.
+
+Start the local server:
+
+```bash
+python -m uvicorn app.main:app --reload
+```
+
+Open http://127.0.0.1:8000/docs and submit:
+
+```json
+{
+  "question": "What is the prerequisite for CSCI 161?"
+}
+```
+
+The pipeline retrieves up to 20 passages using hybrid search,
+reranks them locally with BGE, and selects up to five passages.
+If the best relevance score is below 0.01, it returns
+"I don't know." without making an answer-generation request.
+Otherwise, GPT-4.1 mini generates an answer from the selected sources.
+
+Citation IDs are validated and resolved to stored document metadata.
+Invalid generated citations produce an error.
+
+### Manual checks completed
+
+- CSCI 161 prerequisite: CSCI 160 with a C or higher, citing
+  Undergraduate Catalog 2026–2027, PDF page 199.
+- World Series question: "I don't know.", no citations, found=false.
+- Whitespace-only question: rejected by request validation.
+- Simulated timeout: handler returned 504.
+- Simulated invalid generated answer: handler returned 502.
+- Simulated database outage: handler returned 503.
+
+The simulated failures tested handlers directly, not through HTTP.
+
+### Known limitations
+
+- The 0.01 relevance cutoff was selected from four examples and
+  needs broader evaluation. Scores are not correctness probabilities.
+- Valid citation IDs do not prove that every claim is supported.
+- A Wi-Fi test initially overstated library-specific coverage.
+  Prompt changes removed that claim in one repeat test; this does
+  not establish a general fix.
+- Different chunks from the same page can produce repeated citations.
+- Local CPU reranking adds latency.
+- Catalog page 84 remains excluded because of extraction errors.
+- Page-boundary corrections were verified for the student handbook;
+  other documents still need further checking.

@@ -12,6 +12,11 @@ Preserve important conditions, exceptions, and distinctions between courses.
 If the sources conflict, describe the conflict rather than silently choosing.
 If the passages do not support an answer, say "I don't know."
 Keep the answer clear and concise.
+Do not turn general guidance into a confirmed rule for a specific
+location, course, or situation unless the passages establish that scope.
+If only part of the question is supported, explain that limitation
+and provide only the supported information.
+Distinguish login credentials from a shared password.
 """
 
 
