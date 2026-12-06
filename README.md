@@ -385,3 +385,22 @@ The simulated failures tested handlers directly, not through HTTP.
 - Catalog page 84 remains excluded because of extraction errors.
 - Page-boundary corrections were verified for the student handbook;
   other documents still need further checking.
+
+## User accounts: database foundation
+
+The users table stores an automatically generated ID, a unique
+username, a password_hash, and a role.
+
+Allowed roles are student, professor, and admin. The default is
+student. A database CHECK constraint rejects other role values.
+
+To create the table on a database where it does not exist:
+
+docker exec -i campus-db psql -U campus_user -d campus_knowledge -v ON_ERROR_STOP=1 < sql/users.sql
+
+Verified the table definition and rejection of an invalid role.
+No test accounts remain.
+
+Signup, password hashing, login, and permission enforcement are
+not implemented yet. The password_hash column does not hash
+passwords automatically.
