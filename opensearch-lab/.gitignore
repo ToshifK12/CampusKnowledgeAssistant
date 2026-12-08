@@ -1,0 +1,26 @@
+# Local credentials (including nested dotenv files)
+.env
+.env.*
+*.env
+*.env.*
+
+# Isolated Python environment and bytecode
+.venv/
+__pycache__/
+*.py[cod]
+
+# Query embedding caches
+.cache/
+cached_embeddings*
+embedding_cache*
+embeddings_cache*
+
+# OpenSearch runtime storage and temporary artifacts
+.data/
+data/
+volumes/
+opensearch-data*/
+logs/
+tmp/
+.DS_Store
+security_scan_local.json

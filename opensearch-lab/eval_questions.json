@@ -1,0 +1,647 @@
+{
+  "schema_version": 2,
+  "index": "campus-lab-chunks-v1",
+  "notes": "20 original exact-style questions plus 10 paired student-style paraphrases. Exact is a query-style label, not literal substring matching. One PDF-verified designated chunk per question; alternate evidence not exhaustively labeled. Small development set, not held-out.",
+  "questions": [
+    {
+      "id": "Q01",
+      "question": "What is the prerequisite for CSCI 161?",
+      "expected_answer": "CSCI 160 with a C or higher.",
+      "relevant_chunk_ids": [
+        467
+      ],
+      "source_file": "minot_undergraduate_catalog_2026-27.pdf",
+      "page": 199,
+      "evidence_excerpt": "Prerequisites: CSCI 160 with a C or higher.",
+      "evidence_sha256": "107332c59abd93d81d0ed5011ddbd96c76eec53f72a42f828fc593a33a2179c2",
+      "confirmed": true,
+      "verification": {
+        "method": "Assistant checked original local PDF page and candidate passage at user request",
+        "pdf_sha256": "6f1cc3a4a4a2cf15f305ab92ece9dddc1af16edb101a33c41987ce508e2d1be6",
+        "pdf_page": 199,
+        "status": "pdf_verified"
+      },
+      "confirmation_basis": "Source verification delegated by user; not individual user attestation.",
+      "type": "exact"
+    },
+    {
+      "id": "Q02",
+      "question": "What is the prerequisite for CSCI 242?",
+      "expected_answer": "CSCI 161 with a C or higher.",
+      "relevant_chunk_ids": [
+        468
+      ],
+      "source_file": "minot_undergraduate_catalog_2026-27.pdf",
+      "page": 199,
+      "evidence_excerpt": "Prerequisites: CSCI 161 with a C or higher.",
+      "evidence_sha256": "8086028bd1d783d96a466012607d518f96c0b5efedb9497dd814d3fe42374ab9",
+      "confirmed": true,
+      "verification": {
+        "method": "Assistant checked original local PDF page and candidate passage at user request",
+        "pdf_sha256": "6f1cc3a4a4a2cf15f305ab92ece9dddc1af16edb101a33c41987ce508e2d1be6",
+        "pdf_page": 199,
+        "status": "pdf_verified"
+      },
+      "confirmation_basis": "Source verification delegated by user; not individual user attestation.",
+      "type": "exact"
+    },
+    {
+      "id": "Q03",
+      "question": "What is the prerequisite for CSCI 243?",
+      "expected_answer": "CSCI 242 with a C or higher.",
+      "relevant_chunk_ids": [
+        468
+      ],
+      "source_file": "minot_undergraduate_catalog_2026-27.pdf",
+      "page": 199,
+      "evidence_excerpt": "Prerequisite: CSCI 242 with a C or higher.",
+      "evidence_sha256": "8086028bd1d783d96a466012607d518f96c0b5efedb9497dd814d3fe42374ab9",
+      "confirmed": true,
+      "verification": {
+        "method": "Assistant checked original local PDF page and candidate passage at user request",
+        "pdf_sha256": "6f1cc3a4a4a2cf15f305ab92ece9dddc1af16edb101a33c41987ce508e2d1be6",
+        "pdf_page": 199,
+        "status": "pdf_verified"
+      },
+      "confirmation_basis": "Source verification delegated by user; not individual user attestation.",
+      "type": "exact"
+    },
+    {
+      "id": "Q04",
+      "question": "What is the prerequisite for CSCI 221?",
+      "expected_answer": "CSCI 161 with a C or higher.",
+      "relevant_chunk_ids": [
+        467
+      ],
+      "source_file": "minot_undergraduate_catalog_2026-27.pdf",
+      "page": 199,
+      "evidence_excerpt": "Prerequisite: CSCI 161 with a C or higher.",
+      "evidence_sha256": "107332c59abd93d81d0ed5011ddbd96c76eec53f72a42f828fc593a33a2179c2",
+      "confirmed": true,
+      "verification": {
+        "method": "Assistant checked original local PDF page and candidate passage at user request",
+        "pdf_sha256": "6f1cc3a4a4a2cf15f305ab92ece9dddc1af16edb101a33c41987ce508e2d1be6",
+        "pdf_page": 199,
+        "status": "pdf_verified"
+      },
+      "confirmation_basis": "Source verification delegated by user; not individual user attestation.",
+      "type": "exact"
+    },
+    {
+      "id": "Q05",
+      "question": "What is the prerequisite for CSCI 258?",
+      "expected_answer": "CSCI 161 with a C or better.",
+      "relevant_chunk_ids": [
+        468
+      ],
+      "source_file": "minot_undergraduate_catalog_2026-27.pdf",
+      "page": 199,
+      "evidence_excerpt": "Prerequisite: CSCI 161 with a C or better.",
+      "evidence_sha256": "8086028bd1d783d96a466012607d518f96c0b5efedb9497dd814d3fe42374ab9",
+      "confirmed": true,
+      "verification": {
+        "method": "Assistant checked original local PDF page and candidate passage at user request",
+        "pdf_sha256": "6f1cc3a4a4a2cf15f305ab92ece9dddc1af16edb101a33c41987ce508e2d1be6",
+        "pdf_page": 199,
+        "status": "pdf_verified"
+      },
+      "confirmation_basis": "Source verification delegated by user; not individual user attestation.",
+      "type": "exact"
+    },
+    {
+      "id": "Q06",
+      "question": "How many credit hours is Computer Science I, CSCI 160?",
+      "expected_answer": "4 hours.",
+      "relevant_chunk_ids": [
+        467
+      ],
+      "source_file": "minot_undergraduate_catalog_2026-27.pdf",
+      "page": 199,
+      "evidence_excerpt": "## CSCI 160. Computer Science I. 4 Hours.",
+      "evidence_sha256": "107332c59abd93d81d0ed5011ddbd96c76eec53f72a42f828fc593a33a2179c2",
+      "confirmed": true,
+      "verification": {
+        "method": "Assistant checked original local PDF page and candidate passage at user request",
+        "pdf_sha256": "6f1cc3a4a4a2cf15f305ab92ece9dddc1af16edb101a33c41987ce508e2d1be6",
+        "pdf_page": 199,
+        "status": "pdf_verified"
+      },
+      "confirmation_basis": "Source verification delegated by user; not individual user attestation.",
+      "type": "exact"
+    },
+    {
+      "id": "Q07",
+      "question": "How do I drop a class while remaining enrolled in other classes?",
+      "expected_answer": "Use Campus Connection subject to published deadlines.",
+      "relevant_chunk_ids": [
+        73
+      ],
+      "source_file": "minot_undergraduate_catalog_2026-27.pdf",
+      "page": 22,
+      "evidence_excerpt": "All but the last course can be dropped via Campus Connection.",
+      "evidence_sha256": "2c18eb9b01e0d947b0329786ad3b9319b93083fec79740c0448333ac9e6b1db4",
+      "confirmed": true,
+      "verification": {
+        "method": "Assistant checked original local PDF page and candidate passage at user request",
+        "pdf_sha256": "6f1cc3a4a4a2cf15f305ab92ece9dddc1af16edb101a33c41987ce508e2d1be6",
+        "pdf_page": 22,
+        "status": "pdf_verified"
+      },
+      "confirmation_basis": "Source verification delegated by user; not individual user attestation.",
+      "type": "exact"
+    },
+    {
+      "id": "Q08",
+      "question": "When is the no-record drop deadline in a standard 16-week fall semester?",
+      "expected_answer": "The 10th calendar day.",
+      "relevant_chunk_ids": [
+        73
+      ],
+      "source_file": "minot_undergraduate_catalog_2026-27.pdf",
+      "page": 22,
+      "evidence_excerpt": "the last day to drop a course without a record is the 10th calendar day in the fall term and the 11th calendar day in the spring term.",
+      "evidence_sha256": "2c18eb9b01e0d947b0329786ad3b9319b93083fec79740c0448333ac9e6b1db4",
+      "confirmed": true,
+      "verification": {
+        "method": "Assistant checked original local PDF page and candidate passage at user request",
+        "pdf_sha256": "6f1cc3a4a4a2cf15f305ab92ece9dddc1af16edb101a33c41987ce508e2d1be6",
+        "pdf_page": 22,
+        "status": "pdf_verified"
+      },
+      "confirmation_basis": "Source verification delegated by user; not individual user attestation.",
+      "type": "exact"
+    },
+    {
+      "id": "Q09",
+      "question": "What transcript grade appears if I drop after the no-record drop period?",
+      "expected_answer": "W.",
+      "relevant_chunk_ids": [
+        73
+      ],
+      "source_file": "minot_undergraduate_catalog_2026-27.pdf",
+      "page": 22,
+      "evidence_excerpt": "Students who drop after the no record drop period will receive a grade of W on their transcript.",
+      "evidence_sha256": "2c18eb9b01e0d947b0329786ad3b9319b93083fec79740c0448333ac9e6b1db4",
+      "confirmed": true,
+      "verification": {
+        "method": "Assistant checked original local PDF page and candidate passage at user request",
+        "pdf_sha256": "6f1cc3a4a4a2cf15f305ab92ece9dddc1af16edb101a33c41987ce508e2d1be6",
+        "pdf_page": 22,
+        "status": "pdf_verified"
+      },
+      "confirmation_basis": "Source verification delegated by user; not individual user attestation.",
+      "type": "exact"
+    },
+    {
+      "id": "Q10",
+      "question": "Who must approve a late course drop?",
+      "expected_answer": "The instructor and department chair; approval is submitted to the Registrar's Office.",
+      "relevant_chunk_ids": [
+        73
+      ],
+      "source_file": "minot_undergraduate_catalog_2026-27.pdf",
+      "page": 22,
+      "evidence_excerpt": "The instructor's and department chair's approval must be obtained and submitted to the Registrar's Office for processing.",
+      "evidence_sha256": "2c18eb9b01e0d947b0329786ad3b9319b93083fec79740c0448333ac9e6b1db4",
+      "confirmed": true,
+      "verification": {
+        "method": "Assistant checked original local PDF page and candidate passage at user request",
+        "pdf_sha256": "6f1cc3a4a4a2cf15f305ab92ece9dddc1af16edb101a33c41987ce508e2d1be6",
+        "pdf_page": 22,
+        "status": "pdf_verified"
+      },
+      "confirmation_basis": "Source verification delegated by user; not individual user attestation.",
+      "type": "exact"
+    },
+    {
+      "id": "Q11",
+      "question": "How many credits do I need to be eligible for Federal Direct Loans?",
+      "expected_answer": "At least six credits.",
+      "relevant_chunk_ids": [
+        985
+      ],
+      "source_file": "minot_financial_aid_guide_2026-27.pdf",
+      "page": 2,
+      "evidence_excerpt": "You must be enrolled in at least six credits to be eligible for Federal Direct Loans or Federal Nursing Loans.",
+      "evidence_sha256": "6757a56ba6a49c85fd6ca4dec7a7e0ef489c18ff09949e8f4b8bd6670f0b02c7",
+      "confirmed": true,
+      "verification": {
+        "method": "Assistant checked original local PDF page and candidate passage at user request",
+        "pdf_sha256": "f384b3bf4faac145ecb38c7c266df4d19d28638a81786a79eaf283fcd8e64594",
+        "pdf_page": 2,
+        "status": "pdf_verified"
+      },
+      "confirmation_basis": "Source verification delegated by user; not individual user attestation.",
+      "type": "exact"
+    },
+    {
+      "id": "Q12",
+      "question": "If I plan to take fewer than 12 credits, what should I do about financial aid?",
+      "expected_answer": "Notify the Financial Aid Office so aid can be adjusted.",
+      "relevant_chunk_ids": [
+        985
+      ],
+      "source_file": "minot_financial_aid_guide_2026-27.pdf",
+      "page": 2,
+      "evidence_excerpt": "If you plan to take less than 12 credits per semester, please notify the Financial Aid Office to have your aid adjusted appropriately.",
+      "evidence_sha256": "6757a56ba6a49c85fd6ca4dec7a7e0ef489c18ff09949e8f4b8bd6670f0b02c7",
+      "confirmed": true,
+      "verification": {
+        "method": "Assistant checked original local PDF page and candidate passage at user request",
+        "pdf_sha256": "f384b3bf4faac145ecb38c7c266df4d19d28638a81786a79eaf283fcd8e64594",
+        "pdf_page": 2,
+        "status": "pdf_verified"
+      },
+      "confirmation_basis": "Source verification delegated by user; not individual user attestation.",
+      "type": "exact"
+    },
+    {
+      "id": "Q13",
+      "question": "Can I accept financial aid before completing selected FAFSA verification?",
+      "expected_answer": "No, the selected verification process must be completed first.",
+      "relevant_chunk_ids": [
+        987
+      ],
+      "source_file": "minot_financial_aid_guide_2026-27.pdf",
+      "page": 3,
+      "evidence_excerpt": "You will not be able to accept your financial aid until that process is completed.",
+      "evidence_sha256": "fae8e70c07718d789e43d8fd5cd5e48061864550f33b0dea0b88d40a092b83d8",
+      "confirmed": true,
+      "verification": {
+        "method": "Assistant checked original local PDF page and candidate passage at user request",
+        "pdf_sha256": "f384b3bf4faac145ecb38c7c266df4d19d28638a81786a79eaf283fcd8e64594",
+        "pdf_page": 3,
+        "status": "pdf_verified"
+      },
+      "confirmation_basis": "Source verification delegated by user; not individual user attestation.",
+      "type": "exact"
+    },
+    {
+      "id": "Q14",
+      "question": "What minimum cumulative GPA does the Financial Aid Guide list for satisfactory academic progress?",
+      "expected_answer": "2.0.",
+      "relevant_chunk_ids": [
+        993
+      ],
+      "source_file": "minot_financial_aid_guide_2026-27.pdf",
+      "page": 7,
+      "evidence_excerpt": "Students must have at least a 2.0 cumulative grade point average (GPA).",
+      "evidence_sha256": "d3bfc80ab7488b6e15c337f24b9f5fea0050fe6fe899ffb611654985a4bd9aba",
+      "confirmed": true,
+      "verification": {
+        "method": "Assistant checked original local PDF page and candidate passage at user request",
+        "pdf_sha256": "f384b3bf4faac145ecb38c7c266df4d19d28638a81786a79eaf283fcd8e64594",
+        "pdf_page": 7,
+        "status": "pdf_verified"
+      },
+      "confirmation_basis": "Source verification delegated by user; not individual user attestation.",
+      "type": "exact"
+    },
+    {
+      "id": "Q15",
+      "question": "What fraction of attempted credits must I complete under the Financial Aid Guide standards?",
+      "expected_answer": "Two-thirds.",
+      "relevant_chunk_ids": [
+        993
+      ],
+      "source_file": "minot_financial_aid_guide_2026-27.pdf",
+      "page": 7,
+      "evidence_excerpt": "Students must complete two-thirds of credits attempted.",
+      "evidence_sha256": "d3bfc80ab7488b6e15c337f24b9f5fea0050fe6fe899ffb611654985a4bd9aba",
+      "confirmed": true,
+      "verification": {
+        "method": "Assistant checked original local PDF page and candidate passage at user request",
+        "pdf_sha256": "f384b3bf4faac145ecb38c7c266df4d19d28638a81786a79eaf283fcd8e64594",
+        "pdf_page": 7,
+        "status": "pdf_verified"
+      },
+      "confirmation_basis": "Source verification delegated by user; not individual user attestation.",
+      "type": "exact"
+    },
+    {
+      "id": "Q16",
+      "question": "What is the aggregate undergraduate Federal Direct Loan borrowing limit for dependent students?",
+      "expected_answer": "$31,000, with up to $23,000 subsidized.",
+      "relevant_chunk_ids": [
+        993
+      ],
+      "source_file": "minot_financial_aid_guide_2026-27.pdf",
+      "page": 7,
+      "evidence_excerpt": "The aggregate undergraduate Federal Direct Loan borrowing limit for dependent students is $31,000, with up to $23,000 of that amount being subsidized.",
+      "evidence_sha256": "d3bfc80ab7488b6e15c337f24b9f5fea0050fe6fe899ffb611654985a4bd9aba",
+      "confirmed": true,
+      "verification": {
+        "method": "Assistant checked original local PDF page and candidate passage at user request",
+        "pdf_sha256": "f384b3bf4faac145ecb38c7c266df4d19d28638a81786a79eaf283fcd8e64594",
+        "pdf_page": 7,
+        "status": "pdf_verified"
+      },
+      "confirmation_basis": "Source verification delegated by user; not individual user attestation.",
+      "type": "exact"
+    },
+    {
+      "id": "Q17",
+      "question": "How do students authenticate to the campus MSU wireless network?",
+      "expected_answer": "Select MSU and log in with Campus Connection UserID and password.",
+      "relevant_chunk_ids": [
+        1037
+      ],
+      "source_file": "minot_student_handbook_2026-27.pdf",
+      "page": 18,
+      "evidence_excerpt": "Select the WLAN 'MSU'. Log in using your Campus Connection UserID and password.",
+      "evidence_sha256": "f74c115c6d2fce0579022367e0f341442818ec28780745fef502eeb52363242f",
+      "confirmed": true,
+      "verification": {
+        "method": "Assistant checked original local PDF page and candidate passage at user request",
+        "pdf_sha256": "e5bc12b5f6884e8a6a7d6b69ccecdaae620b915217f24f161a8b7da8369293ae",
+        "pdf_page": 18,
+        "status": "pdf_verified"
+      },
+      "confirmation_basis": "Source verification delegated by user; not individual user attestation.",
+      "type": "exact"
+    },
+    {
+      "id": "Q18",
+      "question": "How long is my student email account available after my final enrolled class?",
+      "expected_answer": "18 months.",
+      "relevant_chunk_ids": [
+        1037
+      ],
+      "source_file": "minot_student_handbook_2026-27.pdf",
+      "page": 18,
+      "evidence_excerpt": "The account is available for 18 months after your final enrolled class is completed.",
+      "evidence_sha256": "f74c115c6d2fce0579022367e0f341442818ec28780745fef502eeb52363242f",
+      "confirmed": true,
+      "verification": {
+        "method": "Assistant checked original local PDF page and candidate passage at user request",
+        "pdf_sha256": "e5bc12b5f6884e8a6a7d6b69ccecdaae620b915217f24f161a8b7da8369293ae",
+        "pdf_page": 18,
+        "status": "pdf_verified"
+      },
+      "confirmation_basis": "Source verification delegated by user; not individual user attestation.",
+      "type": "exact"
+    },
+    {
+      "id": "Q19",
+      "question": "Who should I contact if I am dropped from a course for non-payment of tuition?",
+      "expected_answer": "The Business Office.",
+      "relevant_chunk_ids": [
+        1049
+      ],
+      "source_file": "minot_student_handbook_2026-27.pdf",
+      "page": 22,
+      "evidence_excerpt": "Contact the Business Office if dropped for non-payment of tuition.",
+      "evidence_sha256": "4120b802cf7b242c3b7cede97c026ae8577014c7d86359a29ffd42c3eaaed992",
+      "confirmed": true,
+      "verification": {
+        "method": "Assistant checked original local PDF page and candidate passage at user request",
+        "pdf_sha256": "e5bc12b5f6884e8a6a7d6b69ccecdaae620b915217f24f161a8b7da8369293ae",
+        "pdf_page": 22,
+        "status": "pdf_verified"
+      },
+      "confirmation_basis": "Source verification delegated by user; not individual user attestation.",
+      "type": "exact"
+    },
+    {
+      "id": "Q20",
+      "question": "How does the handbook calculate GPA from honor points and earned credits?",
+      "expected_answer": "Divide total honor points by total earned credits; its example divides 16 by 4 for 4.0.",
+      "relevant_chunk_ids": [
+        1049
+      ],
+      "source_file": "minot_student_handbook_2026-27.pdf",
+      "page": 22,
+      "evidence_excerpt": "To calculate GPA, 16 is divided by the total earned credits, which is 4 in this case. The GPA is a 4.0.",
+      "evidence_sha256": "4120b802cf7b242c3b7cede97c026ae8577014c7d86359a29ffd42c3eaaed992",
+      "confirmed": true,
+      "verification": {
+        "method": "Assistant checked original local PDF page and candidate passage at user request",
+        "pdf_sha256": "e5bc12b5f6884e8a6a7d6b69ccecdaae620b915217f24f161a8b7da8369293ae",
+        "pdf_page": 22,
+        "status": "pdf_verified"
+      },
+      "confirmation_basis": "Source verification delegated by user; not individual user attestation.",
+      "type": "exact"
+    },
+    {
+      "id": "Q21",
+      "question": "I finished the first programming class. What class and grade do I need before I can sign up for CS II?",
+      "expected_answer": "CSCI 160 with a C or higher.",
+      "relevant_chunk_ids": [
+        467
+      ],
+      "source_file": "minot_undergraduate_catalog_2026-27.pdf",
+      "page": 199,
+      "evidence_excerpt": "Prerequisites: CSCI 160 with a C or higher.",
+      "evidence_sha256": "107332c59abd93d81d0ed5011ddbd96c76eec53f72a42f828fc593a33a2179c2",
+      "confirmed": true,
+      "verification": {
+        "method": "Assistant checked original local PDF page and candidate passage at user request",
+        "pdf_sha256": "6f1cc3a4a4a2cf15f305ab92ece9dddc1af16edb101a33c41987ce508e2d1be6",
+        "pdf_page": 199,
+        "status": "pdf_verified"
+      },
+      "confirmation_basis": "Paraphrase retains the previously PDF-verified designated fact; assistant-reviewed at user request.",
+      "type": "paraphrased",
+      "paraphrase_of": "Q01"
+    },
+    {
+      "id": "Q22",
+      "question": "I'm hoping to start Algorithms and Data Structures I next term. What do I have to pass first?",
+      "expected_answer": "CSCI 161 with a C or higher.",
+      "relevant_chunk_ids": [
+        468
+      ],
+      "source_file": "minot_undergraduate_catalog_2026-27.pdf",
+      "page": 199,
+      "evidence_excerpt": "Prerequisites: CSCI 161 with a C or higher.",
+      "evidence_sha256": "8086028bd1d783d96a466012607d518f96c0b5efedb9497dd814d3fe42374ab9",
+      "confirmed": true,
+      "verification": {
+        "method": "Assistant checked original local PDF page and candidate passage at user request",
+        "pdf_sha256": "6f1cc3a4a4a2cf15f305ab92ece9dddc1af16edb101a33c41987ce508e2d1be6",
+        "pdf_page": 199,
+        "status": "pdf_verified"
+      },
+      "confirmation_basis": "Paraphrase retains the previously PDF-verified designated fact; assistant-reviewed at user request.",
+      "type": "paraphrased",
+      "paraphrase_of": "Q02"
+    },
+    {
+      "id": "Q23",
+      "question": "Can I jump into Algorithms and Data Structures II, or is there an earlier class I need to pass?",
+      "expected_answer": "CSCI 242 with a C or higher.",
+      "relevant_chunk_ids": [
+        468
+      ],
+      "source_file": "minot_undergraduate_catalog_2026-27.pdf",
+      "page": 199,
+      "evidence_excerpt": "Prerequisite: CSCI 242 with a C or higher.",
+      "evidence_sha256": "8086028bd1d783d96a466012607d518f96c0b5efedb9497dd814d3fe42374ab9",
+      "confirmed": true,
+      "verification": {
+        "method": "Assistant checked original local PDF page and candidate passage at user request",
+        "pdf_sha256": "6f1cc3a4a4a2cf15f305ab92ece9dddc1af16edb101a33c41987ce508e2d1be6",
+        "pdf_page": 199,
+        "status": "pdf_verified"
+      },
+      "confirmation_basis": "Paraphrase retains the previously PDF-verified designated fact; assistant-reviewed at user request.",
+      "type": "paraphrased",
+      "paraphrase_of": "Q03"
+    },
+    {
+      "id": "Q24",
+      "question": "I want to quit one of my classes but keep the others. Where do I go to do that?",
+      "expected_answer": "Use Campus Connection subject to published deadlines.",
+      "relevant_chunk_ids": [
+        73
+      ],
+      "source_file": "minot_undergraduate_catalog_2026-27.pdf",
+      "page": 22,
+      "evidence_excerpt": "All but the last course can be dropped via Campus Connection.",
+      "evidence_sha256": "2c18eb9b01e0d947b0329786ad3b9319b93083fec79740c0448333ac9e6b1db4",
+      "confirmed": true,
+      "verification": {
+        "method": "Assistant checked original local PDF page and candidate passage at user request",
+        "pdf_sha256": "6f1cc3a4a4a2cf15f305ab92ece9dddc1af16edb101a33c41987ce508e2d1be6",
+        "pdf_page": 22,
+        "status": "pdf_verified"
+      },
+      "confirmation_basis": "Paraphrase retains the previously PDF-verified designated fact; assistant-reviewed at user request.",
+      "type": "paraphrased",
+      "paraphrase_of": "Q07"
+    },
+    {
+      "id": "Q25",
+      "question": "If I change my mind about a fall class, how soon do I need to leave so it won't appear on my record? Assume it's a regular semester.",
+      "expected_answer": "The 10th calendar day.",
+      "relevant_chunk_ids": [
+        73
+      ],
+      "source_file": "minot_undergraduate_catalog_2026-27.pdf",
+      "page": 22,
+      "evidence_excerpt": "the last day to drop a course without a record is the 10th calendar day in the fall term and the 11th calendar day in the spring term.",
+      "evidence_sha256": "2c18eb9b01e0d947b0329786ad3b9319b93083fec79740c0448333ac9e6b1db4",
+      "confirmed": true,
+      "verification": {
+        "method": "Assistant checked original local PDF page and candidate passage at user request",
+        "pdf_sha256": "6f1cc3a4a4a2cf15f305ab92ece9dddc1af16edb101a33c41987ce508e2d1be6",
+        "pdf_page": 22,
+        "status": "pdf_verified"
+      },
+      "confirmation_basis": "Paraphrase retains the previously PDF-verified designated fact; assistant-reviewed at user request.",
+      "type": "paraphrased",
+      "paraphrase_of": "Q08"
+    },
+    {
+      "id": "Q26",
+      "question": "I'm cutting back my schedule. What's the smallest course load I can carry and still get a federal student loan?",
+      "expected_answer": "At least six credits.",
+      "relevant_chunk_ids": [
+        985
+      ],
+      "source_file": "minot_financial_aid_guide_2026-27.pdf",
+      "page": 2,
+      "evidence_excerpt": "You must be enrolled in at least six credits to be eligible for Federal Direct Loans or Federal Nursing Loans.",
+      "evidence_sha256": "6757a56ba6a49c85fd6ca4dec7a7e0ef489c18ff09949e8f4b8bd6670f0b02c7",
+      "confirmed": true,
+      "verification": {
+        "method": "Assistant checked original local PDF page and candidate passage at user request",
+        "pdf_sha256": "f384b3bf4faac145ecb38c7c266df4d19d28638a81786a79eaf283fcd8e64594",
+        "pdf_page": 2,
+        "status": "pdf_verified"
+      },
+      "confirmation_basis": "Paraphrase retains the previously PDF-verified designated fact; assistant-reviewed at user request.",
+      "type": "paraphrased",
+      "paraphrase_of": "Q11"
+    },
+    {
+      "id": "Q27",
+      "question": "I won't be going full time this term. Who should I tell so my funding gets sorted out?",
+      "expected_answer": "Notify the Financial Aid Office so aid can be adjusted.",
+      "relevant_chunk_ids": [
+        985
+      ],
+      "source_file": "minot_financial_aid_guide_2026-27.pdf",
+      "page": 2,
+      "evidence_excerpt": "If you plan to take less than 12 credits per semester, please notify the Financial Aid Office to have your aid adjusted appropriately.",
+      "evidence_sha256": "6757a56ba6a49c85fd6ca4dec7a7e0ef489c18ff09949e8f4b8bd6670f0b02c7",
+      "confirmed": true,
+      "verification": {
+        "method": "Assistant checked original local PDF page and candidate passage at user request",
+        "pdf_sha256": "f384b3bf4faac145ecb38c7c266df4d19d28638a81786a79eaf283fcd8e64594",
+        "pdf_page": 2,
+        "status": "pdf_verified"
+      },
+      "confirmation_basis": "Paraphrase retains the previously PDF-verified designated fact; assistant-reviewed at user request.",
+      "type": "paraphrased",
+      "paraphrase_of": "Q12"
+    },
+    {
+      "id": "Q28",
+      "question": "They picked my FAFSA for extra checks. Can I say yes to my aid package while those checks are still unfinished?",
+      "expected_answer": "No, the selected verification process must be completed first.",
+      "relevant_chunk_ids": [
+        987
+      ],
+      "source_file": "minot_financial_aid_guide_2026-27.pdf",
+      "page": 3,
+      "evidence_excerpt": "You will not be able to accept your financial aid until that process is completed.",
+      "evidence_sha256": "fae8e70c07718d789e43d8fd5cd5e48061864550f33b0dea0b88d40a092b83d8",
+      "confirmed": true,
+      "verification": {
+        "method": "Assistant checked original local PDF page and candidate passage at user request",
+        "pdf_sha256": "f384b3bf4faac145ecb38c7c266df4d19d28638a81786a79eaf283fcd8e64594",
+        "pdf_page": 3,
+        "status": "pdf_verified"
+      },
+      "confirmation_basis": "Paraphrase retains the previously PDF-verified designated fact; assistant-reviewed at user request.",
+      "type": "paraphrased",
+      "paraphrase_of": "Q13"
+    },
+    {
+      "id": "Q29",
+      "question": "I'm trying to get my laptop online at school. Which wireless connection should I choose, and what do I sign in with?",
+      "expected_answer": "Select MSU and log in with Campus Connection UserID and password.",
+      "relevant_chunk_ids": [
+        1037
+      ],
+      "source_file": "minot_student_handbook_2026-27.pdf",
+      "page": 18,
+      "evidence_excerpt": "Select the WLAN 'MSU'. Log in using your Campus Connection UserID and password.",
+      "evidence_sha256": "f74c115c6d2fce0579022367e0f341442818ec28780745fef502eeb52363242f",
+      "confirmed": true,
+      "verification": {
+        "method": "Assistant checked original local PDF page and candidate passage at user request",
+        "pdf_sha256": "e5bc12b5f6884e8a6a7d6b69ccecdaae620b915217f24f161a8b7da8369293ae",
+        "pdf_page": 18,
+        "status": "pdf_verified"
+      },
+      "confirmation_basis": "Paraphrase retains the previously PDF-verified designated fact; assistant-reviewed at user request.",
+      "type": "paraphrased",
+      "paraphrase_of": "Q17"
+    },
+    {
+      "id": "Q30",
+      "question": "I got kicked out of a class because my bill wasn't paid. Which office should I talk to?",
+      "expected_answer": "The Business Office.",
+      "relevant_chunk_ids": [
+        1049
+      ],
+      "source_file": "minot_student_handbook_2026-27.pdf",
+      "page": 22,
+      "evidence_excerpt": "Contact the Business Office if dropped for non-payment of tuition.",
+      "evidence_sha256": "4120b802cf7b242c3b7cede97c026ae8577014c7d86359a29ffd42c3eaaed992",
+      "confirmed": true,
+      "verification": {
+        "method": "Assistant checked original local PDF page and candidate passage at user request",
+        "pdf_sha256": "e5bc12b5f6884e8a6a7d6b69ccecdaae620b915217f24f161a8b7da8369293ae",
+        "pdf_page": 22,
+        "status": "pdf_verified"
+      },
+      "confirmation_basis": "Paraphrase retains the previously PDF-verified designated fact; assistant-reviewed at user request.",
+      "type": "paraphrased",
+      "paraphrase_of": "Q19"
+    }
+  ]
+}
