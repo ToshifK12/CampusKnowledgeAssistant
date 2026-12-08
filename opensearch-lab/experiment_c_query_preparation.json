@@ -1,0 +1,13 @@
+{
+  "completed_at_utc": "2026-12-08T18:11:36.898589+00:00",
+  "dataset_sha256": "a4719368a9d2016c4f0645db07ed8f91a0aa22d04c52476df4da7f605e6ae636",
+  "model": "opensearch-project/opensearch-neural-embed-v1",
+  "revision": "6bf3d28a4d19a62ef1a396c31ae9b13eccd798ba",
+  "dimensions": 2048,
+  "query_prompt": "Instruct: Given a web search query, retrieve relevant passages that answer the query\nQuery:",
+  "new_queries_this_run": 29,
+  "cached_queries_reused": 1,
+  "queries": 30,
+  "elapsed_seconds": 310.05808187500224,
+  "paid_api_calls": 0
+}

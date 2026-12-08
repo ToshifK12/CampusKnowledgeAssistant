@@ -1,0 +1,62 @@
+{
+  "experiment": "C: CPU feasibility benchmark only",
+  "completed_at_utc": "2026-12-08T08:30:21.116977+00:00",
+  "model": "opensearch-project/opensearch-neural-embed-v1",
+  "revision": "6bf3d28a4d19a62ef1a396c31ae9b13eccd798ba",
+  "parameter_count": 597875712,
+  "device": "cpu",
+  "dtype": "float32",
+  "threads": 4,
+  "dimensions": 2048,
+  "query_prompt": "Instruct: Given a web search query, retrieve relevant passages that answer the query\nQuery:",
+  "pooling": "masked mean",
+  "projection": "published 1024-to-2048 projection",
+  "normalized": true,
+  "load_and_download_seconds": 169.55756799998926,
+  "samples": [
+    {
+      "chunk_id": 469,
+      "tokens": 95,
+      "seconds": 9.579500958003337,
+      "text_sha256": "5fc83657c3badf90bffc82b285e20c02ac923946d76fe1a07b96c5c03d74d4b2"
+    },
+    {
+      "chunk_id": 467,
+      "tokens": 523,
+      "seconds": 10.565478000004077,
+      "text_sha256": "107332c59abd93d81d0ed5011ddbd96c76eec53f72a42f828fc593a33a2179c2"
+    },
+    {
+      "chunk_id": 985,
+      "tokens": 359,
+      "seconds": 9.877172417007387,
+      "text_sha256": "6757a56ba6a49c85fd6ca4dec7a7e0ef489c18ff09949e8f4b8bd6670f0b02c7"
+    },
+    {
+      "chunk_id": 993,
+      "tokens": 518,
+      "seconds": 10.847428291977849,
+      "text_sha256": "d3bfc80ab7488b6e15c337f24b9f5fea0050fe6fe899ffb611654985a4bd9aba"
+    },
+    {
+      "chunk_id": 73,
+      "tokens": 512,
+      "seconds": 10.47920158400666,
+      "text_sha256": "2c18eb9b01e0d947b0329786ad3b9319b93083fec79740c0448333ac9e6b1db4"
+    }
+  ],
+  "query_tokens": 32,
+  "query_seconds": 9.927754125004867,
+  "median_document_seconds": 10.47920158400666,
+  "mean_document_seconds": 10.269756250199862,
+  "estimated_967_seconds_using_sample_mean": 9930.854293943266,
+  "estimated_range_967_seconds_using_sample_min_max": [
+    9263.377426389226,
+    10489.46315834258
+  ],
+  "peak_process_rss_bytes": 982843392,
+  "index_created": false,
+  "full_ingestion_completed": false,
+  "paid_api_calls": 0,
+  "limitations": "Five nonrandom samples; runtime estimate excludes full-corpus token mix, indexing, throttling, and memory-pressure variation."
+}

@@ -1,0 +1,67 @@
+{
+  "experiment": "B: one-passage local sparse sample",
+  "completed_at_utc": "2026-12-08T08:08:35.064228+00:00",
+  "requested_model": "opensearch-neural-sparse-encoding-asym-v1",
+  "actual_model": "amazon/neural-sparse/opensearch-neural-sparse-encoding-v2-distill",
+  "substitution_user_approved": true,
+  "model_version": "1.0.0",
+  "index": "campus-lab-sparse-v2-distill-v1",
+  "chunk_id": 469,
+  "page": 199,
+  "source_file": "minot_undergraduate_catalog_2026-27.pdf",
+  "ingest_processor": "sparse_encoding",
+  "query_type": "neural_sparse",
+  "prune_type": "max_ratio",
+  "prune_ratio": 0.1,
+  "stored_terms": 143,
+  "top_weighted_terms": [
+    [
+      "cs",
+      2.4815505
+    ],
+    [
+      "##ci",
+      2.279243
+    ],
+    [
+      "111",
+      1.9771138
+    ],
+    [
+      "185",
+      1.9614275
+    ],
+    [
+      "digital",
+      1.9515868
+    ],
+    [
+      "fundamental",
+      1.7815548
+    ],
+    [
+      "160",
+      1.7514205
+    ],
+    [
+      "bit",
+      1.7424816
+    ],
+    [
+      "275",
+      1.737552
+    ],
+    [
+      "pre",
+      1.6468763
+    ]
+  ],
+  "query": "Which earlier programming classes do I need before Computer and Digital Hardware?",
+  "returned_chunk_ids": [
+    469
+  ],
+  "index_count": 1,
+  "paid_api_calls": 0,
+  "full_ingestion_completed": false,
+  "limitation": "Single-document mechanics test only, not retrieval quality evaluation. Model may truncate long passages."
+}

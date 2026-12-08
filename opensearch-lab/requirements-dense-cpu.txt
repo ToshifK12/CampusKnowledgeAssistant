@@ -1,0 +1,6 @@
+# Experiment C only; use the separate .venv-cpu environment.
+torch>=2.6,<3
+transformers>=4.51,<6
+huggingface-hub>=0.34,<2
+safetensors>=0.5,<1
+requests>=2.32,<3

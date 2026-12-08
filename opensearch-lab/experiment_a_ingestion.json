@@ -1,0 +1,20 @@
+{
+  "experiment": "A: full OpenSearch embed-at-ingest",
+  "completed_at_utc": "2026-12-08T08:02:42.689084+00:00",
+  "source_index": "campus-lab-chunks-v1",
+  "target_index": "campus-lab-ingest-openai-v1",
+  "source_count": 967,
+  "target_count": 967,
+  "new_passage_embeddings_this_run": 966,
+  "existing_passages_skipped": 1,
+  "model": "text-embedding-3-small",
+  "dimensions": 1536,
+  "ingest_processor": "text_embedding",
+  "processor_batch_size": 16,
+  "original_index_fingerprint_before": "ef2f9e2360f482ec294ffc8182328e8bea7dd7785a7d33c269ecdc57b3d4cd0f",
+  "original_index_fingerprint_after": "ef2f9e2360f482ec294ffc8182328e8bea7dd7785a7d33c269ecdc57b3d4cd0f",
+  "all_text_and_metadata_match": true,
+  "all_vectors_valid": true,
+  "python_supplied_vectors": false,
+  "postgres_accessed": false
+}

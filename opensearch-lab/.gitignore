@@ -24,3 +24,6 @@ logs/
 tmp/
 .DS_Store
 security_scan_local.json
+
+# Experiment C isolated CPU runtime
+.venv-cpu/

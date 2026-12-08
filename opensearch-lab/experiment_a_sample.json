@@ -1,0 +1,17 @@
+{
+  "experiment": "A: one-passage embed-at-ingest sample",
+  "source_index": "campus-lab-chunks-v1",
+  "new_index": "campus-lab-ingest-openai-v1",
+  "pipeline": "campus-lab-openai-text-embedding-v1",
+  "chunk_id": 467,
+  "source_file": "minot_undergraduate_catalog_2026-27.pdf",
+  "page": 199,
+  "text_sha256": "107332c59abd93d81d0ed5011ddbd96c76eec53f72a42f828fc593a33a2179c2",
+  "embedding_dimensions": 1536,
+  "vector_supplied_by_python": false,
+  "source_index_count_before": 967,
+  "source_index_count_after": 967,
+  "target_index_count": 1,
+  "full_ingestion_completed": false,
+  "model": "text-embedding-3-small"
+}
