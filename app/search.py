@@ -1,10 +1,13 @@
 from psycopg.rows import dict_row
 
-from ingest import connect_db
 from app.embeddings import embed_text
+from app.permissions import allowed_access_levels
+from ingest import connect_db
 
 
-def semantic_search(question, limit=20):
+def semantic_search(question, limit=20, *, role):
+    access_levels = allowed_access_levels(role)
+
     if not isinstance(question, str) or not question.strip():
         raise ValueError("Question must be a nonempty string.")
 
@@ -28,6 +31,9 @@ def semantic_search(question, limit=20):
                     chunks.id AS chunk_id,
                     chunks.document_id,
                     documents.title,
+                    documents.year,
+                    documents.version_year,
+                    documents.policy_key,
                     chunks.page,
                     documents.url,
                     chunks.text,
@@ -36,10 +42,27 @@ def semantic_search(question, limit=20):
                 JOIN documents
                     ON chunks.document_id = documents.id
                 WHERE chunks.embedding IS NOT NULL
+                  AND documents.access_level = ANY(%s::text[])
+                  AND (
+                      documents.policy_key IS NULL
+                      OR NOT EXISTS (
+                          SELECT 1
+                          FROM documents AS newer
+                          WHERE newer.policy_key = documents.policy_key
+                            AND newer.access_level = ANY(%s::text[])
+                            AND newer.version_year > documents.version_year
+                      )
+                  )
                 ORDER BY chunks.embedding <=> %s::vector
                 LIMIT %s;
                 """,
-                (vector_text, vector_text, limit),
+                (
+                    vector_text,
+                    access_levels,
+                    access_levels,
+                    vector_text,
+                    limit,
+                ),
             )
 
             return cursor.fetchall()

@@ -1,19 +1,25 @@
 import logging
 
 import psycopg
-from fastapi import FastAPI, HTTPException
 from openai import APIError, APITimeoutError, RateLimitError
 from pydantic import BaseModel, Field, field_validator
+from app.auth import UserResponse, get_current_user
+from app.documents import router as documents_router
 
+
+from fastapi import Depends, FastAPI, HTTPException
 from app.answer import AnswerGenerationError
 from app.ask import ask_question
 from app.hybrid_search import hybrid_search
+
+from app.auth import router as auth_router
 
 
 logger = logging.getLogger(__name__)
 
 app = FastAPI()
-
+app.include_router(auth_router)
+app.include_router(documents_router)
 
 class QuestionRequest(BaseModel):
     question: str = Field(min_length=1, max_length=2000)
@@ -75,12 +81,16 @@ def hello():
 
 
 @app.post("/search", response_model=SearchResponse)
-def search(request: SearchRequest):
+def search(
+    request: SearchRequest,
+    current_user: UserResponse = Depends(get_current_user),
+):
     try:
         results = hybrid_search(
             request.question,
             limit=request.limit,
             candidate_limit=max(20, request.limit),
+            role=current_user.role,
         )
 
     except APITimeoutError as exc:
@@ -119,9 +129,15 @@ def search(request: SearchRequest):
 
 
 @app.post("/ask", response_model=AskResponse)
-def ask(request: AskRequest):
+def ask(
+    request: AskRequest,
+    current_user: UserResponse = Depends(get_current_user),
+):
     try:
-        result = ask_question(request.question)
+        result = ask_question(
+        request.question,
+        role=current_user.role,
+    )
 
     except APITimeoutError as exc:
         logger.exception("An AI service timed out.")

@@ -6,16 +6,20 @@ Planned answers will use university documents and include citations pointing to 
 
 ## Current progress
 
-The FastAPI backend runs locally. Its welcome endpoint returns:
+The local FastAPI backend supports authenticated hybrid search and
+answers with document/page citations.
 
-```json
-{"message": "Welcome"}
-```
+Three university documents are stored as 967 passages in PostgreSQL,
+with 1,536-dimensional embeddings.
 
-Document search and question answering are not implemented yet.
+Implemented:
+- Argon2 password hashing, signup, and 30-minute JWT login.
+- SQL permission filtering for student, professor, and admin roles.
+- Admin-only PDF uploads; embeddings are generated separately.
+- Newest-accessible policy selection and historical comparison evidence.
 
-Three university documents have been ingested into 969 page-labeled
-chunks. All chunks have 1,536-dimensional embeddings stored in Postgres.
+Verification: 21 local tests pass. One paid answer test is skipped by
+default and passed separately on a fictional policy-version example.
 
 ## Local setup
 
@@ -388,19 +392,58 @@ The simulated failures tested handlers directly, not through HTTP.
 
 ## User accounts: database foundation
 
-The users table stores an automatically generated ID, a unique
-username, a password_hash, and a role.
+## Authentication, permissions, and policy versions
 
-Allowed roles are student, professor, and admin. The default is
-student. A database CHECK constraint rejects other role values.
+- Signup creates student accounts and stores Argon2 password hashes.
+- Login returns a JWT valid for 30 minutes.
+- `/auth/me`, `/search`, and `/ask` require a valid bearer token.
+- Roles are loaded from Postgres on each authenticated request.
+- Public signup cannot grant professor or admin access.
 
-To create the table on a database where it does not exist:
+Access levels:
+- Student: public and student.
+- Professor: public, student, and professor.
+- Admin: all four levels.
 
-docker exec -i campus-db psql -U campus_user -d campus_knowledge -v ON_ERROR_STOP=1 < sql/users.sql
+`POST /documents` requires admin access. It accepts a PDF and metadata,
+limits files to 20 MiB at the application level, rejects duplicate source
+URLs, and stores page-labeled chunks. Embeddings remain pending until
+generated separately with the existing embedding script.
 
-Verified the table definition and rejection of an invalid role.
-No test accounts remain.
+Documents sharing a `policy_key` are treated as editions of one policy.
+Postgres derives `version_year` from the starting year. Retrieval selects
+the newest accessible edition; ungrouped documents remain independent.
+The answer pipeline can add one older accessible passage per policy group
+for comparison and is instructed to cite both editions when rules differ.
 
-Signup, password hashing, login, and permission enforcement are
-not implemented yet. The password_hash column does not hash
-passwords automatically.
+### Configuration
+
+The local `.env` needs `JWT_SECRET_KEY` in addition to the existing
+database and OpenAI settings. Use a randomly generated secret of at least
+32 bytes. Never commit `.env`, signing secrets, or access tokens.
+
+For a fresh database, create both `sql/schema.sql` and `sql/users.sql`.
+Existing databases require migration; do not rerun CREATE TABLE blindly.
+
+### Tests
+
+```bash
+python -m pytest app/test -v
+```
+
+Verified: 21 passed, 1 skipped. Tests use temporary fictional records,
+mock embeddings, and mock PDF extraction for upload checks.
+
+The opt-in answer test makes one paid OpenAI request:
+
+```bash
+RUN_LIVE_ANSWER_TEST=1 python -m pytest app/test/test_versions.py -k answer_uses_latest_policy -v -s
+```
+
+It passed separately: the answer used the fictional 2026 five-day rule
+and explained the conflicting 2024 two-day rule with both citations.
+
+Limitations: this is one controlled answer example, not general accuracy
+evidence. Historical comparison samples one passage per policy group.
+Upload tests do not verify real PDF conversion. New uploads need embeddings
+before vector retrieval can use them.

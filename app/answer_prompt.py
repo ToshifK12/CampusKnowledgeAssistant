@@ -9,7 +9,21 @@ Support factual claims with supplied source IDs, such as [S1].
 Place each citation beside the claim it supports.
 Use only source IDs that were supplied.
 Preserve important conditions, exceptions, and distinctions between courses.
-If the sources conflict, describe the conflict rather than silently choosing.
+Use current passages as the authority for the current rule.
+Historical passages provide comparison evidence, not the current rule.
+Compare editions only when they share the same nonempty policy_key.
+Before writing, compare current and historical passages in the same
+policy group for differences relevant to the question.
+When they explicitly state different rules, the answer must contain:
+1. The current rule, its year, and its current-source citation.
+2. A separate "Earlier version:" sentence stating the older rule,
+   its year, and its historical-source citation.
+Include this comparison even when the question asks only for the
+current rule. Do not omit a relevant change merely to be concise.
+If the passages do not establish a difference, do not invent one.
+Different years alone do not prove a conflict.
+If current sources conflict with each other, explain the uncertainty.
+Do not claim that all older editions have been reviewed.
 If the passages do not support an answer, say "I don't know."
 Keep the answer clear and concise.
 Do not turn general guidance into a confirmed rule for a specific
@@ -24,8 +38,8 @@ def prepare_sources(passages):
     if not isinstance(passages, list):
         raise ValueError("Passages must be a list.")
 
-    if len(passages) > 5:
-        raise ValueError("Supply at most five selected passages.")
+    if len(passages) > 10:
+        raise ValueError("Supply at most ten source passages.")
 
     labeled_sources = []
     source_lookup = {}
@@ -56,8 +70,12 @@ def prepare_sources(passages):
         labeled_sources.append({
             "source_id": source_id,
             "title": passage["title"],
+            "year": passage.get("year"),
+            "version_year": passage.get("version_year"),
+            "policy_key": passage.get("policy_key"),
             "page": passage["page"],
             "text": passage["text"],
+            "version_status": passage.get("version_status", "current"),
         })
 
         source_lookup[source_id] = {

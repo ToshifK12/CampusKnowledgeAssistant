@@ -6,7 +6,11 @@ CREATE TABLE documents (
     department TEXT NOT NULL,
     url TEXT NOT NULL CONSTRAINT documents_url_unique UNIQUE,
     access_level TEXT NOT NULL,
-    year TEXT NOT NULL
+    year TEXT NOT NULL,
+    policy_key TEXT,
+    version_year INTEGER GENERATED ALWAYS AS (
+        (substring(year FROM '^[0-9]{4}'))::INTEGER
+    ) STORED
 );
 
 CREATE TABLE chunks (

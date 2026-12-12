@@ -1,9 +1,12 @@
 from psycopg.rows import dict_row
 
+from app.permissions import allowed_access_levels
 from ingest import connect_db
 
 
-def keyword_search(query, limit=20):
+def keyword_search(query, limit=20, *, role):
+    access_levels = allowed_access_levels(role)
+
     if not isinstance(query, str) or not query.strip():
         raise ValueError("Query must be a nonempty string.")
 
@@ -24,6 +27,9 @@ def keyword_search(query, limit=20):
                     chunks.id AS chunk_id,
                     chunks.document_id,
                     documents.title,
+                    documents.year,
+                    documents.version_year,
+                    documents.policy_key,
                     chunks.page,
                     documents.url,
                     chunks.text,
@@ -33,10 +39,26 @@ def keyword_search(query, limit=20):
                     ON chunks.document_id = documents.id
                 CROSS JOIN search
                 WHERE chunks.search_vector @@ search.terms
+                  AND documents.access_level = ANY(%s::text[])
+                  AND (
+                      documents.policy_key IS NULL
+                      OR NOT EXISTS (
+                          SELECT 1
+                          FROM documents AS newer
+                          WHERE newer.policy_key = documents.policy_key
+                            AND newer.access_level = ANY(%s::text[])
+                            AND newer.version_year > documents.version_year
+                      )
+                  )
                 ORDER BY score DESC, chunks.id ASC
                 LIMIT %s;
                 """,
-                (query, limit),
+                (
+                    query,
+                    access_levels,
+                    access_levels,
+                    limit,
+                ),
             )
 
             return cursor.fetchall()

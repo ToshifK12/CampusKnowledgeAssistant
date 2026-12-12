@@ -29,6 +29,9 @@ def reciprocal_rank_fusion(result_lists, limit=20, k=60):
                     "chunk_id": chunk_id,
                     "document_id": result["document_id"],
                     "title": result["title"],
+                    "year": result.get("year"),
+                    "version_year": result.get("version_year"),
+                    "policy_key": result.get("policy_key"),
                     "page": result["page"],
                     "url": result["url"],
                     "text": result["text"],
@@ -47,7 +50,7 @@ def reciprocal_rank_fusion(result_lists, limit=20, k=60):
     return ranked[:limit]
 
 
-def hybrid_search(question, limit=20, candidate_limit=20, k=60):
+def hybrid_search(question, limit=20, candidate_limit=20, k=60, *, role):
     if not isinstance(question, str) or not question.strip():
         raise ValueError("Question must be a nonempty string.")
 
@@ -58,8 +61,8 @@ def hybrid_search(question, limit=20, candidate_limit=20, k=60):
     if not limit <= candidate_limit <= 100:
         raise ValueError("Require limit <= candidate_limit <= 100.")
 
-    semantic_results = semantic_search(question, limit=candidate_limit)
-    keyword_results = keyword_search(question, limit=candidate_limit)
+    semantic_results = semantic_search(question, limit=candidate_limit, role=role)
+    keyword_results = keyword_search(question, limit=candidate_limit, role=role)
 
     return reciprocal_rank_fusion(
         {
