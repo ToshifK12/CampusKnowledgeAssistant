@@ -1,0 +1,30 @@
+{
+  "status": "pre_run_estimate_not_measured_usage",
+  "plugin_release_checked": "3.10.0.0",
+  "questions": 30,
+  "query_tokens_total_tiktoken": 497,
+  "score_variants": 77,
+  "rrf_variants": 5,
+  "variants_total": 82,
+  "search_executions_per_full_optimizer": 2460,
+  "dense_embedding_request_budget_without_cache_or_retries": 2460,
+  "dense_optimizer_estimated_input_tokens": 40754,
+  "assumed_openai_usd_per_million_input_tokens": 0.02,
+  "dense_optimizer_estimated_usd": 0.00081508,
+  "extra_neural_requests_for_one_30_question_recheck": 30,
+  "extra_recheck_estimated_usd": 0.00000994,
+  "sparse_paid_api_calls": 0,
+  "notes": [
+    "The optimizer builds and executes a search separately for each variant and question.",
+    "Count assumes one embedding request per neural search, no caching benefit, one node and no retries or extra diagnostic searches.",
+    "Actual inference/request count must be checked; this is not a hard upper bound or a billing report.",
+    "Existing Python embedding caches are not used by an SRW neural query.",
+    "Sparse inference is local but consumes CPU and memory.",
+    "The same development questions are used for tuning and scoring; results are not held out."
+  ],
+  "sources": [
+    "https://github.com/opensearch-project/search-relevance/blob/3.10.0.0/src/main/java/org/opensearch/searchrelevance/experiment/ExperimentOptionsForHybridSearch.java",
+    "https://github.com/opensearch-project/search-relevance/blob/3.10.0.0/src/main/java/org/opensearch/searchrelevance/executors/ExperimentTaskManager.java",
+    "https://developers.openai.com/api/docs/models/text-embedding-3-small"
+  ]
+}

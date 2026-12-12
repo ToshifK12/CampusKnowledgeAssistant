@@ -1,0 +1,97 @@
+{
+  "name": "campus-lab-srw-queries-a4719368a9d2",
+  "description": "Thirty existing campus development questions",
+  "sampling": "manual",
+  "querySetQueries": [
+    {
+      "queryText": "What is the prerequisite for CSCI 161?"
+    },
+    {
+      "queryText": "What is the prerequisite for CSCI 242?"
+    },
+    {
+      "queryText": "What is the prerequisite for CSCI 243?"
+    },
+    {
+      "queryText": "What is the prerequisite for CSCI 221?"
+    },
+    {
+      "queryText": "What is the prerequisite for CSCI 258?"
+    },
+    {
+      "queryText": "How many credit hours is Computer Science I, CSCI 160?"
+    },
+    {
+      "queryText": "How do I drop a class while remaining enrolled in other classes?"
+    },
+    {
+      "queryText": "When is the no-record drop deadline in a standard 16-week fall semester?"
+    },
+    {
+      "queryText": "What transcript grade appears if I drop after the no-record drop period?"
+    },
+    {
+      "queryText": "Who must approve a late course drop?"
+    },
+    {
+      "queryText": "How many credits do I need to be eligible for Federal Direct Loans?"
+    },
+    {
+      "queryText": "If I plan to take fewer than 12 credits, what should I do about financial aid?"
+    },
+    {
+      "queryText": "Can I accept financial aid before completing selected FAFSA verification?"
+    },
+    {
+      "queryText": "What minimum cumulative GPA does the Financial Aid Guide list for satisfactory academic progress?"
+    },
+    {
+      "queryText": "What fraction of attempted credits must I complete under the Financial Aid Guide standards?"
+    },
+    {
+      "queryText": "What is the aggregate undergraduate Federal Direct Loan borrowing limit for dependent students?"
+    },
+    {
+      "queryText": "How do students authenticate to the campus MSU wireless network?"
+    },
+    {
+      "queryText": "How long is my student email account available after my final enrolled class?"
+    },
+    {
+      "queryText": "Who should I contact if I am dropped from a course for non-payment of tuition?"
+    },
+    {
+      "queryText": "How does the handbook calculate GPA from honor points and earned credits?"
+    },
+    {
+      "queryText": "I finished the first programming class. What class and grade do I need before I can sign up for CS II?"
+    },
+    {
+      "queryText": "I'm hoping to start Algorithms and Data Structures I next term. What do I have to pass first?"
+    },
+    {
+      "queryText": "Can I jump into Algorithms and Data Structures II, or is there an earlier class I need to pass?"
+    },
+    {
+      "queryText": "I want to quit one of my classes but keep the others. Where do I go to do that?"
+    },
+    {
+      "queryText": "If I change my mind about a fall class, how soon do I need to leave so it won't appear on my record? Assume it's a regular semester."
+    },
+    {
+      "queryText": "I'm cutting back my schedule. What's the smallest course load I can carry and still get a federal student loan?"
+    },
+    {
+      "queryText": "I won't be going full time this term. Who should I tell so my funding gets sorted out?"
+    },
+    {
+      "queryText": "They picked my FAFSA for extra checks. Can I say yes to my aid package while those checks are still unfinished?"
+    },
+    {
+      "queryText": "I'm trying to get my laptop online at school. Which wireless connection should I choose, and what do I sign in with?"
+    },
+    {
+      "queryText": "I got kicked out of a class because my bill wasn't paid. Which office should I talk to?"
+    }
+  ]
+}

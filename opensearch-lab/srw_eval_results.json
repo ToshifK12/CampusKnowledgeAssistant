@@ -1,0 +1,5618 @@
+{
+  "completed_at_utc": "2026-12-12T07:59:21.088486+00:00",
+  "dataset_sha256": "a4719368a9d2016c4f0645db07ed8f91a0aa22d04c52476df4da7f605e6ae636",
+  "paid_api_calls": 0,
+  "remote_prediction_count_before": 2460,
+  "remote_prediction_count_after": 2460,
+  "dense_query_mode": "Cached OpenAI vectors in knn; optimizer used neural remote inference",
+  "sparse_query_mode": "Same deployed local v2-distill neural_sparse",
+  "candidate_depth": 20,
+  "result_size": 20,
+  "selected_parameters": {
+    "dense": "combination=arithmetic_mean, normalization=l2, weights=0.5;0.5",
+    "sparse": "combination=rrf, rank_constant=20"
+  },
+  "verified_corpus_counts": {
+    "campus-lab-chunks-v1": 967,
+    "campus-lab-ingest-openai-v1": 967,
+    "campus-lab-sparse-v2-distill-v1": 967,
+    "campus-lab-neural-embed-v1": 967
+  },
+  "index_settings_unchanged": true,
+  "summary": {
+    "dense": {
+      "exact": {
+        "recall_at_5": 0.95,
+        "mrr_at_20": 0.7088095238095238
+      },
+      "paraphrased": {
+        "recall_at_5": 0.6,
+        "mrr_at_20": 0.31357142857142856
+      },
+      "all": {
+        "recall_at_5": 0.8333333333333334,
+        "mrr_at_20": 0.5770634920634922
+      }
+    },
+    "sparse": {
+      "exact": {
+        "recall_at_5": 0.9,
+        "mrr_at_20": 0.69375
+      },
+      "paraphrased": {
+        "recall_at_5": 0.6,
+        "mrr_at_20": 0.5549242424242424
+      },
+      "all": {
+        "recall_at_5": 0.8,
+        "mrr_at_20": 0.6474747474747475
+      }
+    }
+  },
+  "saved_baselines": {
+    "Saved original dense min_max 0.7/0.3": {
+      "exact": {
+        "recall_at_5": 1.0,
+        "mrr_at_20": 0.6283333333333333
+      },
+      "paraphrased": {
+        "recall_at_5": 0.5,
+        "mrr_at_20": 0.2519444444444444
+      },
+      "all": {
+        "recall_at_5": 0.8333333333333334,
+        "mrr_at_20": 0.5028703703703703
+      }
+    },
+    "Saved A dense min_max 0.7/0.3": {
+      "exact": {
+        "recall_at_5": 1.0,
+        "mrr_at_20": 0.62
+      },
+      "paraphrased": {
+        "recall_at_5": 0.4,
+        "mrr_at_20": 0.23472222222222222
+      },
+      "all": {
+        "recall_at_5": 0.8,
+        "mrr_at_20": 0.49157407407407405
+      }
+    },
+    "Saved keyword+sparse min_max 0.5/0.5": {
+      "exact": {
+        "recall_at_5": 0.9,
+        "mrr_at_20": 0.675
+      },
+      "paraphrased": {
+        "recall_at_5": 0.7,
+        "mrr_at_20": 0.4976190476190476
+      },
+      "all": {
+        "recall_at_5": 0.8333333333333334,
+        "mrr_at_20": 0.6158730158730158
+      }
+    }
+  },
+  "questions": [
+    {
+      "id": "Q01",
+      "question": "What is the prerequisite for CSCI 161?",
+      "type": "exact",
+      "relevant_chunk_ids": [
+        467
+      ],
+      "metrics": {
+        "dense": {
+          "recall_at_5": 1.0,
+          "rr_at_20": 0.2
+        },
+        "sparse": {
+          "recall_at_5": 0.0,
+          "rr_at_20": 0.16666666666666666
+        }
+      },
+      "rankings": {
+        "dense": [
+          {
+            "chunk_id": 468,
+            "score": 0.24992976
+          },
+          {
+            "chunk_id": 471,
+            "score": 0.2422159
+          },
+          {
+            "chunk_id": 472,
+            "score": 0.23782355
+          },
+          {
+            "chunk_id": 470,
+            "score": 0.2372405
+          },
+          {
+            "chunk_id": 467,
+            "score": 0.22463597
+          },
+          {
+            "chunk_id": 213,
+            "score": 0.21706155
+          },
+          {
+            "chunk_id": 198,
+            "score": 0.21181175
+          },
+          {
+            "chunk_id": 197,
+            "score": 0.21155629
+          },
+          {
+            "chunk_id": 194,
+            "score": 0.20461178
+          },
+          {
+            "chunk_id": 469,
+            "score": 0.19543418
+          },
+          {
+            "chunk_id": 475,
+            "score": 0.18547785
+          },
+          {
+            "chunk_id": 473,
+            "score": 0.18445762
+          },
+          {
+            "chunk_id": 196,
+            "score": 0.17964028
+          },
+          {
+            "chunk_id": 474,
+            "score": 0.17943472
+          },
+          {
+            "chunk_id": 199,
+            "score": 0.17556855
+          },
+          {
+            "chunk_id": 195,
+            "score": 0.17184317
+          },
+          {
+            "chunk_id": 389,
+            "score": 0.17087504
+          },
+          {
+            "chunk_id": 214,
+            "score": 0.16944079
+          },
+          {
+            "chunk_id": 192,
+            "score": 0.16604954
+          },
+          {
+            "chunk_id": 440,
+            "score": 0.106717855
+          }
+        ],
+        "sparse": [
+          {
+            "chunk_id": 468,
+            "score": 0.0952381
+          },
+          {
+            "chunk_id": 471,
+            "score": 0.08893281
+          },
+          {
+            "chunk_id": 470,
+            "score": 0.08514493
+          },
+          {
+            "chunk_id": 472,
+            "score": 0.08012821
+          },
+          {
+            "chunk_id": 213,
+            "score": 0.07846154
+          },
+          {
+            "chunk_id": 467,
+            "score": 0.07703704
+          },
+          {
+            "chunk_id": 469,
+            "score": 0.07575758
+          },
+          {
+            "chunk_id": 198,
+            "score": 0.066740826
+          },
+          {
+            "chunk_id": 197,
+            "score": 0.066017315
+          },
+          {
+            "chunk_id": 473,
+            "score": 0.065126054
+          },
+          {
+            "chunk_id": 194,
+            "score": 0.061111115
+          },
+          {
+            "chunk_id": 474,
+            "score": 0.060123786
+          },
+          {
+            "chunk_id": 196,
+            "score": 0.058333337
+          },
+          {
+            "chunk_id": 91,
+            "score": 0.056891024
+          },
+          {
+            "chunk_id": 217,
+            "score": 0.05409357
+          },
+          {
+            "chunk_id": 475,
+            "score": 0.05357143
+          },
+          {
+            "chunk_id": 160,
+            "score": 0.037037037
+          },
+          {
+            "chunk_id": 200,
+            "score": 0.032258064
+          },
+          {
+            "chunk_id": 389,
+            "score": 0.03125
+          },
+          {
+            "chunk_id": 216,
+            "score": 0.029411765
+          }
+        ]
+      }
+    },
+    {
+      "id": "Q02",
+      "question": "What is the prerequisite for CSCI 242?",
+      "type": "exact",
+      "relevant_chunk_ids": [
+        468
+      ],
+      "metrics": {
+        "dense": {
+          "recall_at_5": 1.0,
+          "rr_at_20": 1.0
+        },
+        "sparse": {
+          "recall_at_5": 1.0,
+          "rr_at_20": 1.0
+        }
+      },
+      "rankings": {
+        "dense": [
+          {
+            "chunk_id": 468,
+            "score": 0.24313515
+          },
+          {
+            "chunk_id": 474,
+            "score": 0.23311217
+          },
+          {
+            "chunk_id": 472,
+            "score": 0.23069201
+          },
+          {
+            "chunk_id": 471,
+            "score": 0.2279326
+          },
+          {
+            "chunk_id": 213,
+            "score": 0.22063138
+          },
+          {
+            "chunk_id": 214,
+            "score": 0.2189053
+          },
+          {
+            "chunk_id": 196,
+            "score": 0.21771859
+          },
+          {
+            "chunk_id": 197,
+            "score": 0.21605551
+          },
+          {
+            "chunk_id": 198,
+            "score": 0.21559805
+          },
+          {
+            "chunk_id": 473,
+            "score": 0.21527794
+          },
+          {
+            "chunk_id": 470,
+            "score": 0.1979034
+          },
+          {
+            "chunk_id": 469,
+            "score": 0.1916959
+          },
+          {
+            "chunk_id": 475,
+            "score": 0.1862871
+          },
+          {
+            "chunk_id": 467,
+            "score": 0.18486373
+          },
+          {
+            "chunk_id": 199,
+            "score": 0.17637959
+          },
+          {
+            "chunk_id": 195,
+            "score": 0.1712298
+          },
+          {
+            "chunk_id": 192,
+            "score": 0.16715531
+          },
+          {
+            "chunk_id": 191,
+            "score": 0.108418144
+          },
+          {
+            "chunk_id": 440,
+            "score": 0.10767876
+          },
+          {
+            "chunk_id": 443,
+            "score": 0.10765132
+          }
+        ],
+        "sparse": [
+          {
+            "chunk_id": 468,
+            "score": 0.0952381
+          },
+          {
+            "chunk_id": 472,
+            "score": 0.085454546
+          },
+          {
+            "chunk_id": 471,
+            "score": 0.083333336
+          },
+          {
+            "chunk_id": 474,
+            "score": 0.0819398
+          },
+          {
+            "chunk_id": 196,
+            "score": 0.07993731
+          },
+          {
+            "chunk_id": 214,
+            "score": 0.0729443
+          },
+          {
+            "chunk_id": 469,
+            "score": 0.07289003
+          },
+          {
+            "chunk_id": 473,
+            "score": 0.07275133
+          },
+          {
+            "chunk_id": 213,
+            "score": 0.07225806
+          },
+          {
+            "chunk_id": 198,
+            "score": 0.070370376
+          },
+          {
+            "chunk_id": 470,
+            "score": 0.06363636
+          },
+          {
+            "chunk_id": 200,
+            "score": 0.06155303
+          },
+          {
+            "chunk_id": 197,
+            "score": 0.06071429
+          },
+          {
+            "chunk_id": 194,
+            "score": 0.06003584
+          },
+          {
+            "chunk_id": 467,
+            "score": 0.059027776
+          },
+          {
+            "chunk_id": 389,
+            "score": 0.052027028
+          },
+          {
+            "chunk_id": 195,
+            "score": 0.029411765
+          },
+          {
+            "chunk_id": 480,
+            "score": 0.028571429
+          },
+          {
+            "chunk_id": 475,
+            "score": 0.028571429
+          },
+          {
+            "chunk_id": 217,
+            "score": 0.027027028
+          }
+        ]
+      }
+    },
+    {
+      "id": "Q03",
+      "question": "What is the prerequisite for CSCI 243?",
+      "type": "exact",
+      "relevant_chunk_ids": [
+        468
+      ],
+      "metrics": {
+        "dense": {
+          "recall_at_5": 1.0,
+          "rr_at_20": 1.0
+        },
+        "sparse": {
+          "recall_at_5": 1.0,
+          "rr_at_20": 1.0
+        }
+      },
+      "rankings": {
+        "dense": [
+          {
+            "chunk_id": 468,
+            "score": 0.2502821
+          },
+          {
+            "chunk_id": 199,
+            "score": 0.24016297
+          },
+          {
+            "chunk_id": 195,
+            "score": 0.23767403
+          },
+          {
+            "chunk_id": 198,
+            "score": 0.23417328
+          },
+          {
+            "chunk_id": 470,
+            "score": 0.21049416
+          },
+          {
+            "chunk_id": 471,
+            "score": 0.20979884
+          },
+          {
+            "chunk_id": 469,
+            "score": 0.20366132
+          },
+          {
+            "chunk_id": 472,
+            "score": 0.19759414
+          },
+          {
+            "chunk_id": 473,
+            "score": 0.19686121
+          },
+          {
+            "chunk_id": 475,
+            "score": 0.19668815
+          },
+          {
+            "chunk_id": 467,
+            "score": 0.19550651
+          },
+          {
+            "chunk_id": 474,
+            "score": 0.19201282
+          },
+          {
+            "chunk_id": 196,
+            "score": 0.18926953
+          },
+          {
+            "chunk_id": 214,
+            "score": 0.17915651
+          },
+          {
+            "chunk_id": 213,
+            "score": 0.17832687
+          },
+          {
+            "chunk_id": 197,
+            "score": 0.17657238
+          },
+          {
+            "chunk_id": 192,
+            "score": 0.1744433
+          },
+          {
+            "chunk_id": 443,
+            "score": 0.10877496
+          },
+          {
+            "chunk_id": 191,
+            "score": 0.10764883
+          },
+          {
+            "chunk_id": 440,
+            "score": 0.10764471
+          }
+        ],
+        "sparse": [
+          {
+            "chunk_id": 468,
+            "score": 0.0952381
+          },
+          {
+            "chunk_id": 469,
+            "score": 0.082491584
+          },
+          {
+            "chunk_id": 471,
+            "score": 0.0819398
+          },
+          {
+            "chunk_id": 195,
+            "score": 0.08116883
+          },
+          {
+            "chunk_id": 470,
+            "score": 0.08
+          },
+          {
+            "chunk_id": 198,
+            "score": 0.0787037
+          },
+          {
+            "chunk_id": 473,
+            "score": 0.077380955
+          },
+          {
+            "chunk_id": 196,
+            "score": 0.06703297
+          },
+          {
+            "chunk_id": 472,
+            "score": 0.065591395
+          },
+          {
+            "chunk_id": 474,
+            "score": 0.063894525
+          },
+          {
+            "chunk_id": 467,
+            "score": 0.06363636
+          },
+          {
+            "chunk_id": 475,
+            "score": 0.06079855
+          },
+          {
+            "chunk_id": 217,
+            "score": 0.056891024
+          },
+          {
+            "chunk_id": 194,
+            "score": 0.055598456
+          },
+          {
+            "chunk_id": 389,
+            "score": 0.05409357
+          },
+          {
+            "chunk_id": 200,
+            "score": 0.05277778
+          },
+          {
+            "chunk_id": 199,
+            "score": 0.04347826
+          },
+          {
+            "chunk_id": 197,
+            "score": 0.032258064
+          },
+          {
+            "chunk_id": 213,
+            "score": 0.03125
+          },
+          {
+            "chunk_id": 452,
+            "score": 0.030303031
+          }
+        ]
+      }
+    },
+    {
+      "id": "Q04",
+      "question": "What is the prerequisite for CSCI 221?",
+      "type": "exact",
+      "relevant_chunk_ids": [
+        467
+      ],
+      "metrics": {
+        "dense": {
+          "recall_at_5": 1.0,
+          "rr_at_20": 0.5
+        },
+        "sparse": {
+          "recall_at_5": 1.0,
+          "rr_at_20": 0.5
+        }
+      },
+      "rankings": {
+        "dense": [
+          {
+            "chunk_id": 199,
+            "score": 0.22430074
+          },
+          {
+            "chunk_id": 467,
+            "score": 0.22164865
+          },
+          {
+            "chunk_id": 214,
+            "score": 0.22128338
+          },
+          {
+            "chunk_id": 196,
+            "score": 0.22072807
+          },
+          {
+            "chunk_id": 198,
+            "score": 0.22064638
+          },
+          {
+            "chunk_id": 389,
+            "score": 0.21880457
+          },
+          {
+            "chunk_id": 213,
+            "score": 0.21234336
+          },
+          {
+            "chunk_id": 468,
+            "score": 0.206629
+          },
+          {
+            "chunk_id": 470,
+            "score": 0.20645064
+          },
+          {
+            "chunk_id": 471,
+            "score": 0.2050041
+          },
+          {
+            "chunk_id": 469,
+            "score": 0.2002348
+          },
+          {
+            "chunk_id": 472,
+            "score": 0.19361576
+          },
+          {
+            "chunk_id": 473,
+            "score": 0.19271536
+          },
+          {
+            "chunk_id": 475,
+            "score": 0.19268642
+          },
+          {
+            "chunk_id": 474,
+            "score": 0.18728207
+          },
+          {
+            "chunk_id": 195,
+            "score": 0.1765779
+          },
+          {
+            "chunk_id": 197,
+            "score": 0.17525256
+          },
+          {
+            "chunk_id": 192,
+            "score": 0.17226738
+          },
+          {
+            "chunk_id": 440,
+            "score": 0.10928889
+          },
+          {
+            "chunk_id": 443,
+            "score": 0.108603284
+          }
+        ],
+        "sparse": [
+          {
+            "chunk_id": 198,
+            "score": 0.08608059
+          },
+          {
+            "chunk_id": 467,
+            "score": 0.080515295
+          },
+          {
+            "chunk_id": 389,
+            "score": 0.078869045
+          },
+          {
+            "chunk_id": 468,
+            "score": 0.0768116
+          },
+          {
+            "chunk_id": 469,
+            "score": 0.07670455
+          },
+          {
+            "chunk_id": 196,
+            "score": 0.07614943
+          },
+          {
+            "chunk_id": 213,
+            "score": 0.07571429
+          },
+          {
+            "chunk_id": 214,
+            "score": 0.07486631
+          },
+          {
+            "chunk_id": 470,
+            "score": 0.0729443
+          },
+          {
+            "chunk_id": 473,
+            "score": 0.0719697
+          },
+          {
+            "chunk_id": 471,
+            "score": 0.06797235
+          },
+          {
+            "chunk_id": 199,
+            "score": 0.067777775
+          },
+          {
+            "chunk_id": 472,
+            "score": 0.06082949
+          },
+          {
+            "chunk_id": 474,
+            "score": 0.059649125
+          },
+          {
+            "chunk_id": 217,
+            "score": 0.058080807
+          },
+          {
+            "chunk_id": 475,
+            "score": 0.055727556
+          },
+          {
+            "chunk_id": 200,
+            "score": 0.050641026
+          },
+          {
+            "chunk_id": 194,
+            "score": 0.037037037
+          },
+          {
+            "chunk_id": 480,
+            "score": 0.028571429
+          },
+          {
+            "chunk_id": 452,
+            "score": 0.027027028
+          }
+        ]
+      }
+    },
+    {
+      "id": "Q05",
+      "question": "What is the prerequisite for CSCI 258?",
+      "type": "exact",
+      "relevant_chunk_ids": [
+        468
+      ],
+      "metrics": {
+        "dense": {
+          "recall_at_5": 1.0,
+          "rr_at_20": 1.0
+        },
+        "sparse": {
+          "recall_at_5": 1.0,
+          "rr_at_20": 1.0
+        }
+      },
+      "rankings": {
+        "dense": [
+          {
+            "chunk_id": 468,
+            "score": 0.23730028
+          },
+          {
+            "chunk_id": 199,
+            "score": 0.23129907
+          },
+          {
+            "chunk_id": 214,
+            "score": 0.22902879
+          },
+          {
+            "chunk_id": 196,
+            "score": 0.22590461
+          },
+          {
+            "chunk_id": 198,
+            "score": 0.22479485
+          },
+          {
+            "chunk_id": 213,
+            "score": 0.21770638
+          },
+          {
+            "chunk_id": 192,
+            "score": 0.2152225
+          },
+          {
+            "chunk_id": 470,
+            "score": 0.20295478
+          },
+          {
+            "chunk_id": 471,
+            "score": 0.20137456
+          },
+          {
+            "chunk_id": 469,
+            "score": 0.1959782
+          },
+          {
+            "chunk_id": 475,
+            "score": 0.19315627
+          },
+          {
+            "chunk_id": 472,
+            "score": 0.1902071
+          },
+          {
+            "chunk_id": 467,
+            "score": 0.18951042
+          },
+          {
+            "chunk_id": 473,
+            "score": 0.18947534
+          },
+          {
+            "chunk_id": 474,
+            "score": 0.18545991
+          },
+          {
+            "chunk_id": 195,
+            "score": 0.17380449
+          },
+          {
+            "chunk_id": 197,
+            "score": 0.17281047
+          },
+          {
+            "chunk_id": 440,
+            "score": 0.15326849
+          },
+          {
+            "chunk_id": 389,
+            "score": 0.1167934
+          },
+          {
+            "chunk_id": 618,
+            "score": 0.10802483
+          }
+        ],
+        "sparse": [
+          {
+            "chunk_id": 468,
+            "score": 0.0952381
+          },
+          {
+            "chunk_id": 198,
+            "score": 0.0819398
+          },
+          {
+            "chunk_id": 196,
+            "score": 0.08166666
+          },
+          {
+            "chunk_id": 469,
+            "score": 0.07670455
+          },
+          {
+            "chunk_id": 389,
+            "score": 0.074728265
+          },
+          {
+            "chunk_id": 192,
+            "score": 0.07275133
+          },
+          {
+            "chunk_id": 214,
+            "score": 0.07248157
+          },
+          {
+            "chunk_id": 471,
+            "score": 0.07225806
+          },
+          {
+            "chunk_id": 470,
+            "score": 0.071794875
+          },
+          {
+            "chunk_id": 199,
+            "score": 0.0702381
+          },
+          {
+            "chunk_id": 213,
+            "score": 0.0692951
+          },
+          {
+            "chunk_id": 473,
+            "score": 0.06478579
+          },
+          {
+            "chunk_id": 472,
+            "score": 0.061111115
+          },
+          {
+            "chunk_id": 390,
+            "score": 0.06079855
+          },
+          {
+            "chunk_id": 467,
+            "score": 0.056349207
+          },
+          {
+            "chunk_id": 474,
+            "score": 0.05505279
+          },
+          {
+            "chunk_id": 195,
+            "score": 0.035714287
+          },
+          {
+            "chunk_id": 480,
+            "score": 0.030303031
+          },
+          {
+            "chunk_id": 475,
+            "score": 0.029411765
+          },
+          {
+            "chunk_id": 217,
+            "score": 0.027027028
+          }
+        ]
+      }
+    },
+    {
+      "id": "Q06",
+      "question": "How many credit hours is Computer Science I, CSCI 160?",
+      "type": "exact",
+      "relevant_chunk_ids": [
+        467
+      ],
+      "metrics": {
+        "dense": {
+          "recall_at_5": 1.0,
+          "rr_at_20": 0.5
+        },
+        "sparse": {
+          "recall_at_5": 1.0,
+          "rr_at_20": 1.0
+        }
+      },
+      "rankings": {
+        "dense": [
+          {
+            "chunk_id": 213,
+            "score": 0.22919554
+          },
+          {
+            "chunk_id": 467,
+            "score": 0.22406918
+          },
+          {
+            "chunk_id": 198,
+            "score": 0.22363669
+          },
+          {
+            "chunk_id": 197,
+            "score": 0.21994029
+          },
+          {
+            "chunk_id": 389,
+            "score": 0.21819273
+          },
+          {
+            "chunk_id": 196,
+            "score": 0.20652981
+          },
+          {
+            "chunk_id": 216,
+            "score": 0.20226395
+          },
+          {
+            "chunk_id": 469,
+            "score": 0.20010224
+          },
+          {
+            "chunk_id": 468,
+            "score": 0.1995954
+          },
+          {
+            "chunk_id": 470,
+            "score": 0.19603698
+          },
+          {
+            "chunk_id": 471,
+            "score": 0.19390532
+          },
+          {
+            "chunk_id": 475,
+            "score": 0.18519807
+          },
+          {
+            "chunk_id": 199,
+            "score": 0.18093814
+          },
+          {
+            "chunk_id": 472,
+            "score": 0.17199981
+          },
+          {
+            "chunk_id": 474,
+            "score": 0.16385064
+          },
+          {
+            "chunk_id": 440,
+            "score": 0.15155
+          },
+          {
+            "chunk_id": 192,
+            "score": 0.11310121
+          },
+          {
+            "chunk_id": 214,
+            "score": 0.11284261
+          },
+          {
+            "chunk_id": 618,
+            "score": 0.10969066
+          },
+          {
+            "chunk_id": 194,
+            "score": 0.10919418
+          }
+        ],
+        "sparse": [
+          {
+            "chunk_id": 467,
+            "score": 0.09307359
+          },
+          {
+            "chunk_id": 213,
+            "score": 0.08465609
+          },
+          {
+            "chunk_id": 200,
+            "score": 0.08166666
+          },
+          {
+            "chunk_id": 160,
+            "score": 0.07919255
+          },
+          {
+            "chunk_id": 389,
+            "score": 0.0737813
+          },
+          {
+            "chunk_id": 194,
+            "score": 0.07291667
+          },
+          {
+            "chunk_id": 198,
+            "score": 0.071794875
+          },
+          {
+            "chunk_id": 216,
+            "score": 0.071794875
+          },
+          {
+            "chunk_id": 470,
+            "score": 0.067027025
+          },
+          {
+            "chunk_id": 196,
+            "score": 0.066740826
+          },
+          {
+            "chunk_id": 197,
+            "score": 0.06335282
+          },
+          {
+            "chunk_id": 299,
+            "score": 0.061355315
+          },
+          {
+            "chunk_id": 469,
+            "score": 0.057189543
+          },
+          {
+            "chunk_id": 468,
+            "score": 0.057142857
+          },
+          {
+            "chunk_id": 91,
+            "score": 0.055944055
+          },
+          {
+            "chunk_id": 471,
+            "score": 0.054411765
+          },
+          {
+            "chunk_id": 475,
+            "score": 0.045454547
+          },
+          {
+            "chunk_id": 390,
+            "score": 0.03448276
+          },
+          {
+            "chunk_id": 192,
+            "score": 0.032258064
+          },
+          {
+            "chunk_id": 283,
+            "score": 0.03125
+          }
+        ]
+      }
+    },
+    {
+      "id": "Q07",
+      "question": "How do I drop a class while remaining enrolled in other classes?",
+      "type": "exact",
+      "relevant_chunk_ids": [
+        73
+      ],
+      "metrics": {
+        "dense": {
+          "recall_at_5": 0.0,
+          "rr_at_20": 0.14285714285714285
+        },
+        "sparse": {
+          "recall_at_5": 0.0,
+          "rr_at_20": 0.125
+        }
+      },
+      "rankings": {
+        "dense": [
+          {
+            "chunk_id": 1047,
+            "score": 0.25955242
+          },
+          {
+            "chunk_id": 1049,
+            "score": 0.24038962
+          },
+          {
+            "chunk_id": 1048,
+            "score": 0.22490962
+          },
+          {
+            "chunk_id": 76,
+            "score": 0.21250108
+          },
+          {
+            "chunk_id": 45,
+            "score": 0.21141852
+          },
+          {
+            "chunk_id": 72,
+            "score": 0.20906875
+          },
+          {
+            "chunk_id": 73,
+            "score": 0.20164005
+          },
+          {
+            "chunk_id": 47,
+            "score": 0.20109215
+          },
+          {
+            "chunk_id": 44,
+            "score": 0.19658051
+          },
+          {
+            "chunk_id": 75,
+            "score": 0.19283274
+          },
+          {
+            "chunk_id": 1062,
+            "score": 0.19251186
+          },
+          {
+            "chunk_id": 1063,
+            "score": 0.19173464
+          },
+          {
+            "chunk_id": 403,
+            "score": 0.15372598
+          },
+          {
+            "chunk_id": 1046,
+            "score": 0.12572151
+          },
+          {
+            "chunk_id": 674,
+            "score": 0.11990556
+          },
+          {
+            "chunk_id": 77,
+            "score": 0.11094522
+          },
+          {
+            "chunk_id": 1095,
+            "score": 0.109162584
+          },
+          {
+            "chunk_id": 765,
+            "score": 0.10908563
+          },
+          {
+            "chunk_id": 1096,
+            "score": 0.1089714
+          },
+          {
+            "chunk_id": 66,
+            "score": 0.108673856
+          }
+        ],
+        "sparse": [
+          {
+            "chunk_id": 1049,
+            "score": 0.09307359
+          },
+          {
+            "chunk_id": 1048,
+            "score": 0.08712122
+          },
+          {
+            "chunk_id": 1047,
+            "score": 0.08465609
+          },
+          {
+            "chunk_id": 76,
+            "score": 0.0819398
+          },
+          {
+            "chunk_id": 1013,
+            "score": 0.06904762
+          },
+          {
+            "chunk_id": 1012,
+            "score": 0.068571426
+          },
+          {
+            "chunk_id": 72,
+            "score": 0.06734007
+          },
+          {
+            "chunk_id": 73,
+            "score": 0.067307696
+          },
+          {
+            "chunk_id": 1062,
+            "score": 0.06623932
+          },
+          {
+            "chunk_id": 47,
+            "score": 0.06573276
+          },
+          {
+            "chunk_id": 45,
+            "score": 0.062030077
+          },
+          {
+            "chunk_id": 75,
+            "score": 0.060360365
+          },
+          {
+            "chunk_id": 995,
+            "score": 0.057899088
+          },
+          {
+            "chunk_id": 1063,
+            "score": 0.05756579
+          },
+          {
+            "chunk_id": 44,
+            "score": 0.056349207
+          },
+          {
+            "chunk_id": 1046,
+            "score": 0.04347826
+          },
+          {
+            "chunk_id": 674,
+            "score": 0.04
+          },
+          {
+            "chunk_id": 652,
+            "score": 0.03448276
+          },
+          {
+            "chunk_id": 403,
+            "score": 0.032258064
+          },
+          {
+            "chunk_id": 1008,
+            "score": 0.030303031
+          }
+        ]
+      }
+    },
+    {
+      "id": "Q08",
+      "question": "When is the no-record drop deadline in a standard 16-week fall semester?",
+      "type": "exact",
+      "relevant_chunk_ids": [
+        73
+      ],
+      "metrics": {
+        "dense": {
+          "recall_at_5": 1.0,
+          "rr_at_20": 1.0
+        },
+        "sparse": {
+          "recall_at_5": 1.0,
+          "rr_at_20": 1.0
+        }
+      },
+      "rankings": {
+        "dense": [
+          {
+            "chunk_id": 73,
+            "score": 0.3128159
+          },
+          {
+            "chunk_id": 1048,
+            "score": 0.22873977
+          },
+          {
+            "chunk_id": 1047,
+            "score": 0.22643298
+          },
+          {
+            "chunk_id": 1096,
+            "score": 0.21719064
+          },
+          {
+            "chunk_id": 46,
+            "score": 0.20326376
+          },
+          {
+            "chunk_id": 75,
+            "score": 0.20191738
+          },
+          {
+            "chunk_id": 47,
+            "score": 0.19746086
+          },
+          {
+            "chunk_id": 674,
+            "score": 0.18613064
+          },
+          {
+            "chunk_id": 72,
+            "score": 0.1443568
+          },
+          {
+            "chunk_id": 44,
+            "score": 0.11963648
+          },
+          {
+            "chunk_id": 45,
+            "score": 0.118274175
+          },
+          {
+            "chunk_id": 995,
+            "score": 0.117782585
+          },
+          {
+            "chunk_id": 48,
+            "score": 0.110708736
+          },
+          {
+            "chunk_id": 77,
+            "score": 0.11043511
+          },
+          {
+            "chunk_id": 74,
+            "score": 0.10911717
+          },
+          {
+            "chunk_id": 68,
+            "score": 0.10850054
+          },
+          {
+            "chunk_id": 664,
+            "score": 0.108428314
+          },
+          {
+            "chunk_id": 70,
+            "score": 0.10838438
+          },
+          {
+            "chunk_id": 50,
+            "score": 0.10822457
+          },
+          {
+            "chunk_id": 49,
+            "score": 0.10774678
+          }
+        ],
+        "sparse": [
+          {
+            "chunk_id": 73,
+            "score": 0.0952381
+          },
+          {
+            "chunk_id": 995,
+            "score": 0.08514493
+          },
+          {
+            "chunk_id": 72,
+            "score": 0.082491584
+          },
+          {
+            "chunk_id": 1048,
+            "score": 0.08012821
+          },
+          {
+            "chunk_id": 1047,
+            "score": 0.08
+          },
+          {
+            "chunk_id": 47,
+            "score": 0.07289003
+          },
+          {
+            "chunk_id": 674,
+            "score": 0.07177034
+          },
+          {
+            "chunk_id": 46,
+            "score": 0.06797235
+          },
+          {
+            "chunk_id": 1096,
+            "score": 0.06623932
+          },
+          {
+            "chunk_id": 1051,
+            "score": 0.062030077
+          },
+          {
+            "chunk_id": 1046,
+            "score": 0.06155303
+          },
+          {
+            "chunk_id": 1013,
+            "score": 0.061509788
+          },
+          {
+            "chunk_id": 1062,
+            "score": 0.037037037
+          },
+          {
+            "chunk_id": 75,
+            "score": 0.03448276
+          },
+          {
+            "chunk_id": 1049,
+            "score": 0.033333335
+          },
+          {
+            "chunk_id": 45,
+            "score": 0.033333335
+          },
+          {
+            "chunk_id": 70,
+            "score": 0.032258064
+          },
+          {
+            "chunk_id": 44,
+            "score": 0.03125
+          },
+          {
+            "chunk_id": 1012,
+            "score": 0.030303031
+          },
+          {
+            "chunk_id": 99,
+            "score": 0.029411765
+          }
+        ]
+      }
+    },
+    {
+      "id": "Q09",
+      "question": "What transcript grade appears if I drop after the no-record drop period?",
+      "type": "exact",
+      "relevant_chunk_ids": [
+        73
+      ],
+      "metrics": {
+        "dense": {
+          "recall_at_5": 1.0,
+          "rr_at_20": 0.5
+        },
+        "sparse": {
+          "recall_at_5": 1.0,
+          "rr_at_20": 0.3333333333333333
+        }
+      },
+      "rankings": {
+        "dense": [
+          {
+            "chunk_id": 1048,
+            "score": 0.28612754
+          },
+          {
+            "chunk_id": 73,
+            "score": 0.2709863
+          },
+          {
+            "chunk_id": 1051,
+            "score": 0.27062827
+          },
+          {
+            "chunk_id": 68,
+            "score": 0.24735132
+          },
+          {
+            "chunk_id": 65,
+            "score": 0.2195479
+          },
+          {
+            "chunk_id": 70,
+            "score": 0.21893665
+          },
+          {
+            "chunk_id": 64,
+            "score": 0.2119775
+          },
+          {
+            "chunk_id": 1049,
+            "score": 0.20890118
+          },
+          {
+            "chunk_id": 50,
+            "score": 0.19836065
+          },
+          {
+            "chunk_id": 66,
+            "score": 0.19034076
+          },
+          {
+            "chunk_id": 75,
+            "score": 0.18858233
+          },
+          {
+            "chunk_id": 403,
+            "score": 0.17912227
+          },
+          {
+            "chunk_id": 765,
+            "score": 0.11976669
+          },
+          {
+            "chunk_id": 1047,
+            "score": 0.113548875
+          },
+          {
+            "chunk_id": 674,
+            "score": 0.112060875
+          },
+          {
+            "chunk_id": 63,
+            "score": 0.11131729
+          },
+          {
+            "chunk_id": 67,
+            "score": 0.111222565
+          },
+          {
+            "chunk_id": 1050,
+            "score": 0.11057106
+          },
+          {
+            "chunk_id": 1095,
+            "score": 0.10958428
+          },
+          {
+            "chunk_id": 71,
+            "score": 0.10905663
+          }
+        ],
+        "sparse": [
+          {
+            "chunk_id": 1048,
+            "score": 0.0952381
+          },
+          {
+            "chunk_id": 1051,
+            "score": 0.08695652
+          },
+          {
+            "chunk_id": 73,
+            "score": 0.085454546
+          },
+          {
+            "chunk_id": 68,
+            "score": 0.083333336
+          },
+          {
+            "chunk_id": 65,
+            "score": 0.082491584
+          },
+          {
+            "chunk_id": 50,
+            "score": 0.06787331
+          },
+          {
+            "chunk_id": 70,
+            "score": 0.06787331
+          },
+          {
+            "chunk_id": 1138,
+            "score": 0.06666667
+          },
+          {
+            "chunk_id": 64,
+            "score": 0.066017315
+          },
+          {
+            "chunk_id": 1049,
+            "score": 0.06573276
+          },
+          {
+            "chunk_id": 66,
+            "score": 0.06267806
+          },
+          {
+            "chunk_id": 1085,
+            "score": 0.051315792
+          },
+          {
+            "chunk_id": 765,
+            "score": 0.04
+          },
+          {
+            "chunk_id": 63,
+            "score": 0.035714287
+          },
+          {
+            "chunk_id": 52,
+            "score": 0.03448276
+          },
+          {
+            "chunk_id": 674,
+            "score": 0.032258064
+          },
+          {
+            "chunk_id": 1037,
+            "score": 0.032258064
+          },
+          {
+            "chunk_id": 1074,
+            "score": 0.03125
+          },
+          {
+            "chunk_id": 652,
+            "score": 0.030303031
+          },
+          {
+            "chunk_id": 1046,
+            "score": 0.028571429
+          }
+        ]
+      }
+    },
+    {
+      "id": "Q10",
+      "question": "Who must approve a late course drop?",
+      "type": "exact",
+      "relevant_chunk_ids": [
+        73
+      ],
+      "metrics": {
+        "dense": {
+          "recall_at_5": 1.0,
+          "rr_at_20": 1.0
+        },
+        "sparse": {
+          "recall_at_5": 1.0,
+          "rr_at_20": 0.5
+        }
+      },
+      "rankings": {
+        "dense": [
+          {
+            "chunk_id": 73,
+            "score": 0.29701138
+          },
+          {
+            "chunk_id": 1048,
+            "score": 0.29368392
+          },
+          {
+            "chunk_id": 70,
+            "score": 0.23143259
+          },
+          {
+            "chunk_id": 78,
+            "score": 0.20836931
+          },
+          {
+            "chunk_id": 66,
+            "score": 0.20621186
+          },
+          {
+            "chunk_id": 1047,
+            "score": 0.20200086
+          },
+          {
+            "chunk_id": 75,
+            "score": 0.1970954
+          },
+          {
+            "chunk_id": 1062,
+            "score": 0.196136
+          },
+          {
+            "chunk_id": 65,
+            "score": 0.19578323
+          },
+          {
+            "chunk_id": 76,
+            "score": 0.183121
+          },
+          {
+            "chunk_id": 1051,
+            "score": 0.123434015
+          },
+          {
+            "chunk_id": 68,
+            "score": 0.11300311
+          },
+          {
+            "chunk_id": 674,
+            "score": 0.11215053
+          },
+          {
+            "chunk_id": 44,
+            "score": 0.11115732
+          },
+          {
+            "chunk_id": 69,
+            "score": 0.11091167
+          },
+          {
+            "chunk_id": 74,
+            "score": 0.110745
+          },
+          {
+            "chunk_id": 1096,
+            "score": 0.110673085
+          },
+          {
+            "chunk_id": 1063,
+            "score": 0.11019259
+          },
+          {
+            "chunk_id": 67,
+            "score": 0.109926485
+          },
+          {
+            "chunk_id": 48,
+            "score": 0.10948556
+          }
+        ],
+        "sparse": [
+          {
+            "chunk_id": 1048,
+            "score": 0.0952381
+          },
+          {
+            "chunk_id": 73,
+            "score": 0.09090909
+          },
+          {
+            "chunk_id": 1051,
+            "score": 0.08347826
+          },
+          {
+            "chunk_id": 78,
+            "score": 0.0819398
+          },
+          {
+            "chunk_id": 70,
+            "score": 0.07614943
+          },
+          {
+            "chunk_id": 1062,
+            "score": 0.07291667
+          },
+          {
+            "chunk_id": 765,
+            "score": 0.07030303
+          },
+          {
+            "chunk_id": 75,
+            "score": 0.06350806
+          },
+          {
+            "chunk_id": 66,
+            "score": 0.06267806
+          },
+          {
+            "chunk_id": 1049,
+            "score": 0.062030077
+          },
+          {
+            "chunk_id": 652,
+            "score": 0.062030077
+          },
+          {
+            "chunk_id": 1047,
+            "score": 0.061904766
+          },
+          {
+            "chunk_id": 76,
+            "score": 0.057258062
+          },
+          {
+            "chunk_id": 403,
+            "score": 0.03846154
+          },
+          {
+            "chunk_id": 68,
+            "score": 0.037037037
+          },
+          {
+            "chunk_id": 1045,
+            "score": 0.03448276
+          },
+          {
+            "chunk_id": 710,
+            "score": 0.033333335
+          },
+          {
+            "chunk_id": 65,
+            "score": 0.030303031
+          },
+          {
+            "chunk_id": 674,
+            "score": 0.029411765
+          },
+          {
+            "chunk_id": 730,
+            "score": 0.029411765
+          }
+        ]
+      }
+    },
+    {
+      "id": "Q11",
+      "question": "How many credits do I need to be eligible for Federal Direct Loans?",
+      "type": "exact",
+      "relevant_chunk_ids": [
+        985
+      ],
+      "metrics": {
+        "dense": {
+          "recall_at_5": 1.0,
+          "rr_at_20": 0.5
+        },
+        "sparse": {
+          "recall_at_5": 1.0,
+          "rr_at_20": 0.5
+        }
+      },
+      "rankings": {
+        "dense": [
+          {
+            "chunk_id": 993,
+            "score": 0.25736862
+          },
+          {
+            "chunk_id": 985,
+            "score": 0.2531248
+          },
+          {
+            "chunk_id": 669,
+            "score": 0.24661177
+          },
+          {
+            "chunk_id": 990,
+            "score": 0.23887771
+          },
+          {
+            "chunk_id": 668,
+            "score": 0.2318779
+          },
+          {
+            "chunk_id": 666,
+            "score": 0.23157758
+          },
+          {
+            "chunk_id": 661,
+            "score": 0.23070583
+          },
+          {
+            "chunk_id": 988,
+            "score": 0.22448787
+          },
+          {
+            "chunk_id": 659,
+            "score": 0.20775652
+          },
+          {
+            "chunk_id": 1025,
+            "score": 0.20347676
+          },
+          {
+            "chunk_id": 1026,
+            "score": 0.18903418
+          },
+          {
+            "chunk_id": 667,
+            "score": 0.17876603
+          },
+          {
+            "chunk_id": 658,
+            "score": 0.112513244
+          },
+          {
+            "chunk_id": 1094,
+            "score": 0.11169881
+          },
+          {
+            "chunk_id": 660,
+            "score": 0.111217216
+          },
+          {
+            "chunk_id": 55,
+            "score": 0.110788114
+          },
+          {
+            "chunk_id": 107,
+            "score": 0.11019927
+          },
+          {
+            "chunk_id": 364,
+            "score": 0.10916294
+          },
+          {
+            "chunk_id": 81,
+            "score": 0.10906473
+          },
+          {
+            "chunk_id": 74,
+            "score": 0.108879134
+          }
+        ],
+        "sparse": [
+          {
+            "chunk_id": 993,
+            "score": 0.08893281
+          },
+          {
+            "chunk_id": 985,
+            "score": 0.08761905
+          },
+          {
+            "chunk_id": 669,
+            "score": 0.08712122
+          },
+          {
+            "chunk_id": 668,
+            "score": 0.08210181
+          },
+          {
+            "chunk_id": 990,
+            "score": 0.0819398
+          },
+          {
+            "chunk_id": 661,
+            "score": 0.08012821
+          },
+          {
+            "chunk_id": 988,
+            "score": 0.074074075
+          },
+          {
+            "chunk_id": 666,
+            "score": 0.07030303
+          },
+          {
+            "chunk_id": 659,
+            "score": 0.065591395
+          },
+          {
+            "chunk_id": 1047,
+            "score": 0.055598456
+          },
+          {
+            "chunk_id": 667,
+            "score": 0.05409357
+          },
+          {
+            "chunk_id": 1086,
+            "score": 0.051282052
+          },
+          {
+            "chunk_id": 55,
+            "score": 0.035714287
+          },
+          {
+            "chunk_id": 658,
+            "score": 0.035714287
+          },
+          {
+            "chunk_id": 1094,
+            "score": 0.03448276
+          },
+          {
+            "chunk_id": 1024,
+            "score": 0.033333335
+          },
+          {
+            "chunk_id": 670,
+            "score": 0.032258064
+          },
+          {
+            "chunk_id": 117,
+            "score": 0.03125
+          },
+          {
+            "chunk_id": 1025,
+            "score": 0.03125
+          },
+          {
+            "chunk_id": 991,
+            "score": 0.030303031
+          }
+        ]
+      }
+    },
+    {
+      "id": "Q12",
+      "question": "If I plan to take fewer than 12 credits, what should I do about financial aid?",
+      "type": "exact",
+      "relevant_chunk_ids": [
+        985
+      ],
+      "metrics": {
+        "dense": {
+          "recall_at_5": 1.0,
+          "rr_at_20": 1.0
+        },
+        "sparse": {
+          "recall_at_5": 1.0,
+          "rr_at_20": 1.0
+        }
+      },
+      "rankings": {
+        "dense": [
+          {
+            "chunk_id": 985,
+            "score": 0.25605077
+          },
+          {
+            "chunk_id": 993,
+            "score": 0.22110942
+          },
+          {
+            "chunk_id": 988,
+            "score": 0.19969727
+          },
+          {
+            "chunk_id": 986,
+            "score": 0.19584312
+          },
+          {
+            "chunk_id": 1025,
+            "score": 0.19471638
+          },
+          {
+            "chunk_id": 990,
+            "score": 0.19391829
+          },
+          {
+            "chunk_id": 987,
+            "score": 0.19231106
+          },
+          {
+            "chunk_id": 364,
+            "score": 0.167029
+          },
+          {
+            "chunk_id": 994,
+            "score": 0.11876114
+          },
+          {
+            "chunk_id": 1097,
+            "score": 0.11760929
+          },
+          {
+            "chunk_id": 1094,
+            "score": 0.11560772
+          },
+          {
+            "chunk_id": 1012,
+            "score": 0.11554928
+          },
+          {
+            "chunk_id": 661,
+            "score": 0.11448194
+          },
+          {
+            "chunk_id": 252,
+            "score": 0.114440486
+          },
+          {
+            "chunk_id": 663,
+            "score": 0.11408483
+          },
+          {
+            "chunk_id": 1047,
+            "score": 0.11277244
+          },
+          {
+            "chunk_id": 1096,
+            "score": 0.11184495
+          },
+          {
+            "chunk_id": 660,
+            "score": 0.11150793
+          },
+          {
+            "chunk_id": 659,
+            "score": 0.11144346
+          },
+          {
+            "chunk_id": 989,
+            "score": 0.11012564
+          }
+        ],
+        "sparse": [
+          {
+            "chunk_id": 985,
+            "score": 0.09109731
+          },
+          {
+            "chunk_id": 994,
+            "score": 0.08391608
+          },
+          {
+            "chunk_id": 993,
+            "score": 0.08166666
+          },
+          {
+            "chunk_id": 1097,
+            "score": 0.07289003
+          },
+          {
+            "chunk_id": 987,
+            "score": 0.061355315
+          },
+          {
+            "chunk_id": 661,
+            "score": 0.04761905
+          },
+          {
+            "chunk_id": 1094,
+            "score": 0.045454547
+          },
+          {
+            "chunk_id": 1012,
+            "score": 0.041666668
+          },
+          {
+            "chunk_id": 1093,
+            "score": 0.04
+          },
+          {
+            "chunk_id": 402,
+            "score": 0.03846154
+          },
+          {
+            "chunk_id": 108,
+            "score": 0.037037037
+          },
+          {
+            "chunk_id": 663,
+            "score": 0.037037037
+          },
+          {
+            "chunk_id": 1048,
+            "score": 0.035714287
+          },
+          {
+            "chunk_id": 1047,
+            "score": 0.03448276
+          },
+          {
+            "chunk_id": 1050,
+            "score": 0.03448276
+          },
+          {
+            "chunk_id": 988,
+            "score": 0.033333335
+          },
+          {
+            "chunk_id": 660,
+            "score": 0.033333335
+          },
+          {
+            "chunk_id": 984,
+            "score": 0.032258064
+          },
+          {
+            "chunk_id": 1049,
+            "score": 0.032258064
+          },
+          {
+            "chunk_id": 1046,
+            "score": 0.03125
+          }
+        ]
+      }
+    },
+    {
+      "id": "Q13",
+      "question": "Can I accept financial aid before completing selected FAFSA verification?",
+      "type": "exact",
+      "relevant_chunk_ids": [
+        987
+      ],
+      "metrics": {
+        "dense": {
+          "recall_at_5": 1.0,
+          "rr_at_20": 1.0
+        },
+        "sparse": {
+          "recall_at_5": 1.0,
+          "rr_at_20": 1.0
+        }
+      },
+      "rankings": {
+        "dense": [
+          {
+            "chunk_id": 987,
+            "score": 0.29487997
+          },
+          {
+            "chunk_id": 660,
+            "score": 0.28982502
+          },
+          {
+            "chunk_id": 1025,
+            "score": 0.2895118
+          },
+          {
+            "chunk_id": 993,
+            "score": 0.27195746
+          },
+          {
+            "chunk_id": 994,
+            "score": 0.25896743
+          },
+          {
+            "chunk_id": 659,
+            "score": 0.21779981
+          },
+          {
+            "chunk_id": 986,
+            "score": 0.21685803
+          },
+          {
+            "chunk_id": 1024,
+            "score": 0.21143346
+          },
+          {
+            "chunk_id": 985,
+            "score": 0.18870185
+          },
+          {
+            "chunk_id": 988,
+            "score": 0.18471423
+          },
+          {
+            "chunk_id": 661,
+            "score": 0.1798611
+          },
+          {
+            "chunk_id": 1026,
+            "score": 0.17378761
+          },
+          {
+            "chunk_id": 1094,
+            "score": 0.16397125
+          },
+          {
+            "chunk_id": 658,
+            "score": 0.109824084
+          },
+          {
+            "chunk_id": 984,
+            "score": 0.108823694
+          },
+          {
+            "chunk_id": 989,
+            "score": 0.108153224
+          },
+          {
+            "chunk_id": 663,
+            "score": 0.10798196
+          },
+          {
+            "chunk_id": 766,
+            "score": 0.10729605
+          },
+          {
+            "chunk_id": 1042,
+            "score": 0.10696555
+          },
+          {
+            "chunk_id": 664,
+            "score": 0.10694143
+          }
+        ],
+        "sparse": [
+          {
+            "chunk_id": 987,
+            "score": 0.0952381
+          },
+          {
+            "chunk_id": 660,
+            "score": 0.08893281
+          },
+          {
+            "chunk_id": 1025,
+            "score": 0.08893281
+          },
+          {
+            "chunk_id": 993,
+            "score": 0.08166666
+          },
+          {
+            "chunk_id": 994,
+            "score": 0.07846154
+          },
+          {
+            "chunk_id": 659,
+            "score": 0.077380955
+          },
+          {
+            "chunk_id": 1024,
+            "score": 0.07275133
+          },
+          {
+            "chunk_id": 986,
+            "score": 0.069711536
+          },
+          {
+            "chunk_id": 985,
+            "score": 0.06828704
+          },
+          {
+            "chunk_id": 1086,
+            "score": 0.06781609
+          },
+          {
+            "chunk_id": 666,
+            "score": 0.066740826
+          },
+          {
+            "chunk_id": 670,
+            "score": 0.065591395
+          },
+          {
+            "chunk_id": 661,
+            "score": 0.059714794
+          },
+          {
+            "chunk_id": 988,
+            "score": 0.058874458
+          },
+          {
+            "chunk_id": 1026,
+            "score": 0.057983194
+          },
+          {
+            "chunk_id": 1094,
+            "score": 0.051315792
+          },
+          {
+            "chunk_id": 669,
+            "score": 0.027777778
+          },
+          {
+            "chunk_id": 992,
+            "score": 0.027777778
+          },
+          {
+            "chunk_id": 272,
+            "score": 0.027027028
+          },
+          {
+            "chunk_id": 663,
+            "score": 0.027027028
+          }
+        ]
+      }
+    },
+    {
+      "id": "Q14",
+      "question": "What minimum cumulative GPA does the Financial Aid Guide list for satisfactory academic progress?",
+      "type": "exact",
+      "relevant_chunk_ids": [
+        993
+      ],
+      "metrics": {
+        "dense": {
+          "recall_at_5": 1.0,
+          "rr_at_20": 0.5
+        },
+        "sparse": {
+          "recall_at_5": 1.0,
+          "rr_at_20": 0.5
+        }
+      },
+      "rankings": {
+        "dense": [
+          {
+            "chunk_id": 661,
+            "score": 0.2775162
+          },
+          {
+            "chunk_id": 993,
+            "score": 0.2514255
+          },
+          {
+            "chunk_id": 50,
+            "score": 0.23393545
+          },
+          {
+            "chunk_id": 994,
+            "score": 0.21308514
+          },
+          {
+            "chunk_id": 662,
+            "score": 0.20668077
+          },
+          {
+            "chunk_id": 1093,
+            "score": 0.12794045
+          },
+          {
+            "chunk_id": 104,
+            "score": 0.12309932
+          },
+          {
+            "chunk_id": 49,
+            "score": 0.116016455
+          },
+          {
+            "chunk_id": 744,
+            "score": 0.115303315
+          },
+          {
+            "chunk_id": 67,
+            "score": 0.11224915
+          },
+          {
+            "chunk_id": 1051,
+            "score": 0.11140627
+          },
+          {
+            "chunk_id": 70,
+            "score": 0.11124495
+          },
+          {
+            "chunk_id": 726,
+            "score": 0.110701896
+          },
+          {
+            "chunk_id": 660,
+            "score": 0.10987395
+          },
+          {
+            "chunk_id": 71,
+            "score": 0.109761015
+          },
+          {
+            "chunk_id": 252,
+            "score": 0.109021425
+          },
+          {
+            "chunk_id": 1050,
+            "score": 0.10894348
+          },
+          {
+            "chunk_id": 330,
+            "score": 0.10888305
+          },
+          {
+            "chunk_id": 984,
+            "score": 0.10886972
+          },
+          {
+            "chunk_id": 79,
+            "score": 0.1087187
+          }
+        ],
+        "sparse": [
+          {
+            "chunk_id": 661,
+            "score": 0.09307359
+          },
+          {
+            "chunk_id": 993,
+            "score": 0.08712122
+          },
+          {
+            "chunk_id": 1093,
+            "score": 0.08695652
+          },
+          {
+            "chunk_id": 50,
+            "score": 0.08608059
+          },
+          {
+            "chunk_id": 104,
+            "score": 0.075
+          },
+          {
+            "chunk_id": 80,
+            "score": 0.069711536
+          },
+          {
+            "chunk_id": 330,
+            "score": 0.0664488
+          },
+          {
+            "chunk_id": 662,
+            "score": 0.05357143
+          },
+          {
+            "chunk_id": 67,
+            "score": 0.04
+          },
+          {
+            "chunk_id": 744,
+            "score": 0.04
+          },
+          {
+            "chunk_id": 178,
+            "score": 0.037037037
+          },
+          {
+            "chunk_id": 737,
+            "score": 0.035714287
+          },
+          {
+            "chunk_id": 71,
+            "score": 0.035714287
+          },
+          {
+            "chunk_id": 79,
+            "score": 0.03448276
+          },
+          {
+            "chunk_id": 659,
+            "score": 0.03448276
+          },
+          {
+            "chunk_id": 994,
+            "score": 0.033333335
+          },
+          {
+            "chunk_id": 51,
+            "score": 0.032258064
+          },
+          {
+            "chunk_id": 1052,
+            "score": 0.032258064
+          },
+          {
+            "chunk_id": 52,
+            "score": 0.03125
+          },
+          {
+            "chunk_id": 1024,
+            "score": 0.030303031
+          }
+        ]
+      }
+    },
+    {
+      "id": "Q15",
+      "question": "What fraction of attempted credits must I complete under the Financial Aid Guide standards?",
+      "type": "exact",
+      "relevant_chunk_ids": [
+        993
+      ],
+      "metrics": {
+        "dense": {
+          "recall_at_5": 1.0,
+          "rr_at_20": 0.3333333333333333
+        },
+        "sparse": {
+          "recall_at_5": 1.0,
+          "rr_at_20": 0.25
+        }
+      },
+      "rankings": {
+        "dense": [
+          {
+            "chunk_id": 661,
+            "score": 0.2735436
+          },
+          {
+            "chunk_id": 1093,
+            "score": 0.25704345
+          },
+          {
+            "chunk_id": 993,
+            "score": 0.25126347
+          },
+          {
+            "chunk_id": 985,
+            "score": 0.24596786
+          },
+          {
+            "chunk_id": 1094,
+            "score": 0.23242812
+          },
+          {
+            "chunk_id": 994,
+            "score": 0.22025986
+          },
+          {
+            "chunk_id": 984,
+            "score": 0.20445912
+          },
+          {
+            "chunk_id": 987,
+            "score": 0.19651738
+          },
+          {
+            "chunk_id": 364,
+            "score": 0.15760788
+          },
+          {
+            "chunk_id": 252,
+            "score": 0.11589887
+          },
+          {
+            "chunk_id": 660,
+            "score": 0.112911336
+          },
+          {
+            "chunk_id": 253,
+            "score": 0.11154256
+          },
+          {
+            "chunk_id": 127,
+            "score": 0.11094683
+          },
+          {
+            "chunk_id": 203,
+            "score": 0.11085935
+          },
+          {
+            "chunk_id": 74,
+            "score": 0.110288665
+          },
+          {
+            "chunk_id": 662,
+            "score": 0.110112555
+          },
+          {
+            "chunk_id": 663,
+            "score": 0.10993459
+          },
+          {
+            "chunk_id": 348,
+            "score": 0.1098406
+          },
+          {
+            "chunk_id": 251,
+            "score": 0.10976775
+          },
+          {
+            "chunk_id": 1018,
+            "score": 0.10961331
+          }
+        ],
+        "sparse": [
+          {
+            "chunk_id": 661,
+            "score": 0.0952381
+          },
+          {
+            "chunk_id": 1093,
+            "score": 0.08893281
+          },
+          {
+            "chunk_id": 1094,
+            "score": 0.085454546
+          },
+          {
+            "chunk_id": 993,
+            "score": 0.0819398
+          },
+          {
+            "chunk_id": 985,
+            "score": 0.08166666
+          },
+          {
+            "chunk_id": 994,
+            "score": 0.08012821
+          },
+          {
+            "chunk_id": 984,
+            "score": 0.071428575
+          },
+          {
+            "chunk_id": 987,
+            "score": 0.06781609
+          },
+          {
+            "chunk_id": 1097,
+            "score": 0.06350806
+          },
+          {
+            "chunk_id": 659,
+            "score": 0.058974363
+          },
+          {
+            "chunk_id": 988,
+            "score": 0.037037037
+          },
+          {
+            "chunk_id": 663,
+            "score": 0.037037037
+          },
+          {
+            "chunk_id": 1050,
+            "score": 0.03448276
+          },
+          {
+            "chunk_id": 660,
+            "score": 0.032258064
+          },
+          {
+            "chunk_id": 1048,
+            "score": 0.03125
+          },
+          {
+            "chunk_id": 986,
+            "score": 0.030303031
+          },
+          {
+            "chunk_id": 78,
+            "score": 0.030303031
+          },
+          {
+            "chunk_id": 348,
+            "score": 0.029411765
+          },
+          {
+            "chunk_id": 1025,
+            "score": 0.029411765
+          },
+          {
+            "chunk_id": 1047,
+            "score": 0.028571429
+          }
+        ]
+      }
+    },
+    {
+      "id": "Q16",
+      "question": "What is the aggregate undergraduate Federal Direct Loan borrowing limit for dependent students?",
+      "type": "exact",
+      "relevant_chunk_ids": [
+        993
+      ],
+      "metrics": {
+        "dense": {
+          "recall_at_5": 1.0,
+          "rr_at_20": 0.5
+        },
+        "sparse": {
+          "recall_at_5": 1.0,
+          "rr_at_20": 0.5
+        }
+      },
+      "rankings": {
+        "dense": [
+          {
+            "chunk_id": 669,
+            "score": 0.3526884
+          },
+          {
+            "chunk_id": 993,
+            "score": 0.33443093
+          },
+          {
+            "chunk_id": 668,
+            "score": 0.24631268
+          },
+          {
+            "chunk_id": 988,
+            "score": 0.23688391
+          },
+          {
+            "chunk_id": 990,
+            "score": 0.21995288
+          },
+          {
+            "chunk_id": 659,
+            "score": 0.21654655
+          },
+          {
+            "chunk_id": 670,
+            "score": 0.20078664
+          },
+          {
+            "chunk_id": 1025,
+            "score": 0.19437155
+          },
+          {
+            "chunk_id": 661,
+            "score": 0.19390109
+          },
+          {
+            "chunk_id": 666,
+            "score": 0.16498218
+          },
+          {
+            "chunk_id": 1026,
+            "score": 0.11090916
+          },
+          {
+            "chunk_id": 662,
+            "score": 0.11073794
+          },
+          {
+            "chunk_id": 665,
+            "score": 0.11073152
+          },
+          {
+            "chunk_id": 660,
+            "score": 0.110189795
+          },
+          {
+            "chunk_id": 1024,
+            "score": 0.10960746
+          },
+          {
+            "chunk_id": 1094,
+            "score": 0.109266646
+          },
+          {
+            "chunk_id": 671,
+            "score": 0.10914724
+          },
+          {
+            "chunk_id": 984,
+            "score": 0.108797975
+          },
+          {
+            "chunk_id": 814,
+            "score": 0.10877449
+          },
+          {
+            "chunk_id": 664,
+            "score": 0.10822342
+          }
+        ],
+        "sparse": [
+          {
+            "chunk_id": 669,
+            "score": 0.0952381
+          },
+          {
+            "chunk_id": 993,
+            "score": 0.09090909
+          },
+          {
+            "chunk_id": 668,
+            "score": 0.08695652
+          },
+          {
+            "chunk_id": 990,
+            "score": 0.08166666
+          },
+          {
+            "chunk_id": 988,
+            "score": 0.0787037
+          },
+          {
+            "chunk_id": 670,
+            "score": 0.07703704
+          },
+          {
+            "chunk_id": 661,
+            "score": 0.071794875
+          },
+          {
+            "chunk_id": 659,
+            "score": 0.06876457
+          },
+          {
+            "chunk_id": 992,
+            "score": 0.06573276
+          },
+          {
+            "chunk_id": 1025,
+            "score": 0.06573276
+          },
+          {
+            "chunk_id": 667,
+            "score": 0.065126054
+          },
+          {
+            "chunk_id": 985,
+            "score": 0.06082949
+          },
+          {
+            "chunk_id": 666,
+            "score": 0.058333337
+          },
+          {
+            "chunk_id": 55,
+            "score": 0.056438792
+          },
+          {
+            "chunk_id": 991,
+            "score": 0.05409357
+          },
+          {
+            "chunk_id": 1094,
+            "score": 0.035714287
+          },
+          {
+            "chunk_id": 663,
+            "score": 0.032258064
+          },
+          {
+            "chunk_id": 1031,
+            "score": 0.030303031
+          },
+          {
+            "chunk_id": 485,
+            "score": 0.028571429
+          },
+          {
+            "chunk_id": 660,
+            "score": 0.027777778
+          }
+        ]
+      }
+    },
+    {
+      "id": "Q17",
+      "question": "How do students authenticate to the campus MSU wireless network?",
+      "type": "exact",
+      "relevant_chunk_ids": [
+        1037
+      ],
+      "metrics": {
+        "dense": {
+          "recall_at_5": 1.0,
+          "rr_at_20": 1.0
+        },
+        "sparse": {
+          "recall_at_5": 1.0,
+          "rr_at_20": 1.0
+        }
+      },
+      "rankings": {
+        "dense": [
+          {
+            "chunk_id": 1037,
+            "score": 0.3234867
+          },
+          {
+            "chunk_id": 1036,
+            "score": 0.22280267
+          },
+          {
+            "chunk_id": 752,
+            "score": 0.18223216
+          },
+          {
+            "chunk_id": 652,
+            "score": 0.1818547
+          },
+          {
+            "chunk_id": 49,
+            "score": 0.17755935
+          },
+          {
+            "chunk_id": 986,
+            "score": 0.1761333
+          },
+          {
+            "chunk_id": 473,
+            "score": 0.137818
+          },
+          {
+            "chunk_id": 753,
+            "score": 0.114053145
+          },
+          {
+            "chunk_id": 755,
+            "score": 0.11380228
+          },
+          {
+            "chunk_id": 1035,
+            "score": 0.11361676
+          },
+          {
+            "chunk_id": 767,
+            "score": 0.11309272
+          },
+          {
+            "chunk_id": 62,
+            "score": 0.11207692
+          },
+          {
+            "chunk_id": 758,
+            "score": 0.11160037
+          },
+          {
+            "chunk_id": 1106,
+            "score": 0.11019608
+          },
+          {
+            "chunk_id": 1034,
+            "score": 0.110029586
+          },
+          {
+            "chunk_id": 329,
+            "score": 0.10996312
+          },
+          {
+            "chunk_id": 59,
+            "score": 0.1097396
+          },
+          {
+            "chunk_id": 214,
+            "score": 0.10963019
+          },
+          {
+            "chunk_id": 654,
+            "score": 0.10960903
+          },
+          {
+            "chunk_id": 117,
+            "score": 0.109548345
+          }
+        ],
+        "sparse": [
+          {
+            "chunk_id": 1037,
+            "score": 0.0952381
+          },
+          {
+            "chunk_id": 1036,
+            "score": 0.08391608
+          },
+          {
+            "chunk_id": 105,
+            "score": 0.063894525
+          },
+          {
+            "chunk_id": 93,
+            "score": 0.058573853
+          },
+          {
+            "chunk_id": 752,
+            "score": 0.055555556
+          },
+          {
+            "chunk_id": 652,
+            "score": 0.05334282
+          },
+          {
+            "chunk_id": 473,
+            "score": 0.045454547
+          },
+          {
+            "chunk_id": 770,
+            "score": 0.04347826
+          },
+          {
+            "chunk_id": 214,
+            "score": 0.04347826
+          },
+          {
+            "chunk_id": 739,
+            "score": 0.041666668
+          },
+          {
+            "chunk_id": 986,
+            "score": 0.041666668
+          },
+          {
+            "chunk_id": 1046,
+            "score": 0.04
+          },
+          {
+            "chunk_id": 751,
+            "score": 0.04
+          },
+          {
+            "chunk_id": 59,
+            "score": 0.03846154
+          },
+          {
+            "chunk_id": 1047,
+            "score": 0.037037037
+          },
+          {
+            "chunk_id": 1153,
+            "score": 0.037037037
+          },
+          {
+            "chunk_id": 63,
+            "score": 0.035714287
+          },
+          {
+            "chunk_id": 471,
+            "score": 0.035714287
+          },
+          {
+            "chunk_id": 1049,
+            "score": 0.03448276
+          },
+          {
+            "chunk_id": 761,
+            "score": 0.033333335
+          }
+        ]
+      }
+    },
+    {
+      "id": "Q18",
+      "question": "How long is my student email account available after my final enrolled class?",
+      "type": "exact",
+      "relevant_chunk_ids": [
+        1037
+      ],
+      "metrics": {
+        "dense": {
+          "recall_at_5": 1.0,
+          "rr_at_20": 0.5
+        },
+        "sparse": {
+          "recall_at_5": 1.0,
+          "rr_at_20": 1.0
+        }
+      },
+      "rankings": {
+        "dense": [
+          {
+            "chunk_id": 1048,
+            "score": 0.25423703
+          },
+          {
+            "chunk_id": 1037,
+            "score": 0.2398526
+          },
+          {
+            "chunk_id": 59,
+            "score": 0.19355066
+          },
+          {
+            "chunk_id": 995,
+            "score": 0.1873553
+          },
+          {
+            "chunk_id": 1036,
+            "score": 0.1831179
+          },
+          {
+            "chunk_id": 1049,
+            "score": 0.14147747
+          },
+          {
+            "chunk_id": 986,
+            "score": 0.13493988
+          },
+          {
+            "chunk_id": 993,
+            "score": 0.12020641
+          },
+          {
+            "chunk_id": 1100,
+            "score": 0.11968646
+          },
+          {
+            "chunk_id": 1029,
+            "score": 0.11843513
+          },
+          {
+            "chunk_id": 44,
+            "score": 0.116623424
+          },
+          {
+            "chunk_id": 45,
+            "score": 0.11565436
+          },
+          {
+            "chunk_id": 47,
+            "score": 0.1153449
+          },
+          {
+            "chunk_id": 46,
+            "score": 0.11206868
+          },
+          {
+            "chunk_id": 1096,
+            "score": 0.11171787
+          },
+          {
+            "chunk_id": 48,
+            "score": 0.11166901
+          },
+          {
+            "chunk_id": 664,
+            "score": 0.11121315
+          },
+          {
+            "chunk_id": 73,
+            "score": 0.110924505
+          },
+          {
+            "chunk_id": 674,
+            "score": 0.1108018
+          },
+          {
+            "chunk_id": 663,
+            "score": 0.11036458
+          }
+        ],
+        "sparse": [
+          {
+            "chunk_id": 1037,
+            "score": 0.08928572
+          },
+          {
+            "chunk_id": 1048,
+            "score": 0.077030815
+          },
+          {
+            "chunk_id": 59,
+            "score": 0.07402597
+          },
+          {
+            "chunk_id": 72,
+            "score": 0.073924735
+          },
+          {
+            "chunk_id": 1051,
+            "score": 0.066017315
+          },
+          {
+            "chunk_id": 1036,
+            "score": 0.060123786
+          },
+          {
+            "chunk_id": 1058,
+            "score": 0.056891024
+          },
+          {
+            "chunk_id": 1049,
+            "score": 0.045454547
+          },
+          {
+            "chunk_id": 986,
+            "score": 0.04347826
+          },
+          {
+            "chunk_id": 73,
+            "score": 0.04347826
+          },
+          {
+            "chunk_id": 993,
+            "score": 0.04
+          },
+          {
+            "chunk_id": 1142,
+            "score": 0.04
+          },
+          {
+            "chunk_id": 1100,
+            "score": 0.03846154
+          },
+          {
+            "chunk_id": 68,
+            "score": 0.03846154
+          },
+          {
+            "chunk_id": 1029,
+            "score": 0.037037037
+          },
+          {
+            "chunk_id": 1027,
+            "score": 0.037037037
+          },
+          {
+            "chunk_id": 70,
+            "score": 0.035714287
+          },
+          {
+            "chunk_id": 1012,
+            "score": 0.03448276
+          },
+          {
+            "chunk_id": 994,
+            "score": 0.033333335
+          },
+          {
+            "chunk_id": 77,
+            "score": 0.033333335
+          }
+        ]
+      }
+    },
+    {
+      "id": "Q19",
+      "question": "Who should I contact if I am dropped from a course for non-payment of tuition?",
+      "type": "exact",
+      "relevant_chunk_ids": [
+        1049
+      ],
+      "metrics": {
+        "dense": {
+          "recall_at_5": 1.0,
+          "rr_at_20": 1.0
+        },
+        "sparse": {
+          "recall_at_5": 1.0,
+          "rr_at_20": 1.0
+        }
+      },
+      "rankings": {
+        "dense": [
+          {
+            "chunk_id": 1049,
+            "score": 0.30516878
+          },
+          {
+            "chunk_id": 1048,
+            "score": 0.27160326
+          },
+          {
+            "chunk_id": 1012,
+            "score": 0.23009844
+          },
+          {
+            "chunk_id": 76,
+            "score": 0.19985253
+          },
+          {
+            "chunk_id": 674,
+            "score": 0.19775634
+          },
+          {
+            "chunk_id": 1063,
+            "score": 0.19218439
+          },
+          {
+            "chunk_id": 766,
+            "score": 0.19087858
+          },
+          {
+            "chunk_id": 664,
+            "score": 0.18118629
+          },
+          {
+            "chunk_id": 673,
+            "score": 0.14254452
+          },
+          {
+            "chunk_id": 1096,
+            "score": 0.11392871
+          },
+          {
+            "chunk_id": 663,
+            "score": 0.11333059
+          },
+          {
+            "chunk_id": 73,
+            "score": 0.11305457
+          },
+          {
+            "chunk_id": 765,
+            "score": 0.11238855
+          },
+          {
+            "chunk_id": 1047,
+            "score": 0.112320065
+          },
+          {
+            "chunk_id": 1062,
+            "score": 0.11185211
+          },
+          {
+            "chunk_id": 1095,
+            "score": 0.111798614
+          },
+          {
+            "chunk_id": 75,
+            "score": 0.11151577
+          },
+          {
+            "chunk_id": 70,
+            "score": 0.11039223
+          },
+          {
+            "chunk_id": 1094,
+            "score": 0.10957542
+          },
+          {
+            "chunk_id": 1138,
+            "score": 0.10949957
+          }
+        ],
+        "sparse": [
+          {
+            "chunk_id": 1049,
+            "score": 0.0952381
+          },
+          {
+            "chunk_id": 1048,
+            "score": 0.085454546
+          },
+          {
+            "chunk_id": 673,
+            "score": 0.0819398
+          },
+          {
+            "chunk_id": 674,
+            "score": 0.07993731
+          },
+          {
+            "chunk_id": 76,
+            "score": 0.07919255
+          },
+          {
+            "chunk_id": 1012,
+            "score": 0.077380955
+          },
+          {
+            "chunk_id": 766,
+            "score": 0.061669827
+          },
+          {
+            "chunk_id": 403,
+            "score": 0.061669827
+          },
+          {
+            "chunk_id": 1063,
+            "score": 0.060606062
+          },
+          {
+            "chunk_id": 1001,
+            "score": 0.059821427
+          },
+          {
+            "chunk_id": 1013,
+            "score": 0.058333337
+          },
+          {
+            "chunk_id": 1027,
+            "score": 0.054804806
+          },
+          {
+            "chunk_id": 765,
+            "score": 0.041666668
+          },
+          {
+            "chunk_id": 1040,
+            "score": 0.04
+          },
+          {
+            "chunk_id": 1010,
+            "score": 0.03846154
+          },
+          {
+            "chunk_id": 993,
+            "score": 0.037037037
+          },
+          {
+            "chunk_id": 1062,
+            "score": 0.037037037
+          },
+          {
+            "chunk_id": 73,
+            "score": 0.03448276
+          },
+          {
+            "chunk_id": 990,
+            "score": 0.033333335
+          },
+          {
+            "chunk_id": 992,
+            "score": 0.03125
+          }
+        ]
+      }
+    },
+    {
+      "id": "Q20",
+      "question": "How does the handbook calculate GPA from honor points and earned credits?",
+      "type": "exact",
+      "relevant_chunk_ids": [
+        1049
+      ],
+      "metrics": {
+        "dense": {
+          "recall_at_5": 1.0,
+          "rr_at_20": 1.0
+        },
+        "sparse": {
+          "recall_at_5": 1.0,
+          "rr_at_20": 0.5
+        }
+      },
+      "rankings": {
+        "dense": [
+          {
+            "chunk_id": 1049,
+            "score": 0.34070635
+          },
+          {
+            "chunk_id": 67,
+            "score": 0.28617048
+          },
+          {
+            "chunk_id": 56,
+            "score": 0.22083451
+          },
+          {
+            "chunk_id": 71,
+            "score": 0.21718684
+          },
+          {
+            "chunk_id": 1050,
+            "score": 0.21528342
+          },
+          {
+            "chunk_id": 49,
+            "score": 0.20729607
+          },
+          {
+            "chunk_id": 63,
+            "score": 0.18811536
+          },
+          {
+            "chunk_id": 279,
+            "score": 0.11550986
+          },
+          {
+            "chunk_id": 811,
+            "score": 0.11444769
+          },
+          {
+            "chunk_id": 50,
+            "score": 0.111499324
+          },
+          {
+            "chunk_id": 280,
+            "score": 0.11118491
+          },
+          {
+            "chunk_id": 546,
+            "score": 0.110160746
+          },
+          {
+            "chunk_id": 70,
+            "score": 0.109624594
+          },
+          {
+            "chunk_id": 1051,
+            "score": 0.10957513
+          },
+          {
+            "chunk_id": 64,
+            "score": 0.10954206
+          },
+          {
+            "chunk_id": 58,
+            "score": 0.10934415
+          },
+          {
+            "chunk_id": 278,
+            "score": 0.108986706
+          },
+          {
+            "chunk_id": 55,
+            "score": 0.10898175
+          },
+          {
+            "chunk_id": 53,
+            "score": 0.10858632
+          },
+          {
+            "chunk_id": 547,
+            "score": 0.1084369
+          }
+        ],
+        "sparse": [
+          {
+            "chunk_id": 67,
+            "score": 0.09307359
+          },
+          {
+            "chunk_id": 1049,
+            "score": 0.09109731
+          },
+          {
+            "chunk_id": 1050,
+            "score": 0.082491584
+          },
+          {
+            "chunk_id": 330,
+            "score": 0.07549858
+          },
+          {
+            "chunk_id": 56,
+            "score": 0.0737813
+          },
+          {
+            "chunk_id": 49,
+            "score": 0.07291667
+          },
+          {
+            "chunk_id": 71,
+            "score": 0.07225806
+          },
+          {
+            "chunk_id": 79,
+            "score": 0.065126054
+          },
+          {
+            "chunk_id": 63,
+            "score": 0.06305419
+          },
+          {
+            "chunk_id": 83,
+            "score": 0.058333337
+          },
+          {
+            "chunk_id": 80,
+            "score": 0.056349207
+          },
+          {
+            "chunk_id": 1047,
+            "score": 0.054054055
+          },
+          {
+            "chunk_id": 58,
+            "score": 0.041666668
+          },
+          {
+            "chunk_id": 279,
+            "score": 0.04
+          },
+          {
+            "chunk_id": 545,
+            "score": 0.03846154
+          },
+          {
+            "chunk_id": 50,
+            "score": 0.035714287
+          },
+          {
+            "chunk_id": 552,
+            "score": 0.03448276
+          },
+          {
+            "chunk_id": 705,
+            "score": 0.033333335
+          },
+          {
+            "chunk_id": 104,
+            "score": 0.032258064
+          },
+          {
+            "chunk_id": 546,
+            "score": 0.03125
+          }
+        ]
+      }
+    },
+    {
+      "id": "Q21",
+      "question": "I finished the first programming class. What class and grade do I need before I can sign up for CS II?",
+      "type": "paraphrased",
+      "relevant_chunk_ids": [
+        467
+      ],
+      "metrics": {
+        "dense": {
+          "recall_at_5": 1.0,
+          "rr_at_20": 1.0
+        },
+        "sparse": {
+          "recall_at_5": 1.0,
+          "rr_at_20": 1.0
+        }
+      },
+      "rankings": {
+        "dense": [
+          {
+            "chunk_id": 467,
+            "score": 0.20283401
+          },
+          {
+            "chunk_id": 1048,
+            "score": 0.13097426
+          },
+          {
+            "chunk_id": 199,
+            "score": 0.11631672
+          },
+          {
+            "chunk_id": 1049,
+            "score": 0.11525489
+          },
+          {
+            "chunk_id": 196,
+            "score": 0.113794796
+          },
+          {
+            "chunk_id": 198,
+            "score": 0.113740526
+          },
+          {
+            "chunk_id": 197,
+            "score": 0.112816416
+          },
+          {
+            "chunk_id": 388,
+            "score": 0.1124638
+          },
+          {
+            "chunk_id": 195,
+            "score": 0.11203433
+          },
+          {
+            "chunk_id": 191,
+            "score": 0.111985706
+          },
+          {
+            "chunk_id": 475,
+            "score": 0.1117018
+          },
+          {
+            "chunk_id": 470,
+            "score": 0.11167251
+          },
+          {
+            "chunk_id": 283,
+            "score": 0.1115019
+          },
+          {
+            "chunk_id": 194,
+            "score": 0.11144022
+          },
+          {
+            "chunk_id": 389,
+            "score": 0.11127792
+          },
+          {
+            "chunk_id": 192,
+            "score": 0.11106964
+          },
+          {
+            "chunk_id": 213,
+            "score": 0.11088873
+          },
+          {
+            "chunk_id": 214,
+            "score": 0.110487156
+          },
+          {
+            "chunk_id": 474,
+            "score": 0.11037142
+          },
+          {
+            "chunk_id": 471,
+            "score": 0.110291936
+          }
+        ],
+        "sparse": [
+          {
+            "chunk_id": 467,
+            "score": 0.080515295
+          },
+          {
+            "chunk_id": 602,
+            "score": 0.07402597
+          },
+          {
+            "chunk_id": 1048,
+            "score": 0.04761905
+          },
+          {
+            "chunk_id": 468,
+            "score": 0.04761905
+          },
+          {
+            "chunk_id": 1049,
+            "score": 0.045454547
+          },
+          {
+            "chunk_id": 628,
+            "score": 0.04347826
+          },
+          {
+            "chunk_id": 301,
+            "score": 0.041666668
+          },
+          {
+            "chunk_id": 599,
+            "score": 0.041666668
+          },
+          {
+            "chunk_id": 649,
+            "score": 0.04
+          },
+          {
+            "chunk_id": 470,
+            "score": 0.04
+          },
+          {
+            "chunk_id": 198,
+            "score": 0.03846154
+          },
+          {
+            "chunk_id": 406,
+            "score": 0.03846154
+          },
+          {
+            "chunk_id": 184,
+            "score": 0.037037037
+          },
+          {
+            "chunk_id": 565,
+            "score": 0.035714287
+          },
+          {
+            "chunk_id": 194,
+            "score": 0.035714287
+          },
+          {
+            "chunk_id": 197,
+            "score": 0.03448276
+          },
+          {
+            "chunk_id": 598,
+            "score": 0.03448276
+          },
+          {
+            "chunk_id": 1046,
+            "score": 0.033333335
+          },
+          {
+            "chunk_id": 178,
+            "score": 0.033333335
+          },
+          {
+            "chunk_id": 1052,
+            "score": 0.032258064
+          }
+        ]
+      }
+    },
+    {
+      "id": "Q22",
+      "question": "I'm hoping to start Algorithms and Data Structures I next term. What do I have to pass first?",
+      "type": "paraphrased",
+      "relevant_chunk_ids": [
+        468
+      ],
+      "metrics": {
+        "dense": {
+          "recall_at_5": 1.0,
+          "rr_at_20": 0.2
+        },
+        "sparse": {
+          "recall_at_5": 1.0,
+          "rr_at_20": 1.0
+        }
+      },
+      "rankings": {
+        "dense": [
+          {
+            "chunk_id": 213,
+            "score": 0.2281509
+          },
+          {
+            "chunk_id": 195,
+            "score": 0.22653957
+          },
+          {
+            "chunk_id": 198,
+            "score": 0.22592735
+          },
+          {
+            "chunk_id": 197,
+            "score": 0.2206441
+          },
+          {
+            "chunk_id": 468,
+            "score": 0.21731718
+          },
+          {
+            "chunk_id": 214,
+            "score": 0.21432695
+          },
+          {
+            "chunk_id": 196,
+            "score": 0.21300481
+          },
+          {
+            "chunk_id": 199,
+            "score": 0.19130489
+          },
+          {
+            "chunk_id": 480,
+            "score": 0.18869956
+          },
+          {
+            "chunk_id": 474,
+            "score": 0.17922568
+          },
+          {
+            "chunk_id": 1046,
+            "score": 0.11932005
+          },
+          {
+            "chunk_id": 1052,
+            "score": 0.11391697
+          },
+          {
+            "chunk_id": 160,
+            "score": 0.11284096
+          },
+          {
+            "chunk_id": 471,
+            "score": 0.11266904
+          },
+          {
+            "chunk_id": 283,
+            "score": 0.11182306
+          },
+          {
+            "chunk_id": 192,
+            "score": 0.11102118
+          },
+          {
+            "chunk_id": 472,
+            "score": 0.11101084
+          },
+          {
+            "chunk_id": 159,
+            "score": 0.10998365
+          },
+          {
+            "chunk_id": 215,
+            "score": 0.109950475
+          },
+          {
+            "chunk_id": 467,
+            "score": 0.109702095
+          }
+        ],
+        "sparse": [
+          {
+            "chunk_id": 468,
+            "score": 0.082491584
+          },
+          {
+            "chunk_id": 196,
+            "score": 0.08095238
+          },
+          {
+            "chunk_id": 195,
+            "score": 0.08
+          },
+          {
+            "chunk_id": 213,
+            "score": 0.07993731
+          },
+          {
+            "chunk_id": 214,
+            "score": 0.07796102
+          },
+          {
+            "chunk_id": 198,
+            "score": 0.07289003
+          },
+          {
+            "chunk_id": 200,
+            "score": 0.06904762
+          },
+          {
+            "chunk_id": 197,
+            "score": 0.06623932
+          },
+          {
+            "chunk_id": 475,
+            "score": 0.065126054
+          },
+          {
+            "chunk_id": 480,
+            "score": 0.06335282
+          },
+          {
+            "chunk_id": 194,
+            "score": 0.05661882
+          },
+          {
+            "chunk_id": 199,
+            "score": 0.054054055
+          },
+          {
+            "chunk_id": 1046,
+            "score": 0.04761905
+          },
+          {
+            "chunk_id": 1052,
+            "score": 0.041666668
+          },
+          {
+            "chunk_id": 467,
+            "score": 0.041666668
+          },
+          {
+            "chunk_id": 474,
+            "score": 0.03846154
+          },
+          {
+            "chunk_id": 92,
+            "score": 0.032258064
+          },
+          {
+            "chunk_id": 1049,
+            "score": 0.032258064
+          },
+          {
+            "chunk_id": 1048,
+            "score": 0.03125
+          },
+          {
+            "chunk_id": 471,
+            "score": 0.03125
+          }
+        ]
+      }
+    },
+    {
+      "id": "Q23",
+      "question": "Can I jump into Algorithms and Data Structures II, or is there an earlier class I need to pass?",
+      "type": "paraphrased",
+      "relevant_chunk_ids": [
+        468
+      ],
+      "metrics": {
+        "dense": {
+          "recall_at_5": 1.0,
+          "rr_at_20": 0.2
+        },
+        "sparse": {
+          "recall_at_5": 1.0,
+          "rr_at_20": 1.0
+        }
+      },
+      "rankings": {
+        "dense": [
+          {
+            "chunk_id": 198,
+            "score": 0.229988
+          },
+          {
+            "chunk_id": 213,
+            "score": 0.22818062
+          },
+          {
+            "chunk_id": 195,
+            "score": 0.22809905
+          },
+          {
+            "chunk_id": 197,
+            "score": 0.22025052
+          },
+          {
+            "chunk_id": 468,
+            "score": 0.22010443
+          },
+          {
+            "chunk_id": 196,
+            "score": 0.20817728
+          },
+          {
+            "chunk_id": 214,
+            "score": 0.20211875
+          },
+          {
+            "chunk_id": 199,
+            "score": 0.19478106
+          },
+          {
+            "chunk_id": 215,
+            "score": 0.19259405
+          },
+          {
+            "chunk_id": 467,
+            "score": 0.19205126
+          },
+          {
+            "chunk_id": 216,
+            "score": 0.1908814
+          },
+          {
+            "chunk_id": 480,
+            "score": 0.18411532
+          },
+          {
+            "chunk_id": 474,
+            "score": 0.18233979
+          },
+          {
+            "chunk_id": 160,
+            "score": 0.112864055
+          },
+          {
+            "chunk_id": 192,
+            "score": 0.11105661
+          },
+          {
+            "chunk_id": 472,
+            "score": 0.11095217
+          },
+          {
+            "chunk_id": 471,
+            "score": 0.110592194
+          },
+          {
+            "chunk_id": 572,
+            "score": 0.10994948
+          },
+          {
+            "chunk_id": 191,
+            "score": 0.1095857
+          },
+          {
+            "chunk_id": 300,
+            "score": 0.10943927
+          }
+        ],
+        "sparse": [
+          {
+            "chunk_id": 468,
+            "score": 0.08712122
+          },
+          {
+            "chunk_id": 195,
+            "score": 0.08347826
+          },
+          {
+            "chunk_id": 213,
+            "score": 0.082491584
+          },
+          {
+            "chunk_id": 196,
+            "score": 0.08210181
+          },
+          {
+            "chunk_id": 198,
+            "score": 0.078869045
+          },
+          {
+            "chunk_id": 214,
+            "score": 0.075
+          },
+          {
+            "chunk_id": 475,
+            "score": 0.07417583
+          },
+          {
+            "chunk_id": 197,
+            "score": 0.068571426
+          },
+          {
+            "chunk_id": 200,
+            "score": 0.06787331
+          },
+          {
+            "chunk_id": 467,
+            "score": 0.066017315
+          },
+          {
+            "chunk_id": 194,
+            "score": 0.06406406
+          },
+          {
+            "chunk_id": 589,
+            "score": 0.04347826
+          },
+          {
+            "chunk_id": 480,
+            "score": 0.03448276
+          },
+          {
+            "chunk_id": 301,
+            "score": 0.033333335
+          },
+          {
+            "chunk_id": 588,
+            "score": 0.032258064
+          },
+          {
+            "chunk_id": 474,
+            "score": 0.032258064
+          },
+          {
+            "chunk_id": 1052,
+            "score": 0.03125
+          },
+          {
+            "chunk_id": 303,
+            "score": 0.030303031
+          },
+          {
+            "chunk_id": 215,
+            "score": 0.029411765
+          },
+          {
+            "chunk_id": 199,
+            "score": 0.028571429
+          }
+        ]
+      }
+    },
+    {
+      "id": "Q24",
+      "question": "I want to quit one of my classes but keep the others. Where do I go to do that?",
+      "type": "paraphrased",
+      "relevant_chunk_ids": [
+        73
+      ],
+      "metrics": {
+        "dense": {
+          "recall_at_5": 1.0,
+          "rr_at_20": 0.25
+        },
+        "sparse": {
+          "recall_at_5": 0.0,
+          "rr_at_20": 0.09090909090909091
+        }
+      },
+      "rankings": {
+        "dense": [
+          {
+            "chunk_id": 1048,
+            "score": 0.22502345
+          },
+          {
+            "chunk_id": 1047,
+            "score": 0.20452592
+          },
+          {
+            "chunk_id": 993,
+            "score": 0.19942324
+          },
+          {
+            "chunk_id": 73,
+            "score": 0.11399486
+          },
+          {
+            "chunk_id": 1049,
+            "score": 0.1139484
+          },
+          {
+            "chunk_id": 44,
+            "score": 0.11335432
+          },
+          {
+            "chunk_id": 674,
+            "score": 0.11330357
+          },
+          {
+            "chunk_id": 77,
+            "score": 0.112813905
+          },
+          {
+            "chunk_id": 252,
+            "score": 0.11256778
+          },
+          {
+            "chunk_id": 45,
+            "score": 0.11160551
+          },
+          {
+            "chunk_id": 176,
+            "score": 0.1114895
+          },
+          {
+            "chunk_id": 66,
+            "score": 0.111421764
+          },
+          {
+            "chunk_id": 356,
+            "score": 0.1111103
+          },
+          {
+            "chunk_id": 262,
+            "score": 0.11097963
+          },
+          {
+            "chunk_id": 136,
+            "score": 0.11089558
+          },
+          {
+            "chunk_id": 1096,
+            "score": 0.11076405
+          },
+          {
+            "chunk_id": 247,
+            "score": 0.11073728
+          },
+          {
+            "chunk_id": 149,
+            "score": 0.11063401
+          },
+          {
+            "chunk_id": 663,
+            "score": 0.110565275
+          },
+          {
+            "chunk_id": 351,
+            "score": 0.1105223
+          }
+        ],
+        "sparse": [
+          {
+            "chunk_id": 1049,
+            "score": 0.08893281
+          },
+          {
+            "chunk_id": 1048,
+            "score": 0.08347826
+          },
+          {
+            "chunk_id": 1047,
+            "score": 0.056438792
+          },
+          {
+            "chunk_id": 993,
+            "score": 0.04761905
+          },
+          {
+            "chunk_id": 76,
+            "score": 0.04761905
+          },
+          {
+            "chunk_id": 77,
+            "score": 0.045454547
+          },
+          {
+            "chunk_id": 1100,
+            "score": 0.041666668
+          },
+          {
+            "chunk_id": 47,
+            "score": 0.041666668
+          },
+          {
+            "chunk_id": 994,
+            "score": 0.04
+          },
+          {
+            "chunk_id": 1108,
+            "score": 0.03846154
+          },
+          {
+            "chunk_id": 73,
+            "score": 0.03846154
+          },
+          {
+            "chunk_id": 990,
+            "score": 0.037037037
+          },
+          {
+            "chunk_id": 1062,
+            "score": 0.037037037
+          },
+          {
+            "chunk_id": 1046,
+            "score": 0.035714287
+          },
+          {
+            "chunk_id": 1063,
+            "score": 0.035714287
+          },
+          {
+            "chunk_id": 986,
+            "score": 0.03448276
+          },
+          {
+            "chunk_id": 589,
+            "score": 0.03448276
+          },
+          {
+            "chunk_id": 1109,
+            "score": 0.033333335
+          },
+          {
+            "chunk_id": 75,
+            "score": 0.033333335
+          },
+          {
+            "chunk_id": 674,
+            "score": 0.032258064
+          }
+        ]
+      }
+    },
+    {
+      "id": "Q25",
+      "question": "If I change my mind about a fall class, how soon do I need to leave so it won't appear on my record? Assume it's a regular semester.",
+      "type": "paraphrased",
+      "relevant_chunk_ids": [
+        73
+      ],
+      "metrics": {
+        "dense": {
+          "recall_at_5": 1.0,
+          "rr_at_20": 0.2
+        },
+        "sparse": {
+          "recall_at_5": 1.0,
+          "rr_at_20": 0.3333333333333333
+        }
+      },
+      "rankings": {
+        "dense": [
+          {
+            "chunk_id": 1048,
+            "score": 0.26787102
+          },
+          {
+            "chunk_id": 1047,
+            "score": 0.20658854
+          },
+          {
+            "chunk_id": 72,
+            "score": 0.19447094
+          },
+          {
+            "chunk_id": 68,
+            "score": 0.19224925
+          },
+          {
+            "chunk_id": 73,
+            "score": 0.18548259
+          },
+          {
+            "chunk_id": 993,
+            "score": 0.16994849
+          },
+          {
+            "chunk_id": 1049,
+            "score": 0.1529315
+          },
+          {
+            "chunk_id": 1100,
+            "score": 0.13226718
+          },
+          {
+            "chunk_id": 44,
+            "score": 0.11710407
+          },
+          {
+            "chunk_id": 45,
+            "score": 0.114873864
+          },
+          {
+            "chunk_id": 77,
+            "score": 0.1138855
+          },
+          {
+            "chunk_id": 674,
+            "score": 0.11355534
+          },
+          {
+            "chunk_id": 1099,
+            "score": 0.113399014
+          },
+          {
+            "chunk_id": 76,
+            "score": 0.11174763
+          },
+          {
+            "chunk_id": 1096,
+            "score": 0.11126298
+          },
+          {
+            "chunk_id": 47,
+            "score": 0.11121467
+          },
+          {
+            "chunk_id": 1063,
+            "score": 0.11095776
+          },
+          {
+            "chunk_id": 1062,
+            "score": 0.1106952
+          },
+          {
+            "chunk_id": 46,
+            "score": 0.11062925
+          },
+          {
+            "chunk_id": 69,
+            "score": 0.11052088
+          }
+        ],
+        "sparse": [
+          {
+            "chunk_id": 1048,
+            "score": 0.08712122
+          },
+          {
+            "chunk_id": 72,
+            "score": 0.07878788
+          },
+          {
+            "chunk_id": 73,
+            "score": 0.07464608
+          },
+          {
+            "chunk_id": 1047,
+            "score": 0.07417583
+          },
+          {
+            "chunk_id": 1049,
+            "score": 0.07289003
+          },
+          {
+            "chunk_id": 1051,
+            "score": 0.06410257
+          },
+          {
+            "chunk_id": 68,
+            "score": 0.062561095
+          },
+          {
+            "chunk_id": 50,
+            "score": 0.059027776
+          },
+          {
+            "chunk_id": 1040,
+            "score": 0.058080807
+          },
+          {
+            "chunk_id": 993,
+            "score": 0.04761905
+          },
+          {
+            "chunk_id": 77,
+            "score": 0.04347826
+          },
+          {
+            "chunk_id": 1100,
+            "score": 0.041666668
+          },
+          {
+            "chunk_id": 1099,
+            "score": 0.04
+          },
+          {
+            "chunk_id": 76,
+            "score": 0.04
+          },
+          {
+            "chunk_id": 994,
+            "score": 0.037037037
+          },
+          {
+            "chunk_id": 995,
+            "score": 0.037037037
+          },
+          {
+            "chunk_id": 1142,
+            "score": 0.035714287
+          },
+          {
+            "chunk_id": 986,
+            "score": 0.03448276
+          },
+          {
+            "chunk_id": 75,
+            "score": 0.03448276
+          },
+          {
+            "chunk_id": 403,
+            "score": 0.033333335
+          }
+        ]
+      }
+    },
+    {
+      "id": "Q26",
+      "question": "I'm cutting back my schedule. What's the smallest course load I can carry and still get a federal student loan?",
+      "type": "paraphrased",
+      "relevant_chunk_ids": [
+        985
+      ],
+      "metrics": {
+        "dense": {
+          "recall_at_5": 0.0,
+          "rr_at_20": 0.0
+        },
+        "sparse": {
+          "recall_at_5": 0.0,
+          "rr_at_20": 0.0
+        }
+      },
+      "rankings": {
+        "dense": [
+          {
+            "chunk_id": 993,
+            "score": 0.2676379
+          },
+          {
+            "chunk_id": 669,
+            "score": 0.22483686
+          },
+          {
+            "chunk_id": 668,
+            "score": 0.2085596
+          },
+          {
+            "chunk_id": 988,
+            "score": 0.20440578
+          },
+          {
+            "chunk_id": 659,
+            "score": 0.20371294
+          },
+          {
+            "chunk_id": 992,
+            "score": 0.1911759
+          },
+          {
+            "chunk_id": 990,
+            "score": 0.19042934
+          },
+          {
+            "chunk_id": 1049,
+            "score": 0.16768329
+          },
+          {
+            "chunk_id": 1076,
+            "score": 0.11786348
+          },
+          {
+            "chunk_id": 1048,
+            "score": 0.11682263
+          },
+          {
+            "chunk_id": 1094,
+            "score": 0.11470918
+          },
+          {
+            "chunk_id": 661,
+            "score": 0.11435397
+          },
+          {
+            "chunk_id": 1047,
+            "score": 0.11377366
+          },
+          {
+            "chunk_id": 663,
+            "score": 0.1126844
+          },
+          {
+            "chunk_id": 1096,
+            "score": 0.112361394
+          },
+          {
+            "chunk_id": 252,
+            "score": 0.11165347
+          },
+          {
+            "chunk_id": 55,
+            "score": 0.1111344
+          },
+          {
+            "chunk_id": 365,
+            "score": 0.11111135
+          },
+          {
+            "chunk_id": 364,
+            "score": 0.11046
+          },
+          {
+            "chunk_id": 107,
+            "score": 0.11026785
+          }
+        ],
+        "sparse": [
+          {
+            "chunk_id": 993,
+            "score": 0.09090909
+          },
+          {
+            "chunk_id": 668,
+            "score": 0.08465609
+          },
+          {
+            "chunk_id": 1049,
+            "score": 0.08465609
+          },
+          {
+            "chunk_id": 669,
+            "score": 0.08347826
+          },
+          {
+            "chunk_id": 670,
+            "score": 0.07225806
+          },
+          {
+            "chunk_id": 1040,
+            "score": 0.069711536
+          },
+          {
+            "chunk_id": 992,
+            "score": 0.06477733
+          },
+          {
+            "chunk_id": 659,
+            "score": 0.06428572
+          },
+          {
+            "chunk_id": 988,
+            "score": 0.060123786
+          },
+          {
+            "chunk_id": 1024,
+            "score": 0.05661882
+          },
+          {
+            "chunk_id": 1076,
+            "score": 0.04347826
+          },
+          {
+            "chunk_id": 1048,
+            "score": 0.041666668
+          },
+          {
+            "chunk_id": 72,
+            "score": 0.041666668
+          },
+          {
+            "chunk_id": 76,
+            "score": 0.035714287
+          },
+          {
+            "chunk_id": 1096,
+            "score": 0.03448276
+          },
+          {
+            "chunk_id": 994,
+            "score": 0.033333335
+          },
+          {
+            "chunk_id": 666,
+            "score": 0.033333335
+          },
+          {
+            "chunk_id": 408,
+            "score": 0.032258064
+          },
+          {
+            "chunk_id": 1086,
+            "score": 0.03125
+          },
+          {
+            "chunk_id": 409,
+            "score": 0.030303031
+          }
+        ]
+      }
+    },
+    {
+      "id": "Q27",
+      "question": "I won't be going full time this term. Who should I tell so my funding gets sorted out?",
+      "type": "paraphrased",
+      "relevant_chunk_ids": [
+        985
+      ],
+      "metrics": {
+        "dense": {
+          "recall_at_5": 0.0,
+          "rr_at_20": 0.0
+        },
+        "sparse": {
+          "recall_at_5": 0.0,
+          "rr_at_20": 0.0
+        }
+      },
+      "rankings": {
+        "dense": [
+          {
+            "chunk_id": 993,
+            "score": 0.23937678
+          },
+          {
+            "chunk_id": 994,
+            "score": 0.20836057
+          },
+          {
+            "chunk_id": 1096,
+            "score": 0.20602691
+          },
+          {
+            "chunk_id": 1100,
+            "score": 0.15605748
+          },
+          {
+            "chunk_id": 1049,
+            "score": 0.12320572
+          },
+          {
+            "chunk_id": 1048,
+            "score": 0.12175053
+          },
+          {
+            "chunk_id": 1099,
+            "score": 0.11617489
+          },
+          {
+            "chunk_id": 663,
+            "score": 0.115141794
+          },
+          {
+            "chunk_id": 1095,
+            "score": 0.115137026
+          },
+          {
+            "chunk_id": 1057,
+            "score": 0.11346082
+          },
+          {
+            "chunk_id": 660,
+            "score": 0.111782596
+          },
+          {
+            "chunk_id": 1042,
+            "score": 0.11174846
+          },
+          {
+            "chunk_id": 1094,
+            "score": 0.111680254
+          },
+          {
+            "chunk_id": 1157,
+            "score": 0.11165413
+          },
+          {
+            "chunk_id": 76,
+            "score": 0.111456156
+          },
+          {
+            "chunk_id": 661,
+            "score": 0.11129529
+          },
+          {
+            "chunk_id": 987,
+            "score": 0.11125683
+          },
+          {
+            "chunk_id": 991,
+            "score": 0.111253455
+          },
+          {
+            "chunk_id": 77,
+            "score": 0.11098386
+          },
+          {
+            "chunk_id": 659,
+            "score": 0.110909805
+          }
+        ],
+        "sparse": [
+          {
+            "chunk_id": 71,
+            "score": 0.066740826
+          },
+          {
+            "chunk_id": 51,
+            "score": 0.06481481
+          },
+          {
+            "chunk_id": 1057,
+            "score": 0.06346154
+          },
+          {
+            "chunk_id": 1095,
+            "score": 0.04761905
+          },
+          {
+            "chunk_id": 1100,
+            "score": 0.04761905
+          },
+          {
+            "chunk_id": 1161,
+            "score": 0.045454547
+          },
+          {
+            "chunk_id": 993,
+            "score": 0.045454547
+          },
+          {
+            "chunk_id": 1049,
+            "score": 0.04347826
+          },
+          {
+            "chunk_id": 1155,
+            "score": 0.04347826
+          },
+          {
+            "chunk_id": 1048,
+            "score": 0.041666668
+          },
+          {
+            "chunk_id": 1156,
+            "score": 0.041666668
+          },
+          {
+            "chunk_id": 1099,
+            "score": 0.04
+          },
+          {
+            "chunk_id": 515,
+            "score": 0.04
+          },
+          {
+            "chunk_id": 663,
+            "score": 0.03846154
+          },
+          {
+            "chunk_id": 1157,
+            "score": 0.037037037
+          },
+          {
+            "chunk_id": 686,
+            "score": 0.035714287
+          },
+          {
+            "chunk_id": 994,
+            "score": 0.035714287
+          },
+          {
+            "chunk_id": 1152,
+            "score": 0.03448276
+          },
+          {
+            "chunk_id": 1158,
+            "score": 0.033333335
+          },
+          {
+            "chunk_id": 1050,
+            "score": 0.033333335
+          }
+        ]
+      }
+    },
+    {
+      "id": "Q28",
+      "question": "They picked my FAFSA for extra checks. Can I say yes to my aid package while those checks are still unfinished?",
+      "type": "paraphrased",
+      "relevant_chunk_ids": [
+        987
+      ],
+      "metrics": {
+        "dense": {
+          "recall_at_5": 0.0,
+          "rr_at_20": 0.14285714285714285
+        },
+        "sparse": {
+          "recall_at_5": 0.0,
+          "rr_at_20": 0.125
+        }
+      },
+      "rankings": {
+        "dense": [
+          {
+            "chunk_id": 994,
+            "score": 0.34530157
+          },
+          {
+            "chunk_id": 993,
+            "score": 0.30654514
+          },
+          {
+            "chunk_id": 986,
+            "score": 0.20206632
+          },
+          {
+            "chunk_id": 1025,
+            "score": 0.19219038
+          },
+          {
+            "chunk_id": 1024,
+            "score": 0.1883398
+          },
+          {
+            "chunk_id": 659,
+            "score": 0.18728012
+          },
+          {
+            "chunk_id": 987,
+            "score": 0.11903372
+          },
+          {
+            "chunk_id": 1048,
+            "score": 0.11788718
+          },
+          {
+            "chunk_id": 660,
+            "score": 0.116658695
+          },
+          {
+            "chunk_id": 661,
+            "score": 0.11408479
+          },
+          {
+            "chunk_id": 989,
+            "score": 0.110444255
+          },
+          {
+            "chunk_id": 663,
+            "score": 0.109879695
+          },
+          {
+            "chunk_id": 1049,
+            "score": 0.10984211
+          },
+          {
+            "chunk_id": 985,
+            "score": 0.10980204
+          },
+          {
+            "chunk_id": 1096,
+            "score": 0.10934067
+          },
+          {
+            "chunk_id": 766,
+            "score": 0.10903886
+          },
+          {
+            "chunk_id": 990,
+            "score": 0.108948484
+          },
+          {
+            "chunk_id": 658,
+            "score": 0.10891587
+          },
+          {
+            "chunk_id": 991,
+            "score": 0.10859947
+          },
+          {
+            "chunk_id": 669,
+            "score": 0.10853436
+          }
+        ],
+        "sparse": [
+          {
+            "chunk_id": 994,
+            "score": 0.09307359
+          },
+          {
+            "chunk_id": 993,
+            "score": 0.08712122
+          },
+          {
+            "chunk_id": 1025,
+            "score": 0.07030303
+          },
+          {
+            "chunk_id": 1024,
+            "score": 0.0664488
+          },
+          {
+            "chunk_id": 659,
+            "score": 0.06477733
+          },
+          {
+            "chunk_id": 986,
+            "score": 0.06226054
+          },
+          {
+            "chunk_id": 670,
+            "score": 0.060360365
+          },
+          {
+            "chunk_id": 987,
+            "score": 0.04761905
+          },
+          {
+            "chunk_id": 1048,
+            "score": 0.04347826
+          },
+          {
+            "chunk_id": 660,
+            "score": 0.04347826
+          },
+          {
+            "chunk_id": 1049,
+            "score": 0.041666668
+          },
+          {
+            "chunk_id": 1100,
+            "score": 0.04
+          },
+          {
+            "chunk_id": 1099,
+            "score": 0.03846154
+          },
+          {
+            "chunk_id": 1074,
+            "score": 0.037037037
+          },
+          {
+            "chunk_id": 1029,
+            "score": 0.035714287
+          },
+          {
+            "chunk_id": 985,
+            "score": 0.035714287
+          },
+          {
+            "chunk_id": 1086,
+            "score": 0.03448276
+          },
+          {
+            "chunk_id": 183,
+            "score": 0.033333335
+          },
+          {
+            "chunk_id": 1051,
+            "score": 0.032258064
+          },
+          {
+            "chunk_id": 1027,
+            "score": 0.032258064
+          }
+        ]
+      }
+    },
+    {
+      "id": "Q29",
+      "question": "I'm trying to get my laptop online at school. Which wireless connection should I choose, and what do I sign in with?",
+      "type": "paraphrased",
+      "relevant_chunk_ids": [
+        1037
+      ],
+      "metrics": {
+        "dense": {
+          "recall_at_5": 1.0,
+          "rr_at_20": 1.0
+        },
+        "sparse": {
+          "recall_at_5": 1.0,
+          "rr_at_20": 1.0
+        }
+      },
+      "rankings": {
+        "dense": [
+          {
+            "chunk_id": 1037,
+            "score": 0.23552728
+          },
+          {
+            "chunk_id": 986,
+            "score": 0.2250053
+          },
+          {
+            "chunk_id": 1036,
+            "score": 0.20034337
+          },
+          {
+            "chunk_id": 652,
+            "score": 0.1937665
+          },
+          {
+            "chunk_id": 1049,
+            "score": 0.14845726
+          },
+          {
+            "chunk_id": 1046,
+            "score": 0.11878925
+          },
+          {
+            "chunk_id": 1038,
+            "score": 0.11340771
+          },
+          {
+            "chunk_id": 1015,
+            "score": 0.1120976
+          },
+          {
+            "chunk_id": 214,
+            "score": 0.11203331
+          },
+          {
+            "chunk_id": 767,
+            "score": 0.111586355
+          },
+          {
+            "chunk_id": 996,
+            "score": 0.11123919
+          },
+          {
+            "chunk_id": 199,
+            "score": 0.11100945
+          },
+          {
+            "chunk_id": 994,
+            "score": 0.110933356
+          },
+          {
+            "chunk_id": 990,
+            "score": 0.11079064
+          },
+          {
+            "chunk_id": 1017,
+            "score": 0.10987082
+          },
+          {
+            "chunk_id": 440,
+            "score": 0.10973044
+          },
+          {
+            "chunk_id": 1016,
+            "score": 0.109713994
+          },
+          {
+            "chunk_id": 1051,
+            "score": 0.10968895
+          },
+          {
+            "chunk_id": 117,
+            "score": 0.10936239
+          },
+          {
+            "chunk_id": 29,
+            "score": 0.109286666
+          }
+        ],
+        "sparse": [
+          {
+            "chunk_id": 1037,
+            "score": 0.09109731
+          },
+          {
+            "chunk_id": 1046,
+            "score": 0.08712122
+          },
+          {
+            "chunk_id": 986,
+            "score": 0.07614943
+          },
+          {
+            "chunk_id": 1036,
+            "score": 0.07248157
+          },
+          {
+            "chunk_id": 991,
+            "score": 0.07125
+          },
+          {
+            "chunk_id": 652,
+            "score": 0.06787331
+          },
+          {
+            "chunk_id": 1051,
+            "score": 0.06623932
+          },
+          {
+            "chunk_id": 1049,
+            "score": 0.04761905
+          },
+          {
+            "chunk_id": 72,
+            "score": 0.04347826
+          },
+          {
+            "chunk_id": 994,
+            "score": 0.04
+          },
+          {
+            "chunk_id": 1048,
+            "score": 0.037037037
+          },
+          {
+            "chunk_id": 73,
+            "score": 0.037037037
+          },
+          {
+            "chunk_id": 1052,
+            "score": 0.035714287
+          },
+          {
+            "chunk_id": 996,
+            "score": 0.035714287
+          },
+          {
+            "chunk_id": 993,
+            "score": 0.03448276
+          },
+          {
+            "chunk_id": 1100,
+            "score": 0.033333335
+          },
+          {
+            "chunk_id": 1008,
+            "score": 0.033333335
+          },
+          {
+            "chunk_id": 1050,
+            "score": 0.032258064
+          },
+          {
+            "chunk_id": 1015,
+            "score": 0.032258064
+          },
+          {
+            "chunk_id": 1025,
+            "score": 0.03125
+          }
+        ]
+      }
+    },
+    {
+      "id": "Q30",
+      "question": "I got kicked out of a class because my bill wasn't paid. Which office should I talk to?",
+      "type": "paraphrased",
+      "relevant_chunk_ids": [
+        1049
+      ],
+      "metrics": {
+        "dense": {
+          "recall_at_5": 0.0,
+          "rr_at_20": 0.14285714285714285
+        },
+        "sparse": {
+          "recall_at_5": 1.0,
+          "rr_at_20": 1.0
+        }
+      },
+      "rankings": {
+        "dense": [
+          {
+            "chunk_id": 1048,
+            "score": 0.24305111
+          },
+          {
+            "chunk_id": 991,
+            "score": 0.2232309
+          },
+          {
+            "chunk_id": 990,
+            "score": 0.20312189
+          },
+          {
+            "chunk_id": 1063,
+            "score": 0.197702
+          },
+          {
+            "chunk_id": 987,
+            "score": 0.18882066
+          },
+          {
+            "chunk_id": 1100,
+            "score": 0.15456669
+          },
+          {
+            "chunk_id": 1049,
+            "score": 0.13869755
+          },
+          {
+            "chunk_id": 986,
+            "score": 0.1181216
+          },
+          {
+            "chunk_id": 1099,
+            "score": 0.11642836
+          },
+          {
+            "chunk_id": 785,
+            "score": 0.11542977
+          },
+          {
+            "chunk_id": 783,
+            "score": 0.11315192
+          },
+          {
+            "chunk_id": 1096,
+            "score": 0.11243285
+          },
+          {
+            "chunk_id": 782,
+            "score": 0.11193316
+          },
+          {
+            "chunk_id": 766,
+            "score": 0.11191271
+          },
+          {
+            "chunk_id": 663,
+            "score": 0.111871675
+          },
+          {
+            "chunk_id": 786,
+            "score": 0.11185544
+          },
+          {
+            "chunk_id": 1062,
+            "score": 0.111702524
+          },
+          {
+            "chunk_id": 1012,
+            "score": 0.11168544
+          },
+          {
+            "chunk_id": 33,
+            "score": 0.110900216
+          },
+          {
+            "chunk_id": 1138,
+            "score": 0.11075956
+          }
+        ],
+        "sparse": [
+          {
+            "chunk_id": 1049,
+            "score": 0.08712122
+          },
+          {
+            "chunk_id": 991,
+            "score": 0.0819398
+          },
+          {
+            "chunk_id": 76,
+            "score": 0.077922076
+          },
+          {
+            "chunk_id": 1063,
+            "score": 0.07771261
+          },
+          {
+            "chunk_id": 1048,
+            "score": 0.07289003
+          },
+          {
+            "chunk_id": 1100,
+            "score": 0.04761905
+          },
+          {
+            "chunk_id": 986,
+            "score": 0.041666668
+          },
+          {
+            "chunk_id": 1099,
+            "score": 0.04
+          },
+          {
+            "chunk_id": 77,
+            "score": 0.04
+          },
+          {
+            "chunk_id": 1062,
+            "score": 0.03846154
+          },
+          {
+            "chunk_id": 994,
+            "score": 0.037037037
+          },
+          {
+            "chunk_id": 1138,
+            "score": 0.037037037
+          },
+          {
+            "chunk_id": 674,
+            "score": 0.035714287
+          },
+          {
+            "chunk_id": 993,
+            "score": 0.035714287
+          },
+          {
+            "chunk_id": 55,
+            "score": 0.03448276
+          },
+          {
+            "chunk_id": 766,
+            "score": 0.03448276
+          },
+          {
+            "chunk_id": 1157,
+            "score": 0.033333335
+          },
+          {
+            "chunk_id": 990,
+            "score": 0.033333335
+          },
+          {
+            "chunk_id": 1159,
+            "score": 0.032258064
+          },
+          {
+            "chunk_id": 673,
+            "score": 0.03125
+          }
+        ]
+      }
+    }
+  ]
+}

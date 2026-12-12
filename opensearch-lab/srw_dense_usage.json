@@ -1,0 +1,7 @@
+{
+  "model_id": "dJirVKIBvs2-Qig5NmEo",
+  "predict_count_before": 0,
+  "predict_count_after": 2460,
+  "predict_count_delta": 2460,
+  "note": "ML Commons prediction counter delta, not an OpenAI billing receipt. No other remote inference intentionally run during experiment."
+}

@@ -1,0 +1,49 @@
+{
+  "ml_model_count": 2,
+  "ml_config_index_status": "green",
+  "ml_task_index_status": "green",
+  "ml_connector_count": 1,
+  "ml_controller_index_status": "non-existent",
+  "ml_model_index_status": "green",
+  "ml_connector_index_status": "green",
+  "nodes": {
+    "WCKFQogaSUqc_QqiXlCCig": {
+      "ml_circuit_breaker_trigger_count": 0,
+      "ml_jvm_heap_usage": 75,
+      "ml_executing_task_count": 0,
+      "ml_deployed_model_count": 2,
+      "ml_failure_count": 0,
+      "ml_request_count": 2462,
+      "algorithms": {
+        "sparse_encoding": {
+          "predict": {
+            "ml_action_request_count": 2460
+          },
+          "deploy": {
+            "ml_action_request_count": 1
+          }
+        },
+        "remote": {
+          "deploy": {
+            "ml_action_request_count": 1
+          }
+        }
+      },
+      "models": {
+        "dJirVKIBvs2-Qig5NmEo": {
+          "deploy": {
+            "ml_action_request_count": 1
+          }
+        },
+        "eZixVKIBvs2-Qig5BWEQ": {
+          "predict": {
+            "ml_action_request_count": 2460
+          },
+          "deploy": {
+            "ml_action_request_count": 1
+          }
+        }
+      }
+    }
+  }
+}

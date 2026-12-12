@@ -1,0 +1,277 @@
+{
+  "name": "campus-lab-srw-judgments-a4719368a9d2",
+  "description": "Existing designated evidence only not exhaustive relevance labels",
+  "type": "IMPORT_JUDGMENT",
+  "judgmentRatings": [
+    {
+      "query": "What is the prerequisite for CSCI 161?",
+      "ratings": [
+        {
+          "docId": "467",
+          "rating": "1.0"
+        }
+      ]
+    },
+    {
+      "query": "What is the prerequisite for CSCI 242?",
+      "ratings": [
+        {
+          "docId": "468",
+          "rating": "1.0"
+        }
+      ]
+    },
+    {
+      "query": "What is the prerequisite for CSCI 243?",
+      "ratings": [
+        {
+          "docId": "468",
+          "rating": "1.0"
+        }
+      ]
+    },
+    {
+      "query": "What is the prerequisite for CSCI 221?",
+      "ratings": [
+        {
+          "docId": "467",
+          "rating": "1.0"
+        }
+      ]
+    },
+    {
+      "query": "What is the prerequisite for CSCI 258?",
+      "ratings": [
+        {
+          "docId": "468",
+          "rating": "1.0"
+        }
+      ]
+    },
+    {
+      "query": "How many credit hours is Computer Science I, CSCI 160?",
+      "ratings": [
+        {
+          "docId": "467",
+          "rating": "1.0"
+        }
+      ]
+    },
+    {
+      "query": "How do I drop a class while remaining enrolled in other classes?",
+      "ratings": [
+        {
+          "docId": "73",
+          "rating": "1.0"
+        }
+      ]
+    },
+    {
+      "query": "When is the no-record drop deadline in a standard 16-week fall semester?",
+      "ratings": [
+        {
+          "docId": "73",
+          "rating": "1.0"
+        }
+      ]
+    },
+    {
+      "query": "What transcript grade appears if I drop after the no-record drop period?",
+      "ratings": [
+        {
+          "docId": "73",
+          "rating": "1.0"
+        }
+      ]
+    },
+    {
+      "query": "Who must approve a late course drop?",
+      "ratings": [
+        {
+          "docId": "73",
+          "rating": "1.0"
+        }
+      ]
+    },
+    {
+      "query": "How many credits do I need to be eligible for Federal Direct Loans?",
+      "ratings": [
+        {
+          "docId": "985",
+          "rating": "1.0"
+        }
+      ]
+    },
+    {
+      "query": "If I plan to take fewer than 12 credits, what should I do about financial aid?",
+      "ratings": [
+        {
+          "docId": "985",
+          "rating": "1.0"
+        }
+      ]
+    },
+    {
+      "query": "Can I accept financial aid before completing selected FAFSA verification?",
+      "ratings": [
+        {
+          "docId": "987",
+          "rating": "1.0"
+        }
+      ]
+    },
+    {
+      "query": "What minimum cumulative GPA does the Financial Aid Guide list for satisfactory academic progress?",
+      "ratings": [
+        {
+          "docId": "993",
+          "rating": "1.0"
+        }
+      ]
+    },
+    {
+      "query": "What fraction of attempted credits must I complete under the Financial Aid Guide standards?",
+      "ratings": [
+        {
+          "docId": "993",
+          "rating": "1.0"
+        }
+      ]
+    },
+    {
+      "query": "What is the aggregate undergraduate Federal Direct Loan borrowing limit for dependent students?",
+      "ratings": [
+        {
+          "docId": "993",
+          "rating": "1.0"
+        }
+      ]
+    },
+    {
+      "query": "How do students authenticate to the campus MSU wireless network?",
+      "ratings": [
+        {
+          "docId": "1037",
+          "rating": "1.0"
+        }
+      ]
+    },
+    {
+      "query": "How long is my student email account available after my final enrolled class?",
+      "ratings": [
+        {
+          "docId": "1037",
+          "rating": "1.0"
+        }
+      ]
+    },
+    {
+      "query": "Who should I contact if I am dropped from a course for non-payment of tuition?",
+      "ratings": [
+        {
+          "docId": "1049",
+          "rating": "1.0"
+        }
+      ]
+    },
+    {
+      "query": "How does the handbook calculate GPA from honor points and earned credits?",
+      "ratings": [
+        {
+          "docId": "1049",
+          "rating": "1.0"
+        }
+      ]
+    },
+    {
+      "query": "I finished the first programming class. What class and grade do I need before I can sign up for CS II?",
+      "ratings": [
+        {
+          "docId": "467",
+          "rating": "1.0"
+        }
+      ]
+    },
+    {
+      "query": "I'm hoping to start Algorithms and Data Structures I next term. What do I have to pass first?",
+      "ratings": [
+        {
+          "docId": "468",
+          "rating": "1.0"
+        }
+      ]
+    },
+    {
+      "query": "Can I jump into Algorithms and Data Structures II, or is there an earlier class I need to pass?",
+      "ratings": [
+        {
+          "docId": "468",
+          "rating": "1.0"
+        }
+      ]
+    },
+    {
+      "query": "I want to quit one of my classes but keep the others. Where do I go to do that?",
+      "ratings": [
+        {
+          "docId": "73",
+          "rating": "1.0"
+        }
+      ]
+    },
+    {
+      "query": "If I change my mind about a fall class, how soon do I need to leave so it won't appear on my record? Assume it's a regular semester.",
+      "ratings": [
+        {
+          "docId": "73",
+          "rating": "1.0"
+        }
+      ]
+    },
+    {
+      "query": "I'm cutting back my schedule. What's the smallest course load I can carry and still get a federal student loan?",
+      "ratings": [
+        {
+          "docId": "985",
+          "rating": "1.0"
+        }
+      ]
+    },
+    {
+      "query": "I won't be going full time this term. Who should I tell so my funding gets sorted out?",
+      "ratings": [
+        {
+          "docId": "985",
+          "rating": "1.0"
+        }
+      ]
+    },
+    {
+      "query": "They picked my FAFSA for extra checks. Can I say yes to my aid package while those checks are still unfinished?",
+      "ratings": [
+        {
+          "docId": "987",
+          "rating": "1.0"
+        }
+      ]
+    },
+    {
+      "query": "I'm trying to get my laptop online at school. Which wireless connection should I choose, and what do I sign in with?",
+      "ratings": [
+        {
+          "docId": "1037",
+          "rating": "1.0"
+        }
+      ]
+    },
+    {
+      "query": "I got kicked out of a class because my bill wasn't paid. Which office should I talk to?",
+      "ratings": [
+        {
+          "docId": "1049",
+          "rating": "1.0"
+        }
+      ]
+    }
+  ]
+}

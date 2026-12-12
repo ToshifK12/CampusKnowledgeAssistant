@@ -1,0 +1,17 @@
+{
+  "dataset_sha256": "a4719368a9d2016c4f0645db07ed8f91a0aa22d04c52476df4da7f605e6ae636",
+  "query_set_id": "f796908c-0cb6-4263-9f10-b097adf62cc6",
+  "judgment_id": "081b6721-086d-4a7c-9c0c-924aba388691",
+  "verified_corpus_counts": {
+    "campus-lab-chunks-v1": 967,
+    "campus-lab-ingest-openai-v1": 967,
+    "campus-lab-sparse-v2-distill-v1": 967,
+    "campus-lab-neural-embed-v1": 967
+  },
+  "dense_search_configuration_id": "09090122-932e-4804-a492-62cdb4a7fd3f",
+  "sparse_search_configuration_id": "89faf1b4-b433-4d19-bbca-29470c69d1aa",
+  "sparse_experiment_id": "91201f09-fbbd-47ef-abe0-6a45e4a1f75d",
+  "sparse_started_at_utc": "2026-12-12T07:52:39.876976+00:00",
+  "dense_experiment_id": "30b5a573-ffc6-4044-a15a-f0352ba8efc8",
+  "dense_started_at_utc": "2026-12-12T07:57:30.431805+00:00"
+}

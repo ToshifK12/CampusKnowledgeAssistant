@@ -1,5 +1,51 @@
 # OpenSearch retrieval experiment
 
+## New: Search Relevance Workbench Hybrid Optimizer
+
+The completed SRW experiment is documented in [srw_results.md](srw_results.md).
+It imported the same 30 questions and existing designated evidence labels,
+then completed two 82-setting sweeps (2,460 query-variants each). The installed
+OpenSearch 3.10.0 Search Relevance plugin was already available; no Compose
+changes or enabling flag were required. Existing corpus indexes were not written.
+
+SRW supplies scored variants. Our explicit selection rule was highest macro
+NDCG@20, then MRR@20, then a deterministic parameter-string tie-break:
+
+- OpenAI dense on Experiment A: **l2 / arithmetic_mean / keyword-neural 0.5/0.5**.
+- Local v2-distill sparse: **RRF, rank_constant=20, equal clause weights**.
+
+Independent evaluation uses the existing Python metrics, cached dense query
+vectors through `knn`, and live local `neural_sparse`. Each cell is
+**Recall@5 / MRR@20**:
+
+| Method | Exact (20) | Paraphrased (10) | Overall (30) |
+|---|---:|---:|---:|
+| Saved original OpenAI native 0.7/0.3 | 100.00% / 0.6283 | 50.00% / 0.2519 | 83.33% / 0.5029 |
+| Saved keyword+sparse 0.5/0.5 | 90.00% / 0.6750 | 70.00% / 0.4976 | 83.33% / 0.6159 |
+| SRW dense pick, cached-vector recheck | 95.00% / 0.7088 | 60.00% / 0.3136 | 83.33% / 0.5771 |
+| SRW sparse pick, local recheck | 90.00% / 0.6937 | 60.00% / 0.5549 | 80.00% / 0.6475 |
+
+These picks improve MRR against the requested saved comparators, but neither
+improves overall Recall@5. Dense SRW live-neural scoring was **80.00% / 0.5734**;
+the cached-vector recheck differed on four queries. Both are reported, not
+presented as identical executions. Sparse aggregate scores matched exactly.
+The dense optimizer used the Experiment A regenerated document vectors, whereas
+the original hand-tuned dense baseline used copied PostgreSQL vectors. The full
+report also includes the saved Experiment A 70/30 same-index comparator.
+
+Dense ML Commons predictions increased by **2,460**. Estimated query embedding
+cost was **$0.00081508** at $0.02/million input tokens, not a billing receipt.
+Sparse and the independent cached-vector recheck made no paid calls.
+No held-out evaluation: tuning and scoring reuse this small development set.
+Only designated positives are labeled; alternate valid evidence remains
+incompletely judged. The original extraction and tokenizer limitations remain.
+
+Preparation: `prepare_srw.py`, `prepare_srw_configs.py`. Explicit launch/status:
+`run_srw_optimizer.py`. Collection: `collect_srw_results.py`. Independent scoring:
+`eval_srw.py`. Report rendering: `write_srw_report.py`. Run instructions and
+cluster-specific resource-ID cautions are in [srw_results.md](srw_results.md).
+Git publication is handled separately from these experiment scripts.
+
 An isolated search experiment using the Campus Knowledge Assistant's university
 PDF passages. It compares keyword search, semantic search, rank fusion, and
 OpenSearch's native weighted hybrid search against PDF-verified evidence.

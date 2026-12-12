@@ -1,0 +1,342 @@
+{
+  "dataset_sha256": "a4719368a9d2016c4f0645db07ed8f91a0aa22d04c52476df4da7f605e6ae636",
+  "counts": {
+    "exact": 20,
+    "paraphrased": 10,
+    "total": 30
+  },
+  "label_policy": "One positive designated chunk per question. Other passages remain unjudged.",
+  "selection_warning": "Tuning and scoring reuse the same development set; no held-out claim.",
+  "questions": [
+    {
+      "id": "Q01",
+      "type": "exact",
+      "question": "What is the prerequisite for CSCI 161?",
+      "relevant_chunk_ids": [
+        467
+      ],
+      "source_file": "minot_undergraduate_catalog_2026-27.pdf",
+      "page": 199,
+      "evidence_sha256": "107332c59abd93d81d0ed5011ddbd96c76eec53f72a42f828fc593a33a2179c2"
+    },
+    {
+      "id": "Q02",
+      "type": "exact",
+      "question": "What is the prerequisite for CSCI 242?",
+      "relevant_chunk_ids": [
+        468
+      ],
+      "source_file": "minot_undergraduate_catalog_2026-27.pdf",
+      "page": 199,
+      "evidence_sha256": "8086028bd1d783d96a466012607d518f96c0b5efedb9497dd814d3fe42374ab9"
+    },
+    {
+      "id": "Q03",
+      "type": "exact",
+      "question": "What is the prerequisite for CSCI 243?",
+      "relevant_chunk_ids": [
+        468
+      ],
+      "source_file": "minot_undergraduate_catalog_2026-27.pdf",
+      "page": 199,
+      "evidence_sha256": "8086028bd1d783d96a466012607d518f96c0b5efedb9497dd814d3fe42374ab9"
+    },
+    {
+      "id": "Q04",
+      "type": "exact",
+      "question": "What is the prerequisite for CSCI 221?",
+      "relevant_chunk_ids": [
+        467
+      ],
+      "source_file": "minot_undergraduate_catalog_2026-27.pdf",
+      "page": 199,
+      "evidence_sha256": "107332c59abd93d81d0ed5011ddbd96c76eec53f72a42f828fc593a33a2179c2"
+    },
+    {
+      "id": "Q05",
+      "type": "exact",
+      "question": "What is the prerequisite for CSCI 258?",
+      "relevant_chunk_ids": [
+        468
+      ],
+      "source_file": "minot_undergraduate_catalog_2026-27.pdf",
+      "page": 199,
+      "evidence_sha256": "8086028bd1d783d96a466012607d518f96c0b5efedb9497dd814d3fe42374ab9"
+    },
+    {
+      "id": "Q06",
+      "type": "exact",
+      "question": "How many credit hours is Computer Science I, CSCI 160?",
+      "relevant_chunk_ids": [
+        467
+      ],
+      "source_file": "minot_undergraduate_catalog_2026-27.pdf",
+      "page": 199,
+      "evidence_sha256": "107332c59abd93d81d0ed5011ddbd96c76eec53f72a42f828fc593a33a2179c2"
+    },
+    {
+      "id": "Q07",
+      "type": "exact",
+      "question": "How do I drop a class while remaining enrolled in other classes?",
+      "relevant_chunk_ids": [
+        73
+      ],
+      "source_file": "minot_undergraduate_catalog_2026-27.pdf",
+      "page": 22,
+      "evidence_sha256": "2c18eb9b01e0d947b0329786ad3b9319b93083fec79740c0448333ac9e6b1db4"
+    },
+    {
+      "id": "Q08",
+      "type": "exact",
+      "question": "When is the no-record drop deadline in a standard 16-week fall semester?",
+      "relevant_chunk_ids": [
+        73
+      ],
+      "source_file": "minot_undergraduate_catalog_2026-27.pdf",
+      "page": 22,
+      "evidence_sha256": "2c18eb9b01e0d947b0329786ad3b9319b93083fec79740c0448333ac9e6b1db4"
+    },
+    {
+      "id": "Q09",
+      "type": "exact",
+      "question": "What transcript grade appears if I drop after the no-record drop period?",
+      "relevant_chunk_ids": [
+        73
+      ],
+      "source_file": "minot_undergraduate_catalog_2026-27.pdf",
+      "page": 22,
+      "evidence_sha256": "2c18eb9b01e0d947b0329786ad3b9319b93083fec79740c0448333ac9e6b1db4"
+    },
+    {
+      "id": "Q10",
+      "type": "exact",
+      "question": "Who must approve a late course drop?",
+      "relevant_chunk_ids": [
+        73
+      ],
+      "source_file": "minot_undergraduate_catalog_2026-27.pdf",
+      "page": 22,
+      "evidence_sha256": "2c18eb9b01e0d947b0329786ad3b9319b93083fec79740c0448333ac9e6b1db4"
+    },
+    {
+      "id": "Q11",
+      "type": "exact",
+      "question": "How many credits do I need to be eligible for Federal Direct Loans?",
+      "relevant_chunk_ids": [
+        985
+      ],
+      "source_file": "minot_financial_aid_guide_2026-27.pdf",
+      "page": 2,
+      "evidence_sha256": "6757a56ba6a49c85fd6ca4dec7a7e0ef489c18ff09949e8f4b8bd6670f0b02c7"
+    },
+    {
+      "id": "Q12",
+      "type": "exact",
+      "question": "If I plan to take fewer than 12 credits, what should I do about financial aid?",
+      "relevant_chunk_ids": [
+        985
+      ],
+      "source_file": "minot_financial_aid_guide_2026-27.pdf",
+      "page": 2,
+      "evidence_sha256": "6757a56ba6a49c85fd6ca4dec7a7e0ef489c18ff09949e8f4b8bd6670f0b02c7"
+    },
+    {
+      "id": "Q13",
+      "type": "exact",
+      "question": "Can I accept financial aid before completing selected FAFSA verification?",
+      "relevant_chunk_ids": [
+        987
+      ],
+      "source_file": "minot_financial_aid_guide_2026-27.pdf",
+      "page": 3,
+      "evidence_sha256": "fae8e70c07718d789e43d8fd5cd5e48061864550f33b0dea0b88d40a092b83d8"
+    },
+    {
+      "id": "Q14",
+      "type": "exact",
+      "question": "What minimum cumulative GPA does the Financial Aid Guide list for satisfactory academic progress?",
+      "relevant_chunk_ids": [
+        993
+      ],
+      "source_file": "minot_financial_aid_guide_2026-27.pdf",
+      "page": 7,
+      "evidence_sha256": "d3bfc80ab7488b6e15c337f24b9f5fea0050fe6fe899ffb611654985a4bd9aba"
+    },
+    {
+      "id": "Q15",
+      "type": "exact",
+      "question": "What fraction of attempted credits must I complete under the Financial Aid Guide standards?",
+      "relevant_chunk_ids": [
+        993
+      ],
+      "source_file": "minot_financial_aid_guide_2026-27.pdf",
+      "page": 7,
+      "evidence_sha256": "d3bfc80ab7488b6e15c337f24b9f5fea0050fe6fe899ffb611654985a4bd9aba"
+    },
+    {
+      "id": "Q16",
+      "type": "exact",
+      "question": "What is the aggregate undergraduate Federal Direct Loan borrowing limit for dependent students?",
+      "relevant_chunk_ids": [
+        993
+      ],
+      "source_file": "minot_financial_aid_guide_2026-27.pdf",
+      "page": 7,
+      "evidence_sha256": "d3bfc80ab7488b6e15c337f24b9f5fea0050fe6fe899ffb611654985a4bd9aba"
+    },
+    {
+      "id": "Q17",
+      "type": "exact",
+      "question": "How do students authenticate to the campus MSU wireless network?",
+      "relevant_chunk_ids": [
+        1037
+      ],
+      "source_file": "minot_student_handbook_2026-27.pdf",
+      "page": 18,
+      "evidence_sha256": "f74c115c6d2fce0579022367e0f341442818ec28780745fef502eeb52363242f"
+    },
+    {
+      "id": "Q18",
+      "type": "exact",
+      "question": "How long is my student email account available after my final enrolled class?",
+      "relevant_chunk_ids": [
+        1037
+      ],
+      "source_file": "minot_student_handbook_2026-27.pdf",
+      "page": 18,
+      "evidence_sha256": "f74c115c6d2fce0579022367e0f341442818ec28780745fef502eeb52363242f"
+    },
+    {
+      "id": "Q19",
+      "type": "exact",
+      "question": "Who should I contact if I am dropped from a course for non-payment of tuition?",
+      "relevant_chunk_ids": [
+        1049
+      ],
+      "source_file": "minot_student_handbook_2026-27.pdf",
+      "page": 22,
+      "evidence_sha256": "4120b802cf7b242c3b7cede97c026ae8577014c7d86359a29ffd42c3eaaed992"
+    },
+    {
+      "id": "Q20",
+      "type": "exact",
+      "question": "How does the handbook calculate GPA from honor points and earned credits?",
+      "relevant_chunk_ids": [
+        1049
+      ],
+      "source_file": "minot_student_handbook_2026-27.pdf",
+      "page": 22,
+      "evidence_sha256": "4120b802cf7b242c3b7cede97c026ae8577014c7d86359a29ffd42c3eaaed992"
+    },
+    {
+      "id": "Q21",
+      "type": "paraphrased",
+      "question": "I finished the first programming class. What class and grade do I need before I can sign up for CS II?",
+      "relevant_chunk_ids": [
+        467
+      ],
+      "source_file": "minot_undergraduate_catalog_2026-27.pdf",
+      "page": 199,
+      "evidence_sha256": "107332c59abd93d81d0ed5011ddbd96c76eec53f72a42f828fc593a33a2179c2"
+    },
+    {
+      "id": "Q22",
+      "type": "paraphrased",
+      "question": "I'm hoping to start Algorithms and Data Structures I next term. What do I have to pass first?",
+      "relevant_chunk_ids": [
+        468
+      ],
+      "source_file": "minot_undergraduate_catalog_2026-27.pdf",
+      "page": 199,
+      "evidence_sha256": "8086028bd1d783d96a466012607d518f96c0b5efedb9497dd814d3fe42374ab9"
+    },
+    {
+      "id": "Q23",
+      "type": "paraphrased",
+      "question": "Can I jump into Algorithms and Data Structures II, or is there an earlier class I need to pass?",
+      "relevant_chunk_ids": [
+        468
+      ],
+      "source_file": "minot_undergraduate_catalog_2026-27.pdf",
+      "page": 199,
+      "evidence_sha256": "8086028bd1d783d96a466012607d518f96c0b5efedb9497dd814d3fe42374ab9"
+    },
+    {
+      "id": "Q24",
+      "type": "paraphrased",
+      "question": "I want to quit one of my classes but keep the others. Where do I go to do that?",
+      "relevant_chunk_ids": [
+        73
+      ],
+      "source_file": "minot_undergraduate_catalog_2026-27.pdf",
+      "page": 22,
+      "evidence_sha256": "2c18eb9b01e0d947b0329786ad3b9319b93083fec79740c0448333ac9e6b1db4"
+    },
+    {
+      "id": "Q25",
+      "type": "paraphrased",
+      "question": "If I change my mind about a fall class, how soon do I need to leave so it won't appear on my record? Assume it's a regular semester.",
+      "relevant_chunk_ids": [
+        73
+      ],
+      "source_file": "minot_undergraduate_catalog_2026-27.pdf",
+      "page": 22,
+      "evidence_sha256": "2c18eb9b01e0d947b0329786ad3b9319b93083fec79740c0448333ac9e6b1db4"
+    },
+    {
+      "id": "Q26",
+      "type": "paraphrased",
+      "question": "I'm cutting back my schedule. What's the smallest course load I can carry and still get a federal student loan?",
+      "relevant_chunk_ids": [
+        985
+      ],
+      "source_file": "minot_financial_aid_guide_2026-27.pdf",
+      "page": 2,
+      "evidence_sha256": "6757a56ba6a49c85fd6ca4dec7a7e0ef489c18ff09949e8f4b8bd6670f0b02c7"
+    },
+    {
+      "id": "Q27",
+      "type": "paraphrased",
+      "question": "I won't be going full time this term. Who should I tell so my funding gets sorted out?",
+      "relevant_chunk_ids": [
+        985
+      ],
+      "source_file": "minot_financial_aid_guide_2026-27.pdf",
+      "page": 2,
+      "evidence_sha256": "6757a56ba6a49c85fd6ca4dec7a7e0ef489c18ff09949e8f4b8bd6670f0b02c7"
+    },
+    {
+      "id": "Q28",
+      "type": "paraphrased",
+      "question": "They picked my FAFSA for extra checks. Can I say yes to my aid package while those checks are still unfinished?",
+      "relevant_chunk_ids": [
+        987
+      ],
+      "source_file": "minot_financial_aid_guide_2026-27.pdf",
+      "page": 3,
+      "evidence_sha256": "fae8e70c07718d789e43d8fd5cd5e48061864550f33b0dea0b88d40a092b83d8"
+    },
+    {
+      "id": "Q29",
+      "type": "paraphrased",
+      "question": "I'm trying to get my laptop online at school. Which wireless connection should I choose, and what do I sign in with?",
+      "relevant_chunk_ids": [
+        1037
+      ],
+      "source_file": "minot_student_handbook_2026-27.pdf",
+      "page": 18,
+      "evidence_sha256": "f74c115c6d2fce0579022367e0f341442818ec28780745fef502eeb52363242f"
+    },
+    {
+      "id": "Q30",
+      "type": "paraphrased",
+      "question": "I got kicked out of a class because my bill wasn't paid. Which office should I talk to?",
+      "relevant_chunk_ids": [
+        1049
+      ],
+      "source_file": "minot_student_handbook_2026-27.pdf",
+      "page": 22,
+      "evidence_sha256": "4120b802cf7b242c3b7cede97c026ae8577014c7d86359a29ffd42c3eaaed992"
+    }
+  ]
+}
