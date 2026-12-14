@@ -447,3 +447,24 @@ Limitations: this is one controlled answer example, not general accuracy
 evidence. Historical comparison samples one passage per policy group.
 Upload tests do not verify real PDF conversion. New uploads need embeddings
 before vector retrieval can use them.
+
+## Frontend: Week 5, Day 1
+
+Created a Next.js 16.5.1 frontend in `frontend/` using TypeScript,
+Tailwind CSS, ESLint, and the App Router.
+
+The home page displays “Campus Knowledge Assistant.”
+Login and backend integration are not implemented in the frontend yet.
+
+Run locally:
+
+```bash
+cd frontend
+npm install
+npm run dev
+```
+
+Open http://localhost:3000.
+
+Verified: the page loads, changes appear during development,
+`npm run lint` passes, and `npm run build` succeeds.
