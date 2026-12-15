@@ -468,3 +468,23 @@ Open http://localhost:3000.
 
 Verified: the page loads, changes appear during development,
 `npm run lint` passes, and `npm run build` succeeds.
+
+## Frontend: Week 5, Day 2
+
+Added `/login` with username/password inputs, loading feedback,
+error messages, and successful account verification through `/auth/me`.
+
+The browser stores the JWT in sessionStorage for the tab session.
+Passwords are not written to browser storage. Stored tokens still expire;
+automatic session restoration and chat-page handling are not implemented yet.
+
+FastAPI allows the local frontend origins localhost:3000 and
+127.0.0.1:3000 through explicit CORS settings. Protected routes still
+require JWT authentication.
+
+Verified manually: wrong-password rejection, successful login,
+backend-unavailable feedback, and recovery after restarting FastAPI.
+Frontend lint and production build pass.
+
+The API URL defaults to http://127.0.0.1:8000 and can be configured with
+NEXT_PUBLIC_API_URL. This public setting must never contain secrets.
