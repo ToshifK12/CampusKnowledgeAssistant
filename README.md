@@ -488,3 +488,24 @@ Frontend lint and production build pass.
 
 The API URL defaults to http://127.0.0.1:8000 and can be configured with
 NEXT_PUBLIC_API_URL. This public setting must never contain secrets.
+
+### Week 5 – Day 3: Authenticated Chat Interface
+
+- Built a Next.js chat page at `/chat`.
+- Connected the frontend to the authenticated FastAPI `/ask` endpoint.
+- Added JWT-based authenticated requests.
+- Added question validation and a 2,000-character limit.
+- Added loading indicators and duplicate submission prevention.
+- Displayed generated answers with document titles and page numbers.
+- Added distinct styling for unsupported questions.
+- Added logout and missing-token redirects.
+- Added error handling for expired sessions and unavailable services.
+
+#### Verification
+
+- Confirmed CSCI 161 prerequisite answer with the correct citation
+  from the Undergraduate Catalog, page 199.
+- Confirmed unsupported questions return "I don't know."
+- Confirmed logout redirects to login.
+- Confirmed graceful error handling when FastAPI is unavailable.
+- Passed ESLint and production build checks.
