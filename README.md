@@ -509,3 +509,27 @@ NEXT_PUBLIC_API_URL. This public setting must never contain secrets.
 - Confirmed logout redirects to login.
 - Confirmed graceful error handling when FastAPI is unavailable.
 - Passed ESLint and production build checks.
+
+### Week 5 – Day 4: Clickable Citations and Login Navigation
+
+- Added clickable citation cards with document titles and page numbers.
+- Added direct PDF page navigation using #page= fragments.
+- Added automatic redirection to the chat page after successful login.
+- Deduplicated citation cards using document ID and page number.
+- Preserved the original citation data returned by the backend.
+
+#### Verification
+
+- Verified CSCI 161 prerequisites against catalog page 199.
+- Verified student loan enrollment requirements against financial
+  aid guide page 2 and catalog page 267.
+- Verified attendance policies against handbook pages 22 and 27
+  and catalog page 23.
+- Confirmed automatic login redirection.
+- Confirmed duplicate citation cards are removed.
+- Passed ESLint and production build checks.
+
+#### Known Limitations
+
+- Duplicate inline citations may still appear in generated answers.
+- Direct PDF page navigation depends on PDF viewer support.

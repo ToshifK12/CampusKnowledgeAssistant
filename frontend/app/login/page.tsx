@@ -1,6 +1,7 @@
 "use client";
 
 import { useState } from "react";
+import { useRouter } from "next/navigation";
 
 const API_BASE_URL = (
   process.env.NEXT_PUBLIC_API_URL ?? "http://127.0.0.1:8000"
@@ -9,6 +10,7 @@ const API_BASE_URL = (
 const TOKEN_STORAGE_KEY = "campus_access_token";
 
 export default function LoginPage() {
+  const router = useRouter();
   const [username, setUsername] = useState("");
   const [password, setPassword] = useState("");
   const [loading, setLoading] = useState(false);
@@ -84,6 +86,7 @@ export default function LoginPage() {
       sessionStorage.setItem(TOKEN_STORAGE_KEY, token);
       setSignedInUsername(profile.username);
       setPassword("");
+      router.replace("/chat");
     } catch (error) {
       if (error instanceof TypeError) {
         setError("Could not connect to the sign-in service. Please try again.");
