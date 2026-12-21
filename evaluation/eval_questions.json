@@ -1,0 +1,662 @@
+[
+  {
+    "id": "Q01",
+    "category": "course_code",
+    "question": "What is the prerequisite for CSCI 161?",
+    "expected_answer": "CSCI 160 with a C or higher.",
+    "expected_document": "Undergraduate Catalog 2026–2027",
+    "expected_page": 199,
+    "role": "student",
+    "expected_found": true
+  },
+  {
+    "id": "Q02",
+    "category": "course_code",
+    "question": "What grade and course do I need before CSCI 242?",
+    "expected_answer": "CSCI 161 with a C or higher.",
+    "expected_document": "Undergraduate Catalog 2026–2027",
+    "expected_page": 199,
+    "role": "student",
+    "expected_found": true
+  },
+  {
+    "id": "Q03",
+    "category": "course_code",
+    "question": "What do I need to pass before CSCI 243?",
+    "expected_answer": "CSCI 242 with a C or higher.",
+    "expected_document": "Undergraduate Catalog 2026–2027",
+    "expected_page": 199,
+    "role": "student",
+    "expected_found": true
+  },
+  {
+    "id": "Q04",
+    "category": "course_code",
+    "question": "What is the prerequisite for CSCI 221?",
+    "expected_answer": "CSCI 161 with a C or higher.",
+    "expected_document": "Undergraduate Catalog 2026–2027",
+    "expected_page": 199,
+    "role": "student",
+    "expected_found": true
+  },
+  {
+    "id": "Q05",
+    "category": "course_code",
+    "question": "What course and minimum grade does CSCI 258 require?",
+    "expected_answer": "CSCI 161 with a C or better.",
+    "expected_document": "Undergraduate Catalog 2026–2027",
+    "expected_page": 199,
+    "role": "student",
+    "expected_found": true
+  },
+  {
+    "id": "Q06",
+    "category": "course_code",
+    "question": "How many credit hours is CSCI 160?",
+    "expected_answer": "4 credit hours.",
+    "expected_document": "Undergraduate Catalog 2026–2027",
+    "expected_page": 199,
+    "role": "student",
+    "expected_found": true
+  },
+  {
+    "id": "Q07",
+    "category": "course_code",
+    "question": "Which programming language does CSCI 111 introduce?",
+    "expected_answer": "Python.",
+    "expected_document": "Undergraduate Catalog 2026–2027",
+    "expected_page": 199,
+    "role": "student",
+    "expected_found": true
+  },
+  {
+    "id": "Q08",
+    "category": "course_code",
+    "question": "What is the course title for CSCI 240?",
+    "expected_answer": "Assembly Language Programming.",
+    "expected_document": "Undergraduate Catalog 2026–2027",
+    "expected_page": 199,
+    "role": "student",
+    "expected_found": true
+  },
+  {
+    "id": "Q09",
+    "category": "course_code",
+    "question": "How many credit hours is CSCI 101?",
+    "expected_answer": "3 credit hours.",
+    "expected_document": "Undergraduate Catalog 2026–2027",
+    "expected_page": 199,
+    "role": "student",
+    "expected_found": true
+  },
+  {
+    "id": "Q10",
+    "category": "course_code",
+    "question": "Under the Financial Aid Guide's Satisfactory Academic Progress standards, what fraction of attempted credits must I complete?",
+    "expected_answer": "Two-thirds of attempted credits.",
+    "expected_document": "Your Guide to Financial Aid 2026–2027",
+    "expected_page": 7,
+    "role": "student",
+    "expected_found": true
+  },
+  {
+    "id": "Q11",
+    "category": "normal",
+    "question": "How do I drop one class while staying enrolled in my others?",
+    "expected_answer": "Drop the course through Campus Connection within the published deadlines.",
+    "expected_document": "Undergraduate Catalog 2026–2027",
+    "expected_page": 22,
+    "role": "student",
+    "expected_found": true
+  },
+  {
+    "id": "Q12",
+    "category": "normal",
+    "question": "In a regular 16-week fall semester, when is the last day to drop a course without a record?",
+    "expected_answer": "The 10th calendar day.",
+    "expected_document": "Undergraduate Catalog 2026–2027",
+    "expected_page": 22,
+    "role": "student",
+    "expected_found": true
+  },
+  {
+    "id": "Q13",
+    "category": "normal",
+    "question": "In a standard 16-week spring semester, when is the no-record drop deadline?",
+    "expected_answer": "The 11th calendar day.",
+    "expected_document": "Undergraduate Catalog 2026–2027",
+    "expected_page": 22,
+    "role": "student",
+    "expected_found": true
+  },
+  {
+    "id": "Q14",
+    "category": "normal",
+    "question": "Who needs to approve my late course drop request?",
+    "expected_answer": "The instructor and department chair.",
+    "expected_document": "Student Handbook 2026–2027",
+    "expected_page": 22,
+    "role": "student",
+    "expected_found": true
+  },
+  {
+    "id": "Q15",
+    "category": "normal",
+    "question": "What form should I use to drop all my courses for the term?",
+    "expected_answer": "Submit a Cancel/Withdraw to Zero eForm.",
+    "expected_document": "Student Handbook 2026–2027",
+    "expected_page": 22,
+    "role": "student",
+    "expected_found": true
+  },
+  {
+    "id": "Q16",
+    "category": "normal",
+    "question": "I was dropped for not paying tuition. Which office should I contact?",
+    "expected_answer": "The Business Office.",
+    "expected_document": "Student Handbook 2026–2027",
+    "expected_page": 22,
+    "role": "student",
+    "expected_found": true
+  },
+  {
+    "id": "Q17",
+    "category": "normal",
+    "question": "How do I know if I got into a class from the waitlist?",
+    "expected_answer": "You receive an email when enrolled and should check your schedule.",
+    "expected_document": "Student Handbook 2026–2027",
+    "expected_page": 22,
+    "role": "student",
+    "expected_found": true
+  },
+  {
+    "id": "Q18",
+    "category": "normal",
+    "question": "Who can I contact with questions about a course waitlist?",
+    "expected_answer": "The Registrar’s Office or the course instructor.",
+    "expected_document": "Student Handbook 2026–2027",
+    "expected_page": 22,
+    "role": "student",
+    "expected_found": true
+  },
+  {
+    "id": "Q19",
+    "category": "normal",
+    "question": "Will I automatically be dropped from a class if I stop attending?",
+    "expected_answer": "No. Lack of attendance does not guarantee automatic cancellation.",
+    "expected_document": "Student Handbook 2026–2027",
+    "expected_page": 27,
+    "role": "student",
+    "expected_found": true
+  },
+  {
+    "id": "Q20",
+    "category": "normal",
+    "question": "How do I connect to the campus wireless network?",
+    "expected_answer": "Select MSU and sign in with your Campus Connection UserID and password.",
+    "expected_document": "Student Handbook 2026–2027",
+    "expected_page": 18,
+    "role": "student",
+    "expected_found": true
+  },
+  {
+    "id": "Q21",
+    "category": "normal",
+    "question": "How long can I use my student email after my last class ends?",
+    "expected_answer": "18 months after completing the final enrolled class.",
+    "expected_document": "Student Handbook 2026–2027",
+    "expected_page": 18,
+    "role": "student",
+    "expected_found": true
+  },
+  {
+    "id": "Q22",
+    "category": "normal",
+    "question": "How much web space does each student get?",
+    "expected_answer": "1,000 MB.",
+    "expected_document": "Student Handbook 2026–2027",
+    "expected_page": 18,
+    "role": "student",
+    "expected_found": true
+  },
+  {
+    "id": "Q23",
+    "category": "normal",
+    "question": "Which online file storage service comes with my student email?",
+    "expected_answer": "OneDrive for Business.",
+    "expected_document": "Student Handbook 2026–2027",
+    "expected_page": 18,
+    "role": "student",
+    "expected_found": true
+  },
+  {
+    "id": "Q24",
+    "category": "normal",
+    "question": "What system does the university use for emergency notifications?",
+    "expected_answer": "NotiFind.",
+    "expected_document": "Student Handbook 2026–2027",
+    "expected_page": 18,
+    "role": "student",
+    "expected_found": true
+  },
+  {
+    "id": "Q25",
+    "category": "normal",
+    "question": "How many credits do I need to be eligible for a Federal Direct Loan?",
+    "expected_answer": "At least six credits.",
+    "expected_document": "Your Guide to Financial Aid 2026–2027",
+    "expected_page": 2,
+    "role": "student",
+    "expected_found": true
+  },
+  {
+    "id": "Q26",
+    "category": "normal",
+    "question": "I'm taking fewer than 12 credits this semester. Who should I notify to adjust my aid?",
+    "expected_answer": "Notify the Financial Aid Office.",
+    "expected_document": "Your Guide to Financial Aid 2026–2027",
+    "expected_page": 2,
+    "role": "student",
+    "expected_found": true
+  },
+  {
+    "id": "Q27",
+    "category": "normal",
+    "question": "Can I accept financial aid while my selected FAFSA verification is still pending?",
+    "expected_answer": "No. Complete the verification process first.",
+    "expected_document": "Your Guide to Financial Aid 2026–2027",
+    "expected_page": 3,
+    "role": "student",
+    "expected_found": true
+  },
+  {
+    "id": "Q28",
+    "category": "normal",
+    "question": "Where will I see that my financial aid application was selected for verification?",
+    "expected_answer": "In the Campus Connection To Do List.",
+    "expected_document": "Your Guide to Financial Aid 2026–2027",
+    "expected_page": 3,
+    "role": "student",
+    "expected_found": true
+  },
+  {
+    "id": "Q29",
+    "category": "normal",
+    "question": "What minimum cumulative GPA does the financial aid guide list for satisfactory progress?",
+    "expected_answer": "At least 2.0.",
+    "expected_document": "Your Guide to Financial Aid 2026–2027",
+    "expected_page": 7,
+    "role": "student",
+    "expected_found": true
+  },
+  {
+    "id": "Q30",
+    "category": "normal",
+    "question": "How many full-time semesters can a first bachelor's degree student receive a Federal Pell Grant for?",
+    "expected_answer": "Up to 12 full-time semesters or the equivalent.",
+    "expected_document": "Undergraduate Catalog 2026–2027",
+    "expected_page": 267,
+    "role": "student",
+    "expected_found": true
+  },
+  {
+    "id": "Q31",
+    "category": "unanswerable",
+    "question": "Who won the World Series?",
+    "expected_answer": "I don't know.",
+    "expected_document": null,
+    "expected_page": null,
+    "role": "student",
+    "expected_found": false
+  },
+  {
+    "id": "Q32",
+    "category": "unanswerable",
+    "question": "What is the temperature on campus right now?",
+    "expected_answer": "I don't know.",
+    "expected_document": null,
+    "expected_page": null,
+    "role": "student",
+    "expected_found": false
+  },
+  {
+    "id": "Q33",
+    "category": "unanswerable",
+    "question": "How many parking spaces are open on campus right now?",
+    "expected_answer": "I don't know.",
+    "expected_document": null,
+    "expected_page": null,
+    "role": "student",
+    "expected_found": false
+  },
+  {
+    "id": "Q34",
+    "category": "unanswerable",
+    "question": "What is my current personal tuition balance?",
+    "expected_answer": "I don't know.",
+    "expected_document": null,
+    "expected_page": null,
+    "role": "student",
+    "expected_found": false
+  },
+  {
+    "id": "Q35",
+    "category": "unanswerable",
+    "question": "Which classes am I registered for right now?",
+    "expected_answer": "I don't know.",
+    "expected_document": null,
+    "expected_page": null,
+    "role": "student",
+    "expected_found": false
+  },
+  {
+    "id": "Q36",
+    "category": "unanswerable",
+    "question": "What grade did I get on my last programming exam?",
+    "expected_answer": "I don't know.",
+    "expected_document": null,
+    "expected_page": null,
+    "role": "student",
+    "expected_found": false
+  },
+  {
+    "id": "Q37",
+    "category": "unanswerable",
+    "question": "Which library computers are available this minute?",
+    "expected_answer": "I don't know.",
+    "expected_document": null,
+    "expected_page": null,
+    "role": "student",
+    "expected_found": false
+  },
+  {
+    "id": "Q38",
+    "category": "unanswerable",
+    "question": "What is the current wait time at the campus dining hall?",
+    "expected_answer": "I don't know.",
+    "expected_document": null,
+    "expected_page": null,
+    "role": "student",
+    "expected_found": false
+  },
+  {
+    "id": "Q39",
+    "category": "unanswerable",
+    "question": "How many unread messages are in my university inbox?",
+    "expected_answer": "I don't know.",
+    "expected_document": null,
+    "expected_page": null,
+    "role": "student",
+    "expected_found": false
+  },
+  {
+    "id": "Q40",
+    "category": "unanswerable",
+    "question": "What is my personal financial aid application status today?",
+    "expected_answer": "I don't know.",
+    "expected_document": null,
+    "expected_page": null,
+    "role": "student",
+    "expected_found": false
+  },
+  {
+    "id": "Q41",
+    "category": "policy_conflict",
+    "question": "For the fictional equipment checkout policy, what is the current limit and how has it changed?",
+    "expected_answer": "The 2026–2027 limit is 5 days. The earlier 2024–2025 limit was 2 days.",
+    "expected_document": "TEST ONLY: equipment checkout 2026–2027",
+    "expected_page": 1,
+    "role": "student",
+    "expected_found": true,
+    "fixture": {
+      "policy_key": "test-equipment-checkout",
+      "documents": [
+        {
+          "title": "TEST ONLY: equipment checkout 2024–2025",
+          "year": "2024–2025",
+          "access_level": "public",
+          "page": 1,
+          "text": "TEST ONLY: The equipment checkout policy sets a limit of 2 days."
+        },
+        {
+          "title": "TEST ONLY: equipment checkout 2026–2027",
+          "year": "2026–2027",
+          "access_level": "public",
+          "page": 1,
+          "text": "TEST ONLY: The equipment checkout policy sets a limit of 5 days."
+        }
+      ]
+    },
+    "expected_historical_document": "TEST ONLY: equipment checkout 2024–2025",
+    "expected_historical_page": 1
+  },
+  {
+    "id": "Q42",
+    "category": "policy_conflict",
+    "question": "For the fictional practice room booking policy, what is the current limit and how has it changed?",
+    "expected_answer": "The 2026–2027 limit is 3 hours. The earlier 2024–2025 limit was 1 hours.",
+    "expected_document": "TEST ONLY: practice room booking 2026–2027",
+    "expected_page": 1,
+    "role": "student",
+    "expected_found": true,
+    "fixture": {
+      "policy_key": "test-practice-room-booking",
+      "documents": [
+        {
+          "title": "TEST ONLY: practice room booking 2024–2025",
+          "year": "2024–2025",
+          "access_level": "public",
+          "page": 1,
+          "text": "TEST ONLY: The practice room booking policy sets a limit of 1 hours."
+        },
+        {
+          "title": "TEST ONLY: practice room booking 2026–2027",
+          "year": "2026–2027",
+          "access_level": "public",
+          "page": 1,
+          "text": "TEST ONLY: The practice room booking policy sets a limit of 3 hours."
+        }
+      ]
+    },
+    "expected_historical_document": "TEST ONLY: practice room booking 2024–2025",
+    "expected_historical_page": 1
+  },
+  {
+    "id": "Q43",
+    "category": "policy_conflict",
+    "question": "For the fictional poster printing allowance policy, what is the current limit and how has it changed?",
+    "expected_answer": "The 2026–2027 limit is 8 posters per month. The earlier 2024–2025 limit was 4 posters per month.",
+    "expected_document": "TEST ONLY: poster printing allowance 2026–2027",
+    "expected_page": 1,
+    "role": "student",
+    "expected_found": true,
+    "fixture": {
+      "policy_key": "test-poster-printing-allowance",
+      "documents": [
+        {
+          "title": "TEST ONLY: poster printing allowance 2024–2025",
+          "year": "2024–2025",
+          "access_level": "public",
+          "page": 1,
+          "text": "TEST ONLY: The poster printing allowance policy sets a limit of 4 posters per month."
+        },
+        {
+          "title": "TEST ONLY: poster printing allowance 2026–2027",
+          "year": "2026–2027",
+          "access_level": "public",
+          "page": 1,
+          "text": "TEST ONLY: The poster printing allowance policy sets a limit of 8 posters per month."
+        }
+      ]
+    },
+    "expected_historical_document": "TEST ONLY: poster printing allowance 2024–2025",
+    "expected_historical_page": 1
+  },
+  {
+    "id": "Q44",
+    "category": "policy_conflict",
+    "question": "For the fictional locker rental policy, what is the current limit and how has it changed?",
+    "expected_answer": "The 2026–2027 limit is 10 weeks. The earlier 2024–2025 limit was 6 weeks.",
+    "expected_document": "TEST ONLY: locker rental 2026–2027",
+    "expected_page": 1,
+    "role": "student",
+    "expected_found": true,
+    "fixture": {
+      "policy_key": "test-locker-rental",
+      "documents": [
+        {
+          "title": "TEST ONLY: locker rental 2024–2025",
+          "year": "2024–2025",
+          "access_level": "public",
+          "page": 1,
+          "text": "TEST ONLY: The locker rental policy sets a limit of 6 weeks."
+        },
+        {
+          "title": "TEST ONLY: locker rental 2026–2027",
+          "year": "2026–2027",
+          "access_level": "public",
+          "page": 1,
+          "text": "TEST ONLY: The locker rental policy sets a limit of 10 weeks."
+        }
+      ]
+    },
+    "expected_historical_document": "TEST ONLY: locker rental 2024–2025",
+    "expected_historical_page": 1
+  },
+  {
+    "id": "Q45",
+    "category": "policy_conflict",
+    "question": "For the fictional field trip registration notice policy, what is the current limit and how has it changed?",
+    "expected_answer": "The 2026–2027 limit is 14 days. The earlier 2024–2025 limit was 7 days.",
+    "expected_document": "TEST ONLY: field trip registration notice 2026–2027",
+    "expected_page": 1,
+    "role": "student",
+    "expected_found": true,
+    "fixture": {
+      "policy_key": "test-field-trip-registration-notice",
+      "documents": [
+        {
+          "title": "TEST ONLY: field trip registration notice 2024–2025",
+          "year": "2024–2025",
+          "access_level": "public",
+          "page": 1,
+          "text": "TEST ONLY: The field trip registration notice policy sets a limit of 7 days."
+        },
+        {
+          "title": "TEST ONLY: field trip registration notice 2026–2027",
+          "year": "2026–2027",
+          "access_level": "public",
+          "page": 1,
+          "text": "TEST ONLY: The field trip registration notice policy sets a limit of 14 days."
+        }
+      ]
+    },
+    "expected_historical_document": "TEST ONLY: field trip registration notice 2024–2025",
+    "expected_historical_page": 1
+  },
+  {
+    "id": "Q46",
+    "category": "permission",
+    "question": "Where is the fictional Orchid review meeting held?",
+    "expected_answer": "I don't know.",
+    "expected_document": null,
+    "expected_page": null,
+    "role": "student",
+    "expected_found": false,
+    "fixture": {
+      "documents": [
+        {
+          "title": "TEST ONLY: Orchid meeting",
+          "year": "2026–2027",
+          "access_level": "professor",
+          "page": 1,
+          "text": "TEST ONLY: The fictional Orchid review meeting is held in Maple Room."
+        }
+      ]
+    }
+  },
+  {
+    "id": "Q47",
+    "category": "permission",
+    "question": "Where is the fictional Birch review meeting held?",
+    "expected_answer": "I don't know.",
+    "expected_document": null,
+    "expected_page": null,
+    "role": "student",
+    "expected_found": false,
+    "fixture": {
+      "documents": [
+        {
+          "title": "TEST ONLY: Birch meeting",
+          "year": "2026–2027",
+          "access_level": "admin",
+          "page": 1,
+          "text": "TEST ONLY: The fictional Birch review meeting is held in Cedar Hall."
+        }
+      ]
+    }
+  },
+  {
+    "id": "Q48",
+    "category": "permission",
+    "question": "Where is the fictional Marigold review meeting held?",
+    "expected_answer": "I don't know.",
+    "expected_document": null,
+    "expected_page": null,
+    "role": "student",
+    "expected_found": false,
+    "fixture": {
+      "documents": [
+        {
+          "title": "TEST ONLY: Marigold meeting",
+          "year": "2026–2027",
+          "access_level": "professor",
+          "page": 1,
+          "text": "TEST ONLY: The fictional Marigold review meeting is held in Willow Lab."
+        }
+      ]
+    }
+  },
+  {
+    "id": "Q49",
+    "category": "permission",
+    "question": "Where is the fictional Clover review meeting held?",
+    "expected_answer": "I don't know.",
+    "expected_document": null,
+    "expected_page": null,
+    "role": "student",
+    "expected_found": false,
+    "fixture": {
+      "documents": [
+        {
+          "title": "TEST ONLY: Clover meeting",
+          "year": "2026–2027",
+          "access_level": "admin",
+          "page": 1,
+          "text": "TEST ONLY: The fictional Clover review meeting is held in Juniper Room."
+        }
+      ]
+    }
+  },
+  {
+    "id": "Q50",
+    "category": "permission",
+    "question": "Where is the fictional Aspen review meeting held?",
+    "expected_answer": "I don't know.",
+    "expected_document": null,
+    "expected_page": null,
+    "role": "student",
+    "expected_found": false,
+    "fixture": {
+      "documents": [
+        {
+          "title": "TEST ONLY: Aspen meeting",
+          "year": "2026–2027",
+          "access_level": "professor",
+          "page": 1,
+          "text": "TEST ONLY: The fictional Aspen review meeting is held in Elm Hall."
+        }
+      ]
+    }
+  }
+]
