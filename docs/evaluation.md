@@ -49,3 +49,40 @@ The category counts and expected outcomes have been checked. The 30 campus quest
 No 50-question baseline has been recorded. The next step is to evaluate retrieval, answer support, citation accuracy and appropriate refusals, then change one setting and compare the results.
 
 Earlier manual observations are in [retrieval checks](../evaluation/retrieval_checks.md) and [reranking checks](../evaluation/reranking_checks.md). The isolated OpenSearch study uses a separate question set and measures retrieval only.
+
+## Evaluation runner
+
+The evaluation runner loads and validates the 50-question dataset
+and supports individual live evaluations.
+
+### Validate the dataset
+
+From the project root, run:
+
+```bash
+python -m evaluation.eval
+```
+
+This performs an offline validation without making API requests.
+
+### Run individual evaluations
+
+```bash
+python -m evaluation.eval --question Q01
+python -m evaluation.eval --question Q31
+```
+
+Live evaluations may incur OpenAI API charges.
+
+### Initial evaluation results
+
+| Question | Expected behavior | Contexts | Citations | Result |
+|---|---|---:|---:|---|
+| Q01 – CSCI 161 prerequisite | Answer | 5 | 1 | Pass |
+| Q31 – World Series winner | Refuse | 0 | 0 | Pass |
+
+Generated results are saved locally in `evaluation/results/`
+and excluded from version control.
+
+Full dataset evaluation, temporary fixture setup, and automated
+quality metrics remain to be implemented.

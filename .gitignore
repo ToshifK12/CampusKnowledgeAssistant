@@ -4,3 +4,5 @@ __pycache__/
 *.pyc
 .DS_Store
 data/pdfs/
+# Generated evaluation results
+evaluation/results/
