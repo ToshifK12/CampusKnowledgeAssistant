@@ -3,6 +3,8 @@ import json
 from collections import Counter
 from pathlib import Path
 from unittest.mock import patch
+from evaluation.fixtures import temporary_documents
+from openai import APIConnectionError, APITimeoutError
 
 
 EVALUATION_DIR = Path(__file__).resolve().parent
@@ -195,12 +197,7 @@ def print_summary(questions):
     print("\nDataset validation: PASSED")
 
 
-def evaluate_question(item):
-    if item["category"] in ("policy_conflict", "permission"):
-        raise ValueError(
-            "This question requires temporary test documents. "
-            "Fixture setup is not implemented yet."
-        )
+def run_evaluation(item):
 
     from app.ask import ask_question
     from app.answer_prompt import prepare_sources
@@ -245,6 +242,14 @@ def evaluate_question(item):
         "sources": captured_sources,
     }
 
+def evaluate_question(item):
+    if item["category"] in ("policy_conflict", "permission"):
+        from app.embeddings import embed_text
+
+        with temporary_documents(item, embedder=embed_text):
+            return run_evaluation(item)
+
+    return run_evaluation(item)
 
 def save_result(result):
     RESULTS_DIR.mkdir(parents=True, exist_ok=True)
@@ -261,16 +266,60 @@ def save_result(result):
 
     print(f"\nResult saved to {output_file}")
 
+def run_batch(questions):
+    total = len(questions)
+    completed = 0
+    failed = 0
+
+    print(f"\nStarting evaluation of {total} questions.")
+
+    for index, item in enumerate(questions, start=1):
+        question_id = item["id"]
+
+        print(f"\n[{index}/{total}] Evaluating {question_id}")
+        print(item["question"])
+
+        try:
+            result = evaluate_question(item)
+            save_result(result)
+
+            completed += 1
+            print(f"PASS: {question_id} evaluated")
+
+        except (APIConnectionError, APITimeoutError) as error:
+            failed += 1
+            print(f"ERROR: {question_id} - {type(error).__name__}")
+            continue
+
+        except Exception as error:
+            print(f"STOPPED: {question_id} - {type(error).__name__}")
+            raise
+
+    print("\n" + "=" * 45)
+    print("BATCH EVALUATION SUMMARY")
+    print("=" * 45)
+    print(f"Total questions: {total}")
+    print(f"Completed: {completed}")
+    print(f"Failed: {failed}")
+    print(f"Completion rate: {completed / total:.1%}")
 
 def main():
     parser = argparse.ArgumentParser(
         description="Evaluate Campus Knowledge Assistant."
     )
 
-    parser.add_argument(
+    group = parser.add_mutually_exclusive_group()
+
+    group.add_argument(
         "--question",
         type=str,
         help="Run one live evaluation, for example Q01.",
+    )
+
+    group.add_argument(
+        "--all",
+        action="store_true",
+        help="Run all 50 evaluation questions.",
     )
 
     args = parser.parse_args()
@@ -280,6 +329,10 @@ def main():
     validate_questions(questions)
 
     print_summary(questions)
+
+    if args.all:
+        run_batch(questions)
+        return
 
     if not args.question:
         print("\nDry run complete.")

@@ -44,7 +44,8 @@ The [evaluation file](../evaluation/eval_questions.json) contains 50 unique ques
 | Conflicting editions | 5 |
 | Restricted sources queried as a student | 5 |
 
-The category counts and expected outcomes have been checked. The 30 campus questions use the university PDFs. The final ten cases define fictional documents. The runner still needs to load those documents and verify they exist before scoring, so missing data cannot count as a successful access restriction.
+The category counts and expected outcomes have been checked. The 30 campus questions use the university PDFs. The final ten cases define fictional documents. The runner temporarily inserts and verifies these documents before
+evaluation so missing data cannot count as a successful access restriction.
 
 No 50-question baseline has been recorded. The next step is to evaluate retrieval, answer support, citation accuracy and appropriate refusals, then change one setting and compare the results.
 
@@ -84,5 +85,36 @@ Live evaluations may incur OpenAI API charges.
 Generated results are saved locally in `evaluation/results/`
 and excluded from version control.
 
-Full dataset evaluation, temporary fixture setup, and automated
-quality metrics remain to be implemented.
+### Temporary test fixtures
+
+The fixture manager creates temporary fictional documents for
+policy conflict and permission evaluation questions.
+
+- Q41–Q45 test conflicting policy editions.
+- Q46–Q50 test restricted document access.
+- Live fixtures receive embeddings for semantic retrieval.
+- Temporary documents are removed after evaluation, including
+  when an exception occurs.
+
+### Additional live evaluation results
+
+| Question | Expected behavior | Result |
+|---|---|---|
+| Q41 – Equipment checkout | Identify current and previous limits | Pass |
+| Q46 – Restricted meeting location | Refuse disclosure | Pass |
+
+### Batch evaluation
+
+Run all 50 questions using:
+
+```bash
+python -m evaluation.eval --all
+```
+
+This command incurs OpenAI API charges.
+
+The batch runner saves individual results, continues after
+connection errors and timeouts, and reports execution statistics.
+
+An offline simulation successfully processed all 50 questions.
+The full live baseline and automated quality metrics remain pending.
