@@ -5,6 +5,7 @@ from pathlib import Path
 from unittest.mock import patch
 from evaluation.fixtures import temporary_documents
 from openai import APIConnectionError, APITimeoutError
+from app.answer import AnswerGenerationError
 
 
 EVALUATION_DIR = Path(__file__).resolve().parent
@@ -270,11 +271,16 @@ def run_batch(questions):
     total = len(questions)
     completed = 0
     failed = 0
+    skipped = 0
 
     print(f"\nStarting evaluation of {total} questions.")
 
     for index, item in enumerate(questions, start=1):
         question_id = item["id"]
+        if already_processed(question_id):
+            skipped += 1
+            print(f"SKIP: {question_id} already processed")
+            continue
 
         print(f"\n[{index}/{total}] Evaluating {question_id}")
         print(item["question"])
@@ -286,8 +292,13 @@ def run_batch(questions):
             completed += 1
             print(f"PASS: {question_id} evaluated")
 
-        except (APIConnectionError, APITimeoutError) as error:
+        except (
+            APIConnectionError,
+            APITimeoutError,
+            AnswerGenerationError,
+        ) as error:
             failed += 1
+            save_failure(item, error)
             print(f"ERROR: {question_id} - {type(error).__name__}")
             continue
 
@@ -295,13 +306,43 @@ def run_batch(questions):
             print(f"STOPPED: {question_id} - {type(error).__name__}")
             raise
 
+    attempted = completed + failed
+
     print("\n" + "=" * 45)
     print("BATCH EVALUATION SUMMARY")
     print("=" * 45)
     print(f"Total questions: {total}")
-    print(f"Completed: {completed}")
-    print(f"Failed: {failed}")
-    print(f"Completion rate: {completed / total:.1%}")
+    print(f"Previously processed: {skipped}")
+    print(f"Attempted this run: {attempted}")
+    print(f"Completed this run: {completed}")
+    print(f"Failed this run: {failed}")
+
+    if attempted > 0:
+        print(f"Completion rate this run: {completed / attempted:.1%}")
+    else:
+        print("No new questions to evaluate.")
+
+def already_processed(question_id):
+    result_file = RESULTS_DIR / f"{question_id}.json"
+    failure_file = RESULTS_DIR / "failures" / f"{question_id}.json"
+
+    return result_file.exists() or failure_file.exists()
+
+def save_failure(item, error):
+    failure_dir = RESULTS_DIR / "failures"
+    failure_dir.mkdir(parents=True, exist_ok=True)
+
+    failure = {
+        "id": item["id"],
+        "category": item["category"],
+        "question": item["question"],
+        "error_type": type(error).__name__,
+        "status": "failed",
+    }
+
+    path = failure_dir / f"{item['id']}.json"
+    with path.open("w", encoding="utf-8") as file:
+        json.dump(failure, file, indent=2, ensure_ascii=False)
 
 def main():
     parser = argparse.ArgumentParser(

@@ -47,7 +47,9 @@ The [evaluation file](../evaluation/eval_questions.json) contains 50 unique ques
 The category counts and expected outcomes have been checked. The 30 campus questions use the university PDFs. The final ten cases define fictional documents. The runner temporarily inserts and verifies these documents before
 evaluation so missing data cannot count as a successful access restriction.
 
-No 50-question baseline has been recorded. The next step is to evaluate retrieval, answer support, citation accuracy and appropriate refusals, then change one setting and compare the results.
+The first 50-question baseline has been completed.
+See the [baseline evaluation report](../evaluation/baseline.md)
+for results, failure analysis and limitations.
 
 Earlier manual observations are in [retrieval checks](../evaluation/retrieval_checks.md) and [reranking checks](../evaluation/reranking_checks.md). The isolated OpenSearch study uses a separate question set and measures retrieval only.
 
@@ -117,4 +119,11 @@ The batch runner saves individual results, continues after
 connection errors and timeouts, and reports execution statistics.
 
 An offline simulation successfully processed all 50 questions.
-The full live baseline and automated quality metrics remain pending.
+The live baseline has been completed. Automated evaluation
+metrics can be calculated from saved results using:
+
+```bash
+python -m evaluation.metrics
+```
+
+Ragas quality metrics and comparative experiments remain pending.
