@@ -1,11 +1,11 @@
 import json
-from pathlib import Path
 
-
-EVALUATION_DIR = Path(__file__).resolve().parent
-QUESTIONS_FILE = EVALUATION_DIR / "eval_questions.json"
-RESULTS_DIR = EVALUATION_DIR / "results"
-FAILURES_DIR = RESULTS_DIR / "failures"
+from evaluation.config import (
+    EXPERIMENT_NAME,
+    QUESTIONS_FILE,
+    RESULTS_DIR,
+    FAILURES_DIR,
+)
 
 
 def read_json(path):
@@ -146,7 +146,7 @@ def main():
         failures.values()
     ).count("AnswerGenerationError")
 
-    print("BASELINE METRICS")
+    print(f"EXPERIMENT METRICS: {EXPERIMENT_NAME}")
 
     show_rate(
         "Execution completion",

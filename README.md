@@ -60,9 +60,40 @@ Create a student account with `POST /auth/signup` in the [interactive API docs](
 
 ## Testing and evaluation
 
-The recorded backend test run had **21 passes and one skipped paid test**. The paid policy comparison passed separately. Browser checks covered course prerequisites, loan enrollment and attendance rules.
+The backend regression suite contains 97 automated tests,
+with 96 passing and one optional paid test skipped.
 
-The [50-question dataset](evaluation/eval_questions.json) is ready. The evaluation runner and temporary test documents are still pending. No scores from that dataset are available yet.
+Tests cover authentication, JWT validation, document chunking,
+hybrid retrieval, ranking, role-based permissions and policy
+version handling.
+
+### RAG evaluation
+
+A [50-question evaluation dataset](evaluation/eval_questions.json)
+was created to measure retrieval quality, answer quality,
+citation matching and refusal behavior.
+
+A controlled experiment compared two retrieval configurations
+using Ragas and 33 matched responses.
+
+| Metric | Top 5 | Top 3 |
+|---|---:|---:|
+| Context precision | 81.33% | 88.13% |
+| Context recall | 100.00% | 100.00% |
+| Faithfulness | 96.11% | 94.87% |
+| Answer relevancy | 84.70% | 81.83% |
+
+Reducing the selected passage count improved context precision
+by 6.80 percentage points while maintaining measured context
+recall. The top-5 configuration remains the application default
+because it achieved higher faithfulness and answer relevancy
+in this experiment.
+
+### Evaluation reports
+
+- [Baseline evaluation](evaluation/baseline.md)
+- [Top-K retrieval experiment](evaluation/top_k_experiment.md)
+- [Testing and evaluation methodology](docs/evaluation.md)
 
 ## Documentation
 

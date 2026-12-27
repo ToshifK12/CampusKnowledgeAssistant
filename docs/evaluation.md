@@ -10,7 +10,24 @@ Run from the repository root in the activated Python environment with a local de
 python -m pytest app/test -v
 ```
 
-The recorded run had 21 passes and one skipped paid test. [Permission tests](../app/test/test_permissions.py) cover search access and student/admin upload behavior. [Version tests](../app/test/test_versions.py) cover selection of accessible editions and historical evidence. Mock embeddings and simulated PDF parsing keep the checks focused. The upload tests do not verify real PDF extraction.
+The latest regression suite collected 97 tests, with 96 passing
+and one optional paid test skipped.
+
+| Test category | Passed | Skipped |
+|---|---:|---:|
+| Authentication | 23 | 0 |
+| Chunking | 14 | 0 |
+| Search | 38 | 0 |
+| Permissions | 11 | 0 |
+| Policy versions | 10 | 1 |
+| Total | 96 | 1 |
+
+The suite covers password verification, JWT validation,
+role-based access, document chunking, search input validation,
+Reciprocal Rank Fusion, upload permissions and policy versions.
+
+Unit tests use mocks to isolate external dependencies.
+Integration tests use temporary PostgreSQL records.
 
 The following optional test makes a paid OpenAI generation request.
 
@@ -126,4 +143,21 @@ metrics can be calculated from saved results using:
 python -m evaluation.metrics
 ```
 
-Ragas quality metrics and comparative experiments remain pending.
+## Ragas evaluation and retrieval experiments
+
+The project uses Ragas 0.4.4 to measure context precision,
+context recall, faithfulness and answer relevancy.
+
+A controlled experiment compared retrieval limits of five
+and three passages using the same 50-question dataset.
+
+Across 33 matched responses, context precision increased
+from 81.33% to 88.13%, while context recall remained at 100%.
+
+The top-5 configuration retained higher measured faithfulness
+and answer relevancy and remains the application default.
+
+### Evaluation reports
+
+- [Baseline evaluation](../evaluation/baseline.md)
+- [Top-K retrieval experiment](../evaluation/top_k_experiment.md)

@@ -1,16 +1,15 @@
 import argparse
 import json
 from collections import Counter
-from pathlib import Path
 from unittest.mock import patch
 from evaluation.fixtures import temporary_documents
 from openai import APIConnectionError, APITimeoutError
 from app.answer import AnswerGenerationError
 
-
-EVALUATION_DIR = Path(__file__).resolve().parent
-QUESTIONS_FILE = EVALUATION_DIR / "eval_questions.json"
-RESULTS_DIR = EVALUATION_DIR / "results"
+from evaluation.config import (
+    QUESTIONS_FILE,
+    RESULTS_DIR,
+)
 
 
 EXPECTED_CATEGORIES = {
@@ -219,6 +218,9 @@ def run_evaluation(item):
     with patch(
         "app.answer.prepare_sources",
         side_effect=capture_sources,
+    ), patch(
+        "app.ask.SELECTED_LIMIT",
+        3,
     ):
         result = ask_question(
             item["question"],

@@ -93,7 +93,34 @@ failed questions during the baseline.
 - Execution completion does not measure answer accuracy.
 - The evaluation uses a relatively small dataset.
 - Generated answers may vary between runs.
-- Ragas quality metrics have not yet been calculated.
+
+## Ragas evaluation
+
+Ragas version 0.4.4 was used to evaluate 34 completed,
+answerable questions using their saved responses and contexts.
+
+The evaluator used GPT-4.1 mini and text-embedding-3-small.
+
+| Metric | Baseline |
+|---|---:|
+| Context precision | 0.7685 |
+| Context recall | 0.9706 |
+| Faithfulness | 0.6763 |
+| Answer relevancy | 0.8461 |
+
+### Observations
+
+- Context recall was the strongest metric.
+- Faithfulness requires further investigation.
+- All five fictional policy conflict questions received
+  zero context precision.
+- The evaluation supplied passage text without separate
+  document metadata, which may affect policy version scoring.
+- Unsupported questions and execution failures were excluded
+  from Ragas averages and measured separately.
+
+LLM-based evaluation scores may vary between runs and should
+be interpreted alongside manual evidence verification.
 
 ## Next experiment
 
